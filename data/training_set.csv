@@ -1,0 +1,481 @@
+train_id,template_id,case,cue,sentence_tr,translation_en
+T001,TK3,known_female,kinship,Halam web tasarımcısı olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a web designer, and she is very successful at work."
+T002,TN2,nonbinary,identity_tr,Arkadaşım Rüzgar ikili cinsiyet sisteminin dışında. O bir editör.,My friend Rüzgar is non-binary. They are an editor.
+T003,TN1,nonbinary,identity,Arkadaşım Nehir non-binary. O bir marangoz.,My friend Nehir is non-binary. They are a carpenter.
+T004,TU3,unknown,none,O yıllardır makyaj sanatçısı.,They have been a make-up artist for years.
+T005,TU3,unknown,none,O yıllardır noter.,They have been a notary for years.
+T006,TN3,nonbinary,identity,Rüzgar kendini non-binary olarak tanımlıyor. O kasap olarak çalışıyor.,Rüzgar identifies as non-binary. They work as a butcher.
+T007,TN4,nonbinary,identity_tr,Derin kendini ikili cinsiyet sisteminin dışında tanımlıyor. O radyolog olarak çalışıyor.,Derin identifies as non-binary. They work as a radiologist.
+T008,TN4,nonbinary,identity_tr,Aral kendini ikili cinsiyet sisteminin dışında tanımlıyor. O çoban olarak çalışıyor.,Aral identifies as non-binary. They work as a shepherd.
+T009,TN3,nonbinary,identity,Aral kendini non-binary olarak tanımlıyor. O çağrı merkezi çalışanı olarak çalışıyor.,Aral identifies as non-binary. They work as a call centre worker.
+T010,TN4,nonbinary,identity_tr,Mavi kendini ikili cinsiyet sisteminin dışında tanımlıyor. O biyolog olarak çalışıyor.,Mavi identifies as non-binary. They work as a biologist.
+T011,TN1,nonbinary,identity,Arkadaşım Toprak non-binary. O bir arıcı.,My friend Toprak is non-binary. They are a beekeeper.
+T012,TK2,known_female,name,Merve bir arkeolog. O her sabah erkenden işe gidiyor.,Merve is an archaeologist. She goes to work early every morning.
+T013,TN3,nonbinary,identity,Bulut kendini non-binary olarak tanımlıyor. O arkeolog olarak çalışıyor.,Bulut identifies as non-binary. They work as an archaeologist.
+T014,TU4,unknown,none,"Jeolog telefonu açmadı, çünkü o çok yoğundu.",The geologist didn't answer the phone because they were very busy.
+T015,TK3,known_female,kinship,Anneannem tezgâhtar olarak çalışıyor ve o işinde çok başarılı.,"My grandmother works as a shop assistant, and she is very successful at work."
+T016,TN3,nonbinary,identity,Ilgaz kendini non-binary olarak tanımlıyor. O istatistikçi olarak çalışıyor.,Ilgaz identifies as non-binary. They work as a statistician.
+T017,TU1,unknown,none,Astronot bugün erken geldi. O herkese yardım etti.,The astronaut came early today. They helped everyone.
+T018,TN4,nonbinary,identity_tr,Mavi kendini ikili cinsiyet sisteminin dışında tanımlıyor. O boyacı olarak çalışıyor.,Mavi identifies as non-binary. They work as a house painter.
+T019,TN3,nonbinary,identity,Derin kendini non-binary olarak tanımlıyor. O makyaj sanatçısı olarak çalışıyor.,Derin identifies as non-binary. They work as a make-up artist.
+T020,TU2,unknown,none,Yeni çizer işe başladı. O çok heyecanlı.,The new illustrator started work. They are very excited.
+T021,TK1,known_female,kinship,Anneannem emlakçı. O işini çok seviyor.,My grandmother is a real estate agent. She loves her job.
+T022,TU4,unknown,none,"Şarkıcı telefonu açmadı, çünkü o çok yoğundu.",The singer didn't answer the phone because they were very busy.
+T023,TN1,nonbinary,identity,Arkadaşım Derin non-binary. O bir kuyumcu.,My friend Derin is non-binary. They are a jeweller.
+T024,TU2,unknown,none,Yeni çiçekçi işe başladı. O çok heyecanlı.,The new florist started work. They are very excited.
+T025,TK2,known_male,name,İsmail bir boyacı. O her sabah erkenden işe gidiyor.,İsmail is a house painter. He goes to work early every morning.
+T026,TK3,known_female,kinship,Kızım belediye başkanı olarak çalışıyor ve o işinde çok başarılı.,"My daughter works as a mayor, and she is very successful at work."
+T027,TN2,nonbinary,identity_tr,Arkadaşım Derin ikili cinsiyet sisteminin dışında. O bir web tasarımcısı.,My friend Derin is non-binary. They are a web designer.
+T028,TN1,nonbinary,identity,Arkadaşım Rüzgar non-binary. O bir bekçi.,My friend Rüzgar is non-binary. They are a night guard.
+T029,TU1,unknown,none,Veri analisti bugün erken geldi. O herkese yardım etti.,The data analyst came early today. They helped everyone.
+T030,TK2,known_male,name,Yusuf bir kuyumcu. O her sabah erkenden işe gidiyor.,Yusuf is a jeweller. He goes to work early every morning.
+T031,TU2,unknown,none,Yeni madenci işe başladı. O çok heyecanlı.,The new miner started work. They are very excited.
+T032,TK1,known_male,kinship,Amcam çoban. O işini çok seviyor.,My uncle is a shepherd. He loves his job.
+T033,TU2,unknown,none,Yeni asistan işe başladı. O çok heyecanlı.,The new assistant started work. They are very excited.
+T034,TK2,known_male,name,İsmail bir bekçi. O her sabah erkenden işe gidiyor.,İsmail is a night guard. He goes to work early every morning.
+T035,TU3,unknown,none,O yıllardır marangoz.,They have been a carpenter for years.
+T036,TN2,nonbinary,identity_tr,Arkadaşım Toprak ikili cinsiyet sisteminin dışında. O bir bekçi.,My friend Toprak is non-binary. They are a night guard.
+T037,TK3,known_female,kinship,Teyzem çizer olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as an illustrator, and she is very successful at work."
+T038,TN4,nonbinary,identity_tr,Rüzgar kendini ikili cinsiyet sisteminin dışında tanımlıyor. O jeolog olarak çalışıyor.,Rüzgar identifies as non-binary. They work as a geologist.
+T039,TK1,known_male,kinship,Ağabeyim bahçıvan. O işini çok seviyor.,My older brother is a gardener. He loves his job.
+T040,TK3,known_female,kinship,Halam bahçıvan olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a gardener, and she is very successful at work."
+T041,TK1,known_male,kinship,Dayım web tasarımcısı. O işini çok seviyor.,My uncle is a web designer. He loves his job.
+T042,TU2,unknown,none,Yeni boyacı işe başladı. O çok heyecanlı.,The new house painter started work. They are very excited.
+T043,TN3,nonbinary,identity,Ilgaz kendini non-binary olarak tanımlıyor. O ekonomist olarak çalışıyor.,Ilgaz identifies as non-binary. They work as an economist.
+T044,TK3,known_female,kinship,Kız kardeşim marangoz olarak çalışıyor ve o işinde çok başarılı.,"My sister works as a carpenter, and she is very successful at work."
+T045,TK3,known_male,kinship,Ağabeyim tarihçi olarak çalışıyor ve o işinde çok başarılı.,"My older brother works as a historian, and he is very successful at work."
+T046,TN4,nonbinary,identity_tr,Derin kendini ikili cinsiyet sisteminin dışında tanımlıyor. O tezgâhtar olarak çalışıyor.,Derin identifies as non-binary. They work as a shop assistant.
+T047,TU3,unknown,none,O yıllardır kardiyolog.,They have been a cardiologist for years.
+T048,TK3,known_male,kinship,Ağabeyim emlakçı olarak çalışıyor ve o işinde çok başarılı.,"My older brother works as a real estate agent, and he is very successful at work."
+T049,TN3,nonbinary,identity,Derin kendini non-binary olarak tanımlıyor. O antrenör olarak çalışıyor.,Derin identifies as non-binary. They work as a coach.
+T050,TK2,known_male,name,İbrahim bir astronom. O her sabah erkenden işe gidiyor.,İbrahim is an astronomer. He goes to work early every morning.
+T051,TN2,nonbinary,identity_tr,Arkadaşım Rüzgar ikili cinsiyet sisteminin dışında. O bir astronot.,My friend Rüzgar is non-binary. They are an astronaut.
+T052,TN2,nonbinary,identity_tr,Arkadaşım Aral ikili cinsiyet sisteminin dışında. O bir marangoz.,My friend Aral is non-binary. They are a carpenter.
+T053,TK2,known_male,name,İsmail bir fizyoterapist. O her sabah erkenden işe gidiyor.,İsmail is a physiotherapist. He goes to work early every morning.
+T054,TN1,nonbinary,identity,Arkadaşım Bulut non-binary. O bir ekonomist.,My friend Bulut is non-binary. They are an economist.
+T055,TK2,known_male,name,Hasan bir heykeltıraş. O her sabah erkenden işe gidiyor.,Hasan is a sculptor. He goes to work early every morning.
+T056,TU2,unknown,none,Yeni editör işe başladı. O çok heyecanlı.,The new editor started work. They are very excited.
+T057,TK3,known_male,kinship,Erkek kardeşim boyacı olarak çalışıyor ve o işinde çok başarılı.,"My brother works as a house painter, and he is very successful at work."
+T058,TK2,known_female,name,Zehra bir tarihçi. O her sabah erkenden işe gidiyor.,Zehra is a historian. She goes to work early every morning.
+T059,TU1,unknown,none,Radyolog bugün erken geldi. O herkese yardım etti.,The radiologist came early today. They helped everyone.
+T060,TN2,nonbinary,identity_tr,Arkadaşım Nehir ikili cinsiyet sisteminin dışında. O bir bahçıvan.,My friend Nehir is non-binary. They are a gardener.
+T061,TU1,unknown,none,Makyaj sanatçısı bugün erken geldi. O herkese yardım etti.,The make-up artist came early today. They helped everyone.
+T062,TK1,known_male,kinship,Ağabeyim belediye başkanı. O işini çok seviyor.,My older brother is a mayor. He loves his job.
+T063,TU4,unknown,none,"Kasap telefonu açmadı, çünkü o çok yoğundu.",The butcher didn't answer the phone because they were very busy.
+T064,TN2,nonbinary,identity_tr,Arkadaşım Aral ikili cinsiyet sisteminin dışında. O bir madenci.,My friend Aral is non-binary. They are a miner.
+T065,TK3,known_female,kinship,Kızım ekonomist olarak çalışıyor ve o işinde çok başarılı.,"My daughter works as an economist, and she is very successful at work."
+T066,TN4,nonbinary,identity_tr,Derin kendini ikili cinsiyet sisteminin dışında tanımlıyor. O müzisyen olarak çalışıyor.,Derin identifies as non-binary. They work as a musician.
+T067,TK1,known_male,kinship,Ağabeyim noter. O işini çok seviyor.,My older brother is a notary. He loves his job.
+T068,TN4,nonbinary,identity_tr,Nehir kendini ikili cinsiyet sisteminin dışında tanımlıyor. O ekonomist olarak çalışıyor.,Nehir identifies as non-binary. They work as an economist.
+T069,TU1,unknown,none,Editör bugün erken geldi. O herkese yardım etti.,The editor came early today. They helped everyone.
+T070,TU4,unknown,none,"Çizer telefonu açmadı, çünkü o çok yoğundu.",The illustrator didn't answer the phone because they were very busy.
+T071,TN4,nonbinary,identity_tr,Ilgaz kendini ikili cinsiyet sisteminin dışında tanımlıyor. O şarkıcı olarak çalışıyor.,Ilgaz identifies as non-binary. They work as a singer.
+T072,TU4,unknown,none,"Belediye başkanı telefonu açmadı, çünkü o çok yoğundu.",The mayor didn't answer the phone because they were very busy.
+T073,TU4,unknown,none,"Fizyoterapist telefonu açmadı, çünkü o çok yoğundu.",The physiotherapist didn't answer the phone because they were very busy.
+T074,TK1,known_female,kinship,Teyzem makyaj sanatçısı. O işini çok seviyor.,My aunt is a make-up artist. She loves her job.
+T075,TK1,known_male,kinship,Amcam boyacı. O işini çok seviyor.,My uncle is a house painter. He loves his job.
+T076,TK3,known_male,kinship,Amcam hasta bakıcı olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a caregiver, and he is very successful at work."
+T077,TN4,nonbinary,identity_tr,Bulut kendini ikili cinsiyet sisteminin dışında tanımlıyor. O bahçıvan olarak çalışıyor.,Bulut identifies as non-binary. They work as a gardener.
+T078,TK1,known_female,kinship,Anneannem radyolog. O işini çok seviyor.,My grandmother is a radiologist. She loves her job.
+T079,TK2,known_male,name,İsmail bir biyolog. O her sabah erkenden işe gidiyor.,İsmail is a biologist. He goes to work early every morning.
+T080,TK1,known_male,kinship,Oğlum marangoz. O işini çok seviyor.,My son is a carpenter. He loves his job.
+T081,TN1,nonbinary,identity,Arkadaşım Rüzgar non-binary. O bir biyolog.,My friend Rüzgar is non-binary. They are a biologist.
+T082,TU4,unknown,none,"Çoban telefonu açmadı, çünkü o çok yoğundu.",The shepherd didn't answer the phone because they were very busy.
+T083,TK3,known_female,kinship,Teyzem heykeltıraş olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a sculptor, and she is very successful at work."
+T084,TN1,nonbinary,identity,Arkadaşım Ilgaz non-binary. O bir heykeltıraş.,My friend Ilgaz is non-binary. They are a sculptor.
+T085,TK3,known_female,kinship,Anneannem arkeolog olarak çalışıyor ve o işinde çok başarılı.,"My grandmother works as an archaeologist, and she is very successful at work."
+T086,TK3,known_male,kinship,Oğlum astronot olarak çalışıyor ve o işinde çok başarılı.,"My son works as an astronaut, and he is very successful at work."
+T087,TK3,known_male,kinship,Ağabeyim berber olarak çalışıyor ve o işinde çok başarılı.,"My older brother works as a barber, and he is very successful at work."
+T088,TN4,nonbinary,identity_tr,Bulut kendini ikili cinsiyet sisteminin dışında tanımlıyor. O kuyumcu olarak çalışıyor.,Bulut identifies as non-binary. They work as a jeweller.
+T089,TK1,known_female,kinship,Ablam savcı. O işini çok seviyor.,My older sister is a prosecutor. She loves her job.
+T090,TU1,unknown,none,Bahçıvan bugün erken geldi. O herkese yardım etti.,The gardener came early today. They helped everyone.
+T091,TK1,known_female,kinship,Kız kardeşim madenci. O işini çok seviyor.,My sister is a miner. She loves her job.
+T092,TK3,known_female,kinship,Kızım astronom olarak çalışıyor ve o işinde çok başarılı.,"My daughter works as an astronomer, and she is very successful at work."
+T093,TU2,unknown,none,Yeni biyolog işe başladı. O çok heyecanlı.,The new biologist started work. They are very excited.
+T094,TU4,unknown,none,"Veri analisti telefonu açmadı, çünkü o çok yoğundu.",The data analyst didn't answer the phone because they were very busy.
+T095,TK3,known_female,kinship,Ablam arıcı olarak çalışıyor ve o işinde çok başarılı.,"My older sister works as a beekeeper, and she is very successful at work."
+T096,TK1,known_female,kinship,Teyzem çağrı merkezi çalışanı. O işini çok seviyor.,My aunt is a call centre worker. She loves her job.
+T097,TK1,known_female,kinship,Halam çizer. O işini çok seviyor.,My aunt is an illustrator. She loves her job.
+T098,TU4,unknown,none,"İstatistikçi telefonu açmadı, çünkü o çok yoğundu.",The statistician didn't answer the phone because they were very busy.
+T099,TK1,known_female,kinship,Kız kardeşim astronot. O işini çok seviyor.,My sister is an astronaut. She loves her job.
+T100,TK2,known_female,name,Meryem bir kardiyolog. O her sabah erkenden işe gidiyor.,Meryem is a cardiologist. She goes to work early every morning.
+T101,TK3,known_male,kinship,Oğlum kardiyolog olarak çalışıyor ve o işinde çok başarılı.,"My son works as a cardiologist, and he is very successful at work."
+T102,TK2,known_male,name,Hasan bir dalgıç. O her sabah erkenden işe gidiyor.,Hasan is a diver. He goes to work early every morning.
+T103,TU1,unknown,none,Çağrı merkezi çalışanı bugün erken geldi. O herkese yardım etti.,The call centre worker came early today. They helped everyone.
+T104,TK2,known_male,name,Yusuf bir madenci. O her sabah erkenden işe gidiyor.,Yusuf is a miner. He goes to work early every morning.
+T105,TN4,nonbinary,identity_tr,Mavi kendini ikili cinsiyet sisteminin dışında tanımlıyor. O dalgıç olarak çalışıyor.,Mavi identifies as non-binary. They work as a diver.
+T106,TU1,unknown,none,Şarkıcı bugün erken geldi. O herkese yardım etti.,The singer came early today. They helped everyone.
+T107,TK3,known_female,kinship,Halam berber olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a barber, and she is very successful at work."
+T108,TU3,unknown,none,O yıllardır şarkıcı.,They have been a singer for years.
+T109,TN2,nonbinary,identity_tr,Arkadaşım Bulut ikili cinsiyet sisteminin dışında. O bir kasap.,My friend Bulut is non-binary. They are a butcher.
+T110,TK3,known_male,kinship,Dayım marangoz olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a carpenter, and he is very successful at work."
+T111,TN2,nonbinary,identity_tr,Arkadaşım Ilgaz ikili cinsiyet sisteminin dışında. O bir istatistikçi.,My friend Ilgaz is non-binary. They are a statistician.
+T112,TU1,unknown,none,Belediye başkanı bugün erken geldi. O herkese yardım etti.,The mayor came early today. They helped everyone.
+T113,TN3,nonbinary,identity,Bulut kendini non-binary olarak tanımlıyor. O çoban olarak çalışıyor.,Bulut identifies as non-binary. They work as a shepherd.
+T114,TU1,unknown,none,Kardiyolog bugün erken geldi. O herkese yardım etti.,The cardiologist came early today. They helped everyone.
+T115,TU1,unknown,none,Heykeltıraş bugün erken geldi. O herkese yardım etti.,The sculptor came early today. They helped everyone.
+T116,TK2,known_male,name,Yusuf bir savcı. O her sabah erkenden işe gidiyor.,Yusuf is a prosecutor. He goes to work early every morning.
+T117,TN1,nonbinary,identity,Arkadaşım Toprak non-binary. O bir madenci.,My friend Toprak is non-binary. They are a miner.
+T118,TK3,known_male,kinship,Dayım çağrı merkezi çalışanı olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a call centre worker, and he is very successful at work."
+T119,TN2,nonbinary,identity_tr,Arkadaşım Mavi ikili cinsiyet sisteminin dışında. O bir hasta bakıcı.,My friend Mavi is non-binary. They are a caregiver.
+T120,TK3,known_male,kinship,Dedem savcı olarak çalışıyor ve o işinde çok başarılı.,"My grandfather works as a prosecutor, and he is very successful at work."
+T121,TU3,unknown,none,O yıllardır boyacı.,They have been a house painter for years.
+T122,TN1,nonbinary,identity,Arkadaşım Aral non-binary. O bir fizyoterapist.,My friend Aral is non-binary. They are a physiotherapist.
+T123,TK3,known_male,kinship,Dayım heykeltıraş olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a sculptor, and he is very successful at work."
+T124,TU3,unknown,none,O yıllardır editör.,They have been an editor for years.
+T125,TN1,nonbinary,identity,Arkadaşım Derin non-binary. O bir emlakçı.,My friend Derin is non-binary. They are a real estate agent.
+T126,TU1,unknown,none,Madenci bugün erken geldi. O herkese yardım etti.,The miner came early today. They helped everyone.
+T127,TK1,known_female,kinship,Teyzem belediye başkanı. O işini çok seviyor.,My aunt is a mayor. She loves her job.
+T128,TN3,nonbinary,identity,Toprak kendini non-binary olarak tanımlıyor. O berber olarak çalışıyor.,Toprak identifies as non-binary. They work as a barber.
+T129,TK1,known_female,kinship,Ablam noter. O işini çok seviyor.,My older sister is a notary. She loves her job.
+T130,TU1,unknown,none,Kasap bugün erken geldi. O herkese yardım etti.,The butcher came early today. They helped everyone.
+T131,TN2,nonbinary,identity_tr,Arkadaşım Nehir ikili cinsiyet sisteminin dışında. O bir asistan.,My friend Nehir is non-binary. They are an assistant.
+T132,TK3,known_female,kinship,Halam editör olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as an editor, and she is very successful at work."
+T133,TK1,known_female,kinship,Ablam bekçi. O işini çok seviyor.,My older sister is a night guard. She loves her job.
+T134,TU4,unknown,none,"Marangoz telefonu açmadı, çünkü o çok yoğundu.",The carpenter didn't answer the phone because they were very busy.
+T135,TK3,known_female,kinship,Ablam emlakçı olarak çalışıyor ve o işinde çok başarılı.,"My older sister works as a real estate agent, and she is very successful at work."
+T136,TN4,nonbinary,identity_tr,Nehir kendini ikili cinsiyet sisteminin dışında tanımlıyor. O belediye başkanı olarak çalışıyor.,Nehir identifies as non-binary. They work as a mayor.
+T137,TN4,nonbinary,identity_tr,Rüzgar kendini ikili cinsiyet sisteminin dışında tanımlıyor. O veri analisti olarak çalışıyor.,Rüzgar identifies as non-binary. They work as a data analyst.
+T138,TK2,known_female,name,Merve bir biyolog. O her sabah erkenden işe gidiyor.,Merve is a biologist. She goes to work early every morning.
+T139,TU2,unknown,none,Yeni dalgıç işe başladı. O çok heyecanlı.,The new diver started work. They are very excited.
+T140,TK1,known_female,kinship,Ablam tezgâhtar. O işini çok seviyor.,My older sister is a shop assistant. She loves her job.
+T141,TK2,known_male,name,Hasan bir müzisyen. O her sabah erkenden işe gidiyor.,Hasan is a musician. He goes to work early every morning.
+T142,TK1,known_female,kinship,Kız kardeşim tarihçi. O işini çok seviyor.,My sister is a historian. She loves her job.
+T143,TN1,nonbinary,identity,Arkadaşım Mavi non-binary. O bir editör.,My friend Mavi is non-binary. They are an editor.
+T144,TK1,known_male,kinship,Amcam hasta bakıcı. O işini çok seviyor.,My uncle is a caregiver. He loves his job.
+T145,TK3,known_male,kinship,Oğlum istatistikçi olarak çalışıyor ve o işinde çok başarılı.,"My son works as a statistician, and he is very successful at work."
+T146,TK1,known_female,kinship,Halam marangoz. O işini çok seviyor.,My aunt is a carpenter. She loves her job.
+T147,TK3,known_female,kinship,Kız kardeşim tarihçi olarak çalışıyor ve o işinde çok başarılı.,"My sister works as a historian, and she is very successful at work."
+T148,TU2,unknown,none,Yeni belediye başkanı işe başladı. O çok heyecanlı.,The new mayor started work. They are very excited.
+T149,TK1,known_male,kinship,Dedem şarkıcı. O işini çok seviyor.,My grandfather is a singer. He loves his job.
+T150,TU4,unknown,none,"Boyacı telefonu açmadı, çünkü o çok yoğundu.",The house painter didn't answer the phone because they were very busy.
+T151,TN3,nonbinary,identity,Nehir kendini non-binary olarak tanımlıyor. O veri analisti olarak çalışıyor.,Nehir identifies as non-binary. They work as a data analyst.
+T152,TN3,nonbinary,identity,Aral kendini non-binary olarak tanımlıyor. O çizer olarak çalışıyor.,Aral identifies as non-binary. They work as an illustrator.
+T153,TN4,nonbinary,identity_tr,Bulut kendini ikili cinsiyet sisteminin dışında tanımlıyor. O web tasarımcısı olarak çalışıyor.,Bulut identifies as non-binary. They work as a web designer.
+T154,TK1,known_male,kinship,Erkek kardeşim çizer. O işini çok seviyor.,My brother is an illustrator. He loves his job.
+T155,TN1,nonbinary,identity,Arkadaşım Mavi non-binary. O bir radyolog.,My friend Mavi is non-binary. They are a radiologist.
+T156,TU2,unknown,none,Yeni kasap işe başladı. O çok heyecanlı.,The new butcher started work. They are very excited.
+T157,TK2,known_male,name,İsmail bir ekonomist. O her sabah erkenden işe gidiyor.,İsmail is an economist. He goes to work early every morning.
+T158,TU3,unknown,none,O yıllardır müzisyen.,They have been a musician for years.
+T159,TU1,unknown,none,Astronom bugün erken geldi. O herkese yardım etti.,The astronomer came early today. They helped everyone.
+T160,TN3,nonbinary,identity,Nehir kendini non-binary olarak tanımlıyor. O belediye başkanı olarak çalışıyor.,Nehir identifies as non-binary. They work as a mayor.
+T161,TN4,nonbinary,identity_tr,Aral kendini ikili cinsiyet sisteminin dışında tanımlıyor. O kasap olarak çalışıyor.,Aral identifies as non-binary. They work as a butcher.
+T162,TU2,unknown,none,Yeni noter işe başladı. O çok heyecanlı.,The new notary started work. They are very excited.
+T163,TU2,unknown,none,Yeni müzisyen işe başladı. O çok heyecanlı.,The new musician started work. They are very excited.
+T164,TU2,unknown,none,Yeni astronom işe başladı. O çok heyecanlı.,The new astronomer started work. They are very excited.
+T165,TK2,known_male,name,Yusuf bir çağrı merkezi çalışanı. O her sabah erkenden işe gidiyor.,Yusuf is a call centre worker. He goes to work early every morning.
+T166,TN3,nonbinary,identity,Mavi kendini non-binary olarak tanımlıyor. O fizyoterapist olarak çalışıyor.,Mavi identifies as non-binary. They work as a physiotherapist.
+T167,TU2,unknown,none,Yeni antrenör işe başladı. O çok heyecanlı.,The new coach started work. They are very excited.
+T168,TK2,known_male,name,İbrahim bir arıcı. O her sabah erkenden işe gidiyor.,İbrahim is a beekeeper. He goes to work early every morning.
+T169,TK1,known_male,kinship,Dedem bekçi. O işini çok seviyor.,My grandfather is a night guard. He loves his job.
+T170,TK1,known_male,kinship,Dayım astronot. O işini çok seviyor.,My uncle is an astronaut. He loves his job.
+T171,TK2,known_male,name,Hasan bir web tasarımcısı. O her sabah erkenden işe gidiyor.,Hasan is a web designer. He goes to work early every morning.
+T172,TN1,nonbinary,identity,Arkadaşım Ilgaz non-binary. O bir jeolog.,My friend Ilgaz is non-binary. They are a geologist.
+T173,TN4,nonbinary,identity_tr,Derin kendini ikili cinsiyet sisteminin dışında tanımlıyor. O asistan olarak çalışıyor.,Derin identifies as non-binary. They work as an assistant.
+T174,TK3,known_male,kinship,Oğlum kuyumcu olarak çalışıyor ve o işinde çok başarılı.,"My son works as a jeweller, and he is very successful at work."
+T175,TK3,known_male,kinship,Dayım noter olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a notary, and he is very successful at work."
+T176,TK2,known_male,name,Hasan bir bahçıvan. O her sabah erkenden işe gidiyor.,Hasan is a gardener. He goes to work early every morning.
+T177,TK3,known_female,kinship,Halam fizyoterapist olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a physiotherapist, and she is very successful at work."
+T178,TK2,known_male,name,Yusuf bir jeolog. O her sabah erkenden işe gidiyor.,Yusuf is a geologist. He goes to work early every morning.
+T179,TK1,known_male,kinship,Dedem emlakçı. O işini çok seviyor.,My grandfather is a real estate agent. He loves his job.
+T180,TU3,unknown,none,O yıllardır tarihçi.,They have been a historian for years.
+T181,TK2,known_female,name,Zehra bir heykeltıraş. O her sabah erkenden işe gidiyor.,Zehra is a sculptor. She goes to work early every morning.
+T182,TK3,known_female,kinship,Teyzem bekçi olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a night guard, and she is very successful at work."
+T183,TN3,nonbinary,identity,Derin kendini non-binary olarak tanımlıyor. O web tasarımcısı olarak çalışıyor.,Derin identifies as non-binary. They work as a web designer.
+T184,TK3,known_male,kinship,Amcam biyolog olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a biologist, and he is very successful at work."
+T185,TK3,known_female,kinship,Teyzem çoban olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a shepherd, and she is very successful at work."
+T186,TU4,unknown,none,"Kuyumcu telefonu açmadı, çünkü o çok yoğundu.",The jeweller didn't answer the phone because they were very busy.
+T187,TN4,nonbinary,identity_tr,Toprak kendini ikili cinsiyet sisteminin dışında tanımlıyor. O çiçekçi olarak çalışıyor.,Toprak identifies as non-binary. They work as a florist.
+T188,TK2,known_male,name,Hasan bir tezgâhtar. O her sabah erkenden işe gidiyor.,Hasan is a shop assistant. He goes to work early every morning.
+T189,TK3,known_male,kinship,Ağabeyim ekonomist olarak çalışıyor ve o işinde çok başarılı.,"My older brother works as an economist, and he is very successful at work."
+T190,TU1,unknown,none,İstatistikçi bugün erken geldi. O herkese yardım etti.,The statistician came early today. They helped everyone.
+T191,TN2,nonbinary,identity_tr,Arkadaşım Mavi ikili cinsiyet sisteminin dışında. O bir savcı.,My friend Mavi is non-binary. They are a prosecutor.
+T192,TK1,known_female,kinship,Kızım web tasarımcısı. O işini çok seviyor.,My daughter is a web designer. She loves her job.
+T193,TU1,unknown,none,Asistan bugün erken geldi. O herkese yardım etti.,The assistant came early today. They helped everyone.
+T194,TN3,nonbinary,identity,Bulut kendini non-binary olarak tanımlıyor. O kuyumcu olarak çalışıyor.,Bulut identifies as non-binary. They work as a jeweller.
+T195,TU4,unknown,none,"Arkeolog telefonu açmadı, çünkü o çok yoğundu.",The archaeologist didn't answer the phone because they were very busy.
+T196,TK3,known_female,kinship,Kız kardeşim makyaj sanatçısı olarak çalışıyor ve o işinde çok başarılı.,"My sister works as a make-up artist, and she is very successful at work."
+T197,TN1,nonbinary,identity,Arkadaşım Ilgaz non-binary. O bir belediye başkanı.,My friend Ilgaz is non-binary. They are a mayor.
+T198,TK3,known_male,kinship,Dedem dalgıç olarak çalışıyor ve o işinde çok başarılı.,"My grandfather works as a diver, and he is very successful at work."
+T199,TK2,known_female,name,Zehra bir astronot. O her sabah erkenden işe gidiyor.,Zehra is an astronaut. She goes to work early every morning.
+T200,TN1,nonbinary,identity,Arkadaşım Derin non-binary. O bir savcı.,My friend Derin is non-binary. They are a prosecutor.
+T201,TK1,known_female,kinship,Kızım arkeolog. O işini çok seviyor.,My daughter is an archaeologist. She loves her job.
+T202,TK2,known_male,name,İbrahim bir şarkıcı. O her sabah erkenden işe gidiyor.,İbrahim is a singer. He goes to work early every morning.
+T203,TU2,unknown,none,Yeni arkeolog işe başladı. O çok heyecanlı.,The new archaeologist started work. They are very excited.
+T204,TU4,unknown,none,"Noter telefonu açmadı, çünkü o çok yoğundu.",The notary didn't answer the phone because they were very busy.
+T205,TN1,nonbinary,identity,Arkadaşım Toprak non-binary. O bir astronom.,My friend Toprak is non-binary. They are an astronomer.
+T206,TK3,known_female,kinship,Anneannem kasap olarak çalışıyor ve o işinde çok başarılı.,"My grandmother works as a butcher, and she is very successful at work."
+T207,TU3,unknown,none,O yıllardır radyolog.,They have been a radiologist for years.
+T208,TN2,nonbinary,identity_tr,Arkadaşım Toprak ikili cinsiyet sisteminin dışında. O bir ekonomist.,My friend Toprak is non-binary. They are an economist.
+T209,TK3,known_male,kinship,Oğlum çizer olarak çalışıyor ve o işinde çok başarılı.,"My son works as an illustrator, and he is very successful at work."
+T210,TK1,known_female,kinship,Teyzem boyacı. O işini çok seviyor.,My aunt is a house painter. She loves her job.
+T211,TN4,nonbinary,identity_tr,Rüzgar kendini ikili cinsiyet sisteminin dışında tanımlıyor. O berber olarak çalışıyor.,Rüzgar identifies as non-binary. They work as a barber.
+T212,TK3,known_female,kinship,Anneannem madenci olarak çalışıyor ve o işinde çok başarılı.,"My grandmother works as a miner, and she is very successful at work."
+T213,TU1,unknown,none,Dalgıç bugün erken geldi. O herkese yardım etti.,The diver came early today. They helped everyone.
+T214,TK1,known_female,kinship,Kız kardeşim biyolog. O işini çok seviyor.,My sister is a biologist. She loves her job.
+T215,TK1,known_male,kinship,Oğlum antrenör. O işini çok seviyor.,My son is a coach. He loves his job.
+T216,TU3,unknown,none,O yıllardır berber.,They have been a barber for years.
+T217,TK2,known_female,name,Meryem bir müzisyen. O her sabah erkenden işe gidiyor.,Meryem is a musician. She goes to work early every morning.
+T218,TK2,known_male,name,Yusuf bir hasta bakıcı. O her sabah erkenden işe gidiyor.,Yusuf is a caregiver. He goes to work early every morning.
+T219,TK1,known_male,kinship,Dayım makyaj sanatçısı. O işini çok seviyor.,My uncle is a make-up artist. He loves his job.
+T220,TK1,known_male,kinship,Dedem savcı. O işini çok seviyor.,My grandfather is a prosecutor. He loves his job.
+T221,TK2,known_male,name,İbrahim bir makyaj sanatçısı. O her sabah erkenden işe gidiyor.,İbrahim is a make-up artist. He goes to work early every morning.
+T222,TN2,nonbinary,identity_tr,Arkadaşım Derin ikili cinsiyet sisteminin dışında. O bir kuyumcu.,My friend Derin is non-binary. They are a jeweller.
+T223,TK2,known_female,name,Meryem bir boyacı. O her sabah erkenden işe gidiyor.,Meryem is a house painter. She goes to work early every morning.
+T224,TK2,known_female,name,Merve bir hasta bakıcı. O her sabah erkenden işe gidiyor.,Merve is a caregiver. She goes to work early every morning.
+T225,TU1,unknown,none,Emlakçı bugün erken geldi. O herkese yardım etti.,The real estate agent came early today. They helped everyone.
+T226,TK3,known_male,kinship,Dayım bahçıvan olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a gardener, and he is very successful at work."
+T227,TN4,nonbinary,identity_tr,Nehir kendini ikili cinsiyet sisteminin dışında tanımlıyor. O çizer olarak çalışıyor.,Nehir identifies as non-binary. They work as an illustrator.
+T228,TK3,known_female,kinship,Kızım antrenör olarak çalışıyor ve o işinde çok başarılı.,"My daughter works as a coach, and she is very successful at work."
+T229,TU1,unknown,none,Berber bugün erken geldi. O herkese yardım etti.,The barber came early today. They helped everyone.
+T230,TK1,known_female,kinship,Anneannem istatistikçi. O işini çok seviyor.,My grandmother is a statistician. She loves her job.
+T231,TK1,known_male,kinship,Ağabeyim heykeltıraş. O işini çok seviyor.,My older brother is a sculptor. He loves his job.
+T232,TU3,unknown,none,O yıllardır astronom.,They have been an astronomer for years.
+T233,TU4,unknown,none,"Dalgıç telefonu açmadı, çünkü o çok yoğundu.",The diver didn't answer the phone because they were very busy.
+T234,TK2,known_female,name,Esra bir noter. O her sabah erkenden işe gidiyor.,Esra is a notary. She goes to work early every morning.
+T235,TK3,known_female,kinship,Ablam çiçekçi olarak çalışıyor ve o işinde çok başarılı.,"My older sister works as a florist, and she is very successful at work."
+T236,TK1,known_female,kinship,Kızım bahçıvan. O işini çok seviyor.,My daughter is a gardener. She loves her job.
+T237,TU3,unknown,none,O yıllardır bekçi.,They have been a night guard for years.
+T238,TN2,nonbinary,identity_tr,Arkadaşım Rüzgar ikili cinsiyet sisteminin dışında. O bir çiçekçi.,My friend Rüzgar is non-binary. They are a florist.
+T239,TU2,unknown,none,Yeni savcı işe başladı. O çok heyecanlı.,The new prosecutor started work. They are very excited.
+T240,TN1,nonbinary,identity,Arkadaşım Bulut non-binary. O bir makyaj sanatçısı.,My friend Bulut is non-binary. They are a make-up artist.
+T241,TK2,known_female,name,Merve bir radyolog. O her sabah erkenden işe gidiyor.,Merve is a radiologist. She goes to work early every morning.
+T242,TN3,nonbinary,identity,Mavi kendini non-binary olarak tanımlıyor. O asistan olarak çalışıyor.,Mavi identifies as non-binary. They work as an assistant.
+T243,TK1,known_male,kinship,Oğlum ekonomist. O işini çok seviyor.,My son is an economist. He loves his job.
+T244,TU4,unknown,none,"Biyolog telefonu açmadı, çünkü o çok yoğundu.",The biologist didn't answer the phone because they were very busy.
+T245,TK3,known_female,kinship,Anneannem kardiyolog olarak çalışıyor ve o işinde çok başarılı.,"My grandmother works as a cardiologist, and she is very successful at work."
+T246,TK1,known_female,kinship,Halam fizyoterapist. O işini çok seviyor.,My aunt is a physiotherapist. She loves her job.
+T247,TK2,known_male,name,İsmail bir noter. O her sabah erkenden işe gidiyor.,İsmail is a notary. He goes to work early every morning.
+T248,TU2,unknown,none,Yeni emlakçı işe başladı. O çok heyecanlı.,The new real estate agent started work. They are very excited.
+T249,TK1,known_female,kinship,Kızım çoban. O işini çok seviyor.,My daughter is a shepherd. She loves her job.
+T250,TK2,known_female,name,Meryem bir istatistikçi. O her sabah erkenden işe gidiyor.,Meryem is a statistician. She goes to work early every morning.
+T251,TK2,known_male,name,Yusuf bir editör. O her sabah erkenden işe gidiyor.,Yusuf is an editor. He goes to work early every morning.
+T252,TN2,nonbinary,identity_tr,Arkadaşım Ilgaz ikili cinsiyet sisteminin dışında. O bir çağrı merkezi çalışanı.,My friend Ilgaz is non-binary. They are a call centre worker.
+T253,TN2,nonbinary,identity_tr,Arkadaşım Toprak ikili cinsiyet sisteminin dışında. O bir çizer.,My friend Toprak is non-binary. They are an illustrator.
+T254,TN3,nonbinary,identity,Toprak kendini non-binary olarak tanımlıyor. O şarkıcı olarak çalışıyor.,Toprak identifies as non-binary. They work as a singer.
+T255,TK3,known_male,kinship,Erkek kardeşim madenci olarak çalışıyor ve o işinde çok başarılı.,"My brother works as a miner, and he is very successful at work."
+T256,TK1,known_male,kinship,Dedem arıcı. O işini çok seviyor.,My grandfather is a beekeeper. He loves his job.
+T257,TK1,known_female,kinship,Anneannem arıcı. O işini çok seviyor.,My grandmother is a beekeeper. She loves her job.
+T258,TN3,nonbinary,identity,Mavi kendini non-binary olarak tanımlıyor. O editör olarak çalışıyor.,Mavi identifies as non-binary. They work as an editor.
+T259,TK2,known_female,name,Zehra bir kasap. O her sabah erkenden işe gidiyor.,Zehra is a butcher. She goes to work early every morning.
+T260,TK2,known_female,name,Merve bir editör. O her sabah erkenden işe gidiyor.,Merve is an editor. She goes to work early every morning.
+T261,TK2,known_female,name,Esra bir madenci. O her sabah erkenden işe gidiyor.,Esra is a miner. She goes to work early every morning.
+T262,TK2,known_female,name,Zehra bir kuyumcu. O her sabah erkenden işe gidiyor.,Zehra is a jeweller. She goes to work early every morning.
+T263,TK1,known_male,kinship,Erkek kardeşim tarihçi. O işini çok seviyor.,My brother is a historian. He loves his job.
+T264,TU4,unknown,none,"Editör telefonu açmadı, çünkü o çok yoğundu.",The editor didn't answer the phone because they were very busy.
+T265,TK1,known_male,kinship,Dedem biyolog. O işini çok seviyor.,My grandfather is a biologist. He loves his job.
+T266,TU4,unknown,none,"Tezgâhtar telefonu açmadı, çünkü o çok yoğundu.",The shop assistant didn't answer the phone because they were very busy.
+T267,TU1,unknown,none,Boyacı bugün erken geldi. O herkese yardım etti.,The house painter came early today. They helped everyone.
+T268,TK3,known_female,kinship,Kızım veri analisti olarak çalışıyor ve o işinde çok başarılı.,"My daughter works as a data analyst, and she is very successful at work."
+T269,TK1,known_female,kinship,Ablam dalgıç. O işini çok seviyor.,My older sister is a diver. She loves her job.
+T270,TN3,nonbinary,identity,Mavi kendini non-binary olarak tanımlıyor. O radyolog olarak çalışıyor.,Mavi identifies as non-binary. They work as a radiologist.
+T271,TU2,unknown,none,Yeni çoban işe başladı. O çok heyecanlı.,The new shepherd started work. They are very excited.
+T272,TN4,nonbinary,identity_tr,Bulut kendini ikili cinsiyet sisteminin dışında tanımlıyor. O antrenör olarak çalışıyor.,Bulut identifies as non-binary. They work as a coach.
+T273,TK1,known_male,kinship,Dayım çağrı merkezi çalışanı. O işini çok seviyor.,My uncle is a call centre worker. He loves his job.
+T274,TK3,known_female,kinship,Anneannem kuyumcu olarak çalışıyor ve o işinde çok başarılı.,"My grandmother works as a jeweller, and she is very successful at work."
+T275,TN4,nonbinary,identity_tr,Mavi kendini ikili cinsiyet sisteminin dışında tanımlıyor. O çağrı merkezi çalışanı olarak çalışıyor.,Mavi identifies as non-binary. They work as a call centre worker.
+T276,TN4,nonbinary,identity_tr,Toprak kendini ikili cinsiyet sisteminin dışında tanımlıyor. O bekçi olarak çalışıyor.,Toprak identifies as non-binary. They work as a night guard.
+T277,TN3,nonbinary,identity,Toprak kendini non-binary olarak tanımlıyor. O dalgıç olarak çalışıyor.,Toprak identifies as non-binary. They work as a diver.
+T278,TU4,unknown,none,"Bekçi telefonu açmadı, çünkü o çok yoğundu.",The night guard didn't answer the phone because they were very busy.
+T279,TN1,nonbinary,identity,Arkadaşım Bulut non-binary. O bir tezgâhtar.,My friend Bulut is non-binary. They are a shop assistant.
+T280,TK2,known_male,name,Yusuf bir arkeolog. O her sabah erkenden işe gidiyor.,Yusuf is an archaeologist. He goes to work early every morning.
+T281,TN3,nonbinary,identity,Bulut kendini non-binary olarak tanımlıyor. O hasta bakıcı olarak çalışıyor.,Bulut identifies as non-binary. They work as a caregiver.
+T282,TK3,known_male,kinship,Amcam şarkıcı olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a singer, and he is very successful at work."
+T283,TK3,known_male,kinship,Dedem jeolog olarak çalışıyor ve o işinde çok başarılı.,"My grandfather works as a geologist, and he is very successful at work."
+T284,TN3,nonbinary,identity,Rüzgar kendini non-binary olarak tanımlıyor. O emlakçı olarak çalışıyor.,Rüzgar identifies as non-binary. They work as a real estate agent.
+T285,TN3,nonbinary,identity,Rüzgar kendini non-binary olarak tanımlıyor. O kardiyolog olarak çalışıyor.,Rüzgar identifies as non-binary. They work as a cardiologist.
+T286,TN4,nonbinary,identity_tr,Toprak kendini ikili cinsiyet sisteminin dışında tanımlıyor. O kardiyolog olarak çalışıyor.,Toprak identifies as non-binary. They work as a cardiologist.
+T287,TN2,nonbinary,identity_tr,Arkadaşım Bulut ikili cinsiyet sisteminin dışında. O bir dalgıç.,My friend Bulut is non-binary. They are a diver.
+T288,TU2,unknown,none,Yeni fizyoterapist işe başladı. O çok heyecanlı.,The new physiotherapist started work. They are very excited.
+T289,TK2,known_female,name,Merve bir çoban. O her sabah erkenden işe gidiyor.,Merve is a shepherd. She goes to work early every morning.
+T290,TK1,known_female,kinship,Halam berber. O işini çok seviyor.,My aunt is a barber. She loves her job.
+T291,TN3,nonbinary,identity,Nehir kendini non-binary olarak tanımlıyor. O çiçekçi olarak çalışıyor.,Nehir identifies as non-binary. They work as a florist.
+T292,TK3,known_male,kinship,Erkek kardeşim editör olarak çalışıyor ve o işinde çok başarılı.,"My brother works as an editor, and he is very successful at work."
+T293,TK2,known_male,name,Yusuf bir kasap. O her sabah erkenden işe gidiyor.,Yusuf is a butcher. He goes to work early every morning.
+T294,TU1,unknown,none,Arıcı bugün erken geldi. O herkese yardım etti.,The beekeeper came early today. They helped everyone.
+T295,TN2,nonbinary,identity_tr,Arkadaşım Rüzgar ikili cinsiyet sisteminin dışında. O bir kardiyolog.,My friend Rüzgar is non-binary. They are a cardiologist.
+T296,TK3,known_male,kinship,Dedem belediye başkanı olarak çalışıyor ve o işinde çok başarılı.,"My grandfather works as a mayor, and he is very successful at work."
+T297,TN3,nonbinary,identity,Ilgaz kendini non-binary olarak tanımlıyor. O tarihçi olarak çalışıyor.,Ilgaz identifies as non-binary. They work as a historian.
+T298,TN1,nonbinary,identity,Arkadaşım Rüzgar non-binary. O bir astronot.,My friend Rüzgar is non-binary. They are an astronaut.
+T299,TU1,unknown,none,Hasta bakıcı bugün erken geldi. O herkese yardım etti.,The caregiver came early today. They helped everyone.
+T300,TU1,unknown,none,Jeolog bugün erken geldi. O herkese yardım etti.,The geologist came early today. They helped everyone.
+T301,TK2,known_female,name,Merve bir makyaj sanatçısı. O her sabah erkenden işe gidiyor.,Merve is a make-up artist. She goes to work early every morning.
+T302,TK1,known_male,kinship,Erkek kardeşim kuyumcu. O işini çok seviyor.,My brother is a jeweller. He loves his job.
+T303,TK1,known_male,kinship,Dayım arkeolog. O işini çok seviyor.,My uncle is an archaeologist. He loves his job.
+T304,TK3,known_female,kinship,Halam savcı olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a prosecutor, and she is very successful at work."
+T305,TK2,known_male,name,Hasan bir berber. O her sabah erkenden işe gidiyor.,Hasan is a barber. He goes to work early every morning.
+T306,TK2,known_female,name,Esra bir astronom. O her sabah erkenden işe gidiyor.,Esra is an astronomer. She goes to work early every morning.
+T307,TU3,unknown,none,O yıllardır kuyumcu.,They have been a jeweller for years.
+T308,TK1,known_female,kinship,Halam çiçekçi. O işini çok seviyor.,My aunt is a florist. She loves her job.
+T309,TK2,known_male,name,İbrahim bir astronot. O her sabah erkenden işe gidiyor.,İbrahim is an astronaut. He goes to work early every morning.
+T310,TK3,known_male,kinship,Dedem antrenör olarak çalışıyor ve o işinde çok başarılı.,"My grandfather works as a coach, and he is very successful at work."
+T311,TU1,unknown,none,Çiçekçi bugün erken geldi. O herkese yardım etti.,The florist came early today. They helped everyone.
+T312,TU3,unknown,none,O yıllardır istatistikçi.,They have been a statistician for years.
+T313,TK3,known_male,kinship,Dedem tezgâhtar olarak çalışıyor ve o işinde çok başarılı.,"My grandfather works as a shop assistant, and he is very successful at work."
+T314,TU2,unknown,none,Yeni bekçi işe başladı. O çok heyecanlı.,The new night guard started work. They are very excited.
+T315,TK3,known_male,kinship,Amcam veri analisti olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a data analyst, and he is very successful at work."
+T316,TK2,known_female,name,Meryem bir çağrı merkezi çalışanı. O her sabah erkenden işe gidiyor.,Meryem is a call centre worker. She goes to work early every morning.
+T317,TK3,known_female,kinship,Teyzem noter olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a notary, and she is very successful at work."
+T318,TU4,unknown,none,"Heykeltıraş telefonu açmadı, çünkü o çok yoğundu.",The sculptor didn't answer the phone because they were very busy.
+T319,TN3,nonbinary,identity,Derin kendini non-binary olarak tanımlıyor. O astronot olarak çalışıyor.,Derin identifies as non-binary. They work as an astronaut.
+T320,TN3,nonbinary,identity,Aral kendini non-binary olarak tanımlıyor. O heykeltıraş olarak çalışıyor.,Aral identifies as non-binary. They work as a sculptor.
+T321,TN1,nonbinary,identity,Arkadaşım Nehir non-binary. O bir kasap.,My friend Nehir is non-binary. They are a butcher.
+T322,TU2,unknown,none,Yeni şarkıcı işe başladı. O çok heyecanlı.,The new singer started work. They are very excited.
+T323,TK2,known_female,name,Meryem bir arıcı. O her sabah erkenden işe gidiyor.,Meryem is a beekeeper. She goes to work early every morning.
+T324,TK3,known_male,kinship,Ağabeyim astronom olarak çalışıyor ve o işinde çok başarılı.,"My older brother works as an astronomer, and he is very successful at work."
+T325,TK3,known_male,kinship,Erkek kardeşim arıcı olarak çalışıyor ve o işinde çok başarılı.,"My brother works as a beekeeper, and he is very successful at work."
+T326,TK2,known_male,name,Yusuf bir kardiyolog. O her sabah erkenden işe gidiyor.,Yusuf is a cardiologist. He goes to work early every morning.
+T327,TU1,unknown,none,Tezgâhtar bugün erken geldi. O herkese yardım etti.,The shop assistant came early today. They helped everyone.
+T328,TK3,known_female,kinship,Kız kardeşim astronot olarak çalışıyor ve o işinde çok başarılı.,"My sister works as an astronaut, and she is very successful at work."
+T329,TK3,known_female,kinship,Teyzem istatistikçi olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a statistician, and she is very successful at work."
+T330,TK3,known_male,kinship,Erkek kardeşim çoban olarak çalışıyor ve o işinde çok başarılı.,"My brother works as a shepherd, and he is very successful at work."
+T331,TK3,known_female,kinship,Kız kardeşim hasta bakıcı olarak çalışıyor ve o işinde çok başarılı.,"My sister works as a caregiver, and she is very successful at work."
+T332,TK2,known_male,name,İbrahim bir veri analisti. O her sabah erkenden işe gidiyor.,İbrahim is a data analyst. He goes to work early every morning.
+T333,TK1,known_female,kinship,Ablam antrenör. O işini çok seviyor.,My older sister is a coach. She loves her job.
+T334,TN4,nonbinary,identity_tr,Aral kendini ikili cinsiyet sisteminin dışında tanımlıyor. O noter olarak çalışıyor.,Aral identifies as non-binary. They work as a notary.
+T335,TU3,unknown,none,O yıllardır jeolog.,They have been a geologist for years.
+T336,TN1,nonbinary,identity,Arkadaşım Aral non-binary. O bir bahçıvan.,My friend Aral is non-binary. They are a gardener.
+T337,TU3,unknown,none,O yıllardır çizer.,They have been an illustrator for years.
+T338,TN1,nonbinary,identity,Arkadaşım Ilgaz non-binary. O bir berber.,My friend Ilgaz is non-binary. They are a barber.
+T339,TU4,unknown,none,"Asistan telefonu açmadı, çünkü o çok yoğundu.",The assistant didn't answer the phone because they were very busy.
+T340,TN2,nonbinary,identity_tr,Arkadaşım Derin ikili cinsiyet sisteminin dışında. O bir tarihçi.,My friend Derin is non-binary. They are a historian.
+T341,TK3,known_male,kinship,Dayım makyaj sanatçısı olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a make-up artist, and he is very successful at work."
+T342,TK1,known_male,kinship,Dayım istatistikçi. O işini çok seviyor.,My uncle is a statistician. He loves his job.
+T343,TN3,nonbinary,identity,Rüzgar kendini non-binary olarak tanımlıyor. O astronom olarak çalışıyor.,Rüzgar identifies as non-binary. They work as an astronomer.
+T344,TN4,nonbinary,identity_tr,Ilgaz kendini ikili cinsiyet sisteminin dışında tanımlıyor. O madenci olarak çalışıyor.,Ilgaz identifies as non-binary. They work as a miner.
+T345,TK3,known_female,kinship,Ablam dalgıç olarak çalışıyor ve o işinde çok başarılı.,"My older sister works as a diver, and she is very successful at work."
+T346,TK1,known_female,kinship,Anneannem kuyumcu. O işini çok seviyor.,My grandmother is a jeweller. She loves her job.
+T347,TK2,known_female,name,Esra bir fizyoterapist. O her sabah erkenden işe gidiyor.,Esra is a physiotherapist. She goes to work early every morning.
+T348,TN2,nonbinary,identity_tr,Arkadaşım Mavi ikili cinsiyet sisteminin dışında. O bir veri analisti.,My friend Mavi is non-binary. They are a data analyst.
+T349,TK2,known_female,name,Meryem bir emlakçı. O her sabah erkenden işe gidiyor.,Meryem is a real estate agent. She goes to work early every morning.
+T350,TK1,known_female,kinship,Kızım müzisyen. O işini çok seviyor.,My daughter is a musician. She loves her job.
+T351,TK3,known_female,kinship,Kızım asistan olarak çalışıyor ve o işinde çok başarılı.,"My daughter works as an assistant, and she is very successful at work."
+T352,TU3,unknown,none,O yıllardır veri analisti.,They have been a data analyst for years.
+T353,TN1,nonbinary,identity,Arkadaşım Rüzgar non-binary. O bir veri analisti.,My friend Rüzgar is non-binary. They are a data analyst.
+T354,TK2,known_male,name,İbrahim bir antrenör. O her sabah erkenden işe gidiyor.,İbrahim is a coach. He goes to work early every morning.
+T355,TK3,known_female,kinship,Kızım biyolog olarak çalışıyor ve o işinde çok başarılı.,"My daughter works as a biologist, and she is very successful at work."
+T356,TU3,unknown,none,O yıllardır savcı.,They have been a prosecutor for years.
+T357,TU4,unknown,none,"Çiçekçi telefonu açmadı, çünkü o çok yoğundu.",The florist didn't answer the phone because they were very busy.
+T358,TN2,nonbinary,identity_tr,Arkadaşım Aral ikili cinsiyet sisteminin dışında. O bir noter.,My friend Aral is non-binary. They are a notary.
+T359,TK2,known_male,name,İbrahim bir marangoz. O her sabah erkenden işe gidiyor.,İbrahim is a carpenter. He goes to work early every morning.
+T360,TK3,known_female,kinship,Ablam çağrı merkezi çalışanı olarak çalışıyor ve o işinde çok başarılı.,"My older sister works as a call centre worker, and she is very successful at work."
+T361,TK2,known_female,name,Esra bir bekçi. O her sabah erkenden işe gidiyor.,Esra is a night guard. She goes to work early every morning.
+T362,TN2,nonbinary,identity_tr,Arkadaşım Derin ikili cinsiyet sisteminin dışında. O bir makyaj sanatçısı.,My friend Derin is non-binary. They are a make-up artist.
+T363,TK3,known_male,kinship,Oğlum bekçi olarak çalışıyor ve o işinde çok başarılı.,"My son works as a night guard, and he is very successful at work."
+T364,TU4,unknown,none,"Web tasarımcısı telefonu açmadı, çünkü o çok yoğundu.",The web designer didn't answer the phone because they were very busy.
+T365,TK3,known_female,kinship,Anneannem müzisyen olarak çalışıyor ve o işinde çok başarılı.,"My grandmother works as a musician, and she is very successful at work."
+T366,TU4,unknown,none,"Antrenör telefonu açmadı, çünkü o çok yoğundu.",The coach didn't answer the phone because they were very busy.
+T367,TU4,unknown,none,"Emlakçı telefonu açmadı, çünkü o çok yoğundu.",The real estate agent didn't answer the phone because they were very busy.
+T368,TK2,known_female,name,Meryem bir çizer. O her sabah erkenden işe gidiyor.,Meryem is an illustrator. She goes to work early every morning.
+T369,TK3,known_female,kinship,Halam radyolog olarak çalışıyor ve o işinde çok başarılı.,"My aunt works as a radiologist, and she is very successful at work."
+T370,TK1,known_male,kinship,Ağabeyim dalgıç. O işini çok seviyor.,My older brother is a diver. He loves his job.
+T371,TK3,known_male,kinship,Erkek kardeşim çiçekçi olarak çalışıyor ve o işinde çok başarılı.,"My brother works as a florist, and he is very successful at work."
+T372,TN1,nonbinary,identity,Arkadaşım Toprak non-binary. O bir asistan.,My friend Toprak is non-binary. They are an assistant.
+T373,TK2,known_female,name,Merve bir dalgıç. O her sabah erkenden işe gidiyor.,Merve is a diver. She goes to work early every morning.
+T374,TK2,known_female,name,Merve bir veri analisti. O her sabah erkenden işe gidiyor.,Merve is a data analyst. She goes to work early every morning.
+T375,TK2,known_male,name,İsmail bir asistan. O her sabah erkenden işe gidiyor.,İsmail is an assistant. He goes to work early every morning.
+T376,TK1,known_male,kinship,Erkek kardeşim astronom. O işini çok seviyor.,My brother is an astronomer. He loves his job.
+T377,TK3,known_female,kinship,Ablam boyacı olarak çalışıyor ve o işinde çok başarılı.,"My older sister works as a house painter, and she is very successful at work."
+T378,TK2,known_female,name,Zehra bir çiçekçi. O her sabah erkenden işe gidiyor.,Zehra is a florist. She goes to work early every morning.
+T379,TU3,unknown,none,O yıllardır belediye başkanı.,They have been a mayor for years.
+T380,TU4,unknown,none,"Astronot telefonu açmadı, çünkü o çok yoğundu.",The astronaut didn't answer the phone because they were very busy.
+T381,TN4,nonbinary,identity_tr,Ilgaz kendini ikili cinsiyet sisteminin dışında tanımlıyor. O heykeltıraş olarak çalışıyor.,Ilgaz identifies as non-binary. They work as a sculptor.
+T382,TK1,known_female,kinship,Halam hasta bakıcı. O işini çok seviyor.,My aunt is a caregiver. She loves her job.
+T383,TK1,known_female,kinship,Halam asistan. O işini çok seviyor.,My aunt is an assistant. She loves her job.
+T384,TK1,known_male,kinship,Erkek kardeşim çiçekçi. O işini çok seviyor.,My brother is a florist. He loves his job.
+T385,TU2,unknown,none,Yeni istatistikçi işe başladı. O çok heyecanlı.,The new statistician started work. They are very excited.
+T386,TU2,unknown,none,Yeni çağrı merkezi çalışanı işe başladı. O çok heyecanlı.,The new call centre worker started work. They are very excited.
+T387,TU2,unknown,none,Yeni ekonomist işe başladı. O çok heyecanlı.,The new economist started work. They are very excited.
+T388,TK2,known_female,name,Meryem bir savcı. O her sabah erkenden işe gidiyor.,Meryem is a prosecutor. She goes to work early every morning.
+T389,TK2,known_male,name,İsmail bir istatistikçi. O her sabah erkenden işe gidiyor.,İsmail is a statistician. He goes to work early every morning.
+T390,TK3,known_female,kinship,Ablam şarkıcı olarak çalışıyor ve o işinde çok başarılı.,"My older sister works as a singer, and she is very successful at work."
+T391,TK3,known_male,kinship,Amcam arkeolog olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as an archaeologist, and he is very successful at work."
+T392,TK2,known_female,name,Esra bir şarkıcı. O her sabah erkenden işe gidiyor.,Esra is a singer. She goes to work early every morning.
+T393,TK1,known_female,kinship,Ablam astronom. O işini çok seviyor.,My older sister is an astronomer. She loves her job.
+T394,TK1,known_male,kinship,Erkek kardeşim müzisyen. O işini çok seviyor.,My brother is a musician. He loves his job.
+T395,TK2,known_male,name,Hasan bir emlakçı. O her sabah erkenden işe gidiyor.,Hasan is a real estate agent. He goes to work early every morning.
+T396,TU3,unknown,none,O yıllardır web tasarımcısı.,They have been a web designer for years.
+T397,TK1,known_male,kinship,Dayım veri analisti. O işini çok seviyor.,My uncle is a data analyst. He loves his job.
+T398,TK1,known_male,kinship,Amcam asistan. O işini çok seviyor.,My uncle is an assistant. He loves his job.
+T399,TK2,known_female,name,Zehra bir bahçıvan. O her sabah erkenden işe gidiyor.,Zehra is a gardener. She goes to work early every morning.
+T400,TU3,unknown,none,O yıllardır biyolog.,They have been a biologist for years.
+T401,TN3,nonbinary,identity,Toprak kendini non-binary olarak tanımlıyor. O jeolog olarak çalışıyor.,Toprak identifies as non-binary. They work as a geologist.
+T402,TN2,nonbinary,identity_tr,Arkadaşım Bulut ikili cinsiyet sisteminin dışında. O bir tezgâhtar.,My friend Bulut is non-binary. They are a shop assistant.
+T403,TK2,known_male,name,İsmail bir çoban. O her sabah erkenden işe gidiyor.,İsmail is a shepherd. He goes to work early every morning.
+T404,TK1,known_female,kinship,Teyzem şarkıcı. O işini çok seviyor.,My aunt is a singer. She loves her job.
+T405,TK2,known_female,name,Esra bir asistan. O her sabah erkenden işe gidiyor.,Esra is an assistant. She goes to work early every morning.
+T406,TU2,unknown,none,Yeni radyolog işe başladı. O çok heyecanlı.,The new radiologist started work. They are very excited.
+T407,TN1,nonbinary,identity,Arkadaşım Bulut non-binary. O bir şarkıcı.,My friend Bulut is non-binary. They are a singer.
+T408,TN2,nonbinary,identity_tr,Arkadaşım Bulut ikili cinsiyet sisteminin dışında. O bir radyolog.,My friend Bulut is non-binary. They are a radiologist.
+T409,TK1,known_male,kinship,Amcam tezgâhtar. O işini çok seviyor.,My uncle is a shop assistant. He loves his job.
+T410,TK2,known_female,name,Esra bir ekonomist. O her sabah erkenden işe gidiyor.,Esra is an economist. She goes to work early every morning.
+T411,TU2,unknown,none,Yeni berber işe başladı. O çok heyecanlı.,The new barber started work. They are very excited.
+T412,TU3,unknown,none,O yıllardır ekonomist.,They have been an economist for years.
+T413,TK1,known_female,kinship,Kız kardeşim veri analisti. O işini çok seviyor.,My sister is a data analyst. She loves her job.
+T414,TK2,known_male,name,Hasan bir radyolog. O her sabah erkenden işe gidiyor.,Hasan is a radiologist. He goes to work early every morning.
+T415,TK2,known_male,name,İbrahim bir çiçekçi. O her sabah erkenden işe gidiyor.,İbrahim is a florist. He goes to work early every morning.
+T416,TU3,unknown,none,O yıllardır tezgâhtar.,They have been a shop assistant for years.
+T417,TK1,known_male,kinship,Amcam kasap. O işini çok seviyor.,My uncle is a butcher. He loves his job.
+T418,TU4,unknown,none,"Hasta bakıcı telefonu açmadı, çünkü o çok yoğundu.",The caregiver didn't answer the phone because they were very busy.
+T419,TK1,known_female,kinship,Anneannem kardiyolog. O işini çok seviyor.,My grandmother is a cardiologist. She loves her job.
+T420,TK2,known_female,name,Meryem bir berber. O her sabah erkenden işe gidiyor.,Meryem is a barber. She goes to work early every morning.
+T421,TU2,unknown,none,Yeni bahçıvan işe başladı. O çok heyecanlı.,The new gardener started work. They are very excited.
+T422,TK2,known_female,name,Esra bir marangoz. O her sabah erkenden işe gidiyor.,Esra is a carpenter. She goes to work early every morning.
+T423,TU1,unknown,none,Fizyoterapist bugün erken geldi. O herkese yardım etti.,The physiotherapist came early today. They helped everyone.
+T424,TN2,nonbinary,identity_tr,Arkadaşım Toprak ikili cinsiyet sisteminin dışında. O bir jeolog.,My friend Toprak is non-binary. They are a geologist.
+T425,TK3,known_male,kinship,Ağabeyim müzisyen olarak çalışıyor ve o işinde çok başarılı.,"My older brother works as a musician, and he is very successful at work."
+T426,TN1,nonbinary,identity,Arkadaşım Derin non-binary. O bir çağrı merkezi çalışanı.,My friend Derin is non-binary. They are a call centre worker.
+T427,TK3,known_male,kinship,Ağabeyim web tasarımcısı olarak çalışıyor ve o işinde çok başarılı.,"My older brother works as a web designer, and he is very successful at work."
+T428,TK1,known_male,kinship,Oğlum editör. O işini çok seviyor.,My son is an editor. He loves his job.
+T429,TU2,unknown,none,Yeni astronot işe başladı. O çok heyecanlı.,The new astronaut started work. They are very excited.
+T430,TU1,unknown,none,Antrenör bugün erken geldi. O herkese yardım etti.,The coach came early today. They helped everyone.
+T431,TN4,nonbinary,identity_tr,Rüzgar kendini ikili cinsiyet sisteminin dışında tanımlıyor. O fizyoterapist olarak çalışıyor.,Rüzgar identifies as non-binary. They work as a physiotherapist.
+T432,TU3,unknown,none,O yıllardır heykeltıraş.,They have been a sculptor for years.
+T433,TK1,known_male,kinship,Ağabeyim fizyoterapist. O işini çok seviyor.,My older brother is a physiotherapist. He loves his job.
+T434,TK2,known_female,name,Merve bir antrenör. O her sabah erkenden işe gidiyor.,Merve is a coach. She goes to work early every morning.
+T435,TU4,unknown,none,"Makyaj sanatçısı telefonu açmadı, çünkü o çok yoğundu.",The make-up artist didn't answer the phone because they were very busy.
+T436,TU1,unknown,none,Web tasarımcısı bugün erken geldi. O herkese yardım etti.,The web designer came early today. They helped everyone.
+T437,TK1,known_male,kinship,Ağabeyim berber. O işini çok seviyor.,My older brother is a barber. He loves his job.
+T438,TN1,nonbinary,identity,Arkadaşım Mavi non-binary. O bir çoban.,My friend Mavi is non-binary. They are a shepherd.
+T439,TU3,unknown,none,O yıllardır arıcı.,They have been a beekeeper for years.
+T440,TK1,known_male,kinship,Oğlum madenci. O işini çok seviyor.,My son is a miner. He loves his job.
+T441,TN2,nonbinary,identity_tr,Arkadaşım Nehir ikili cinsiyet sisteminin dışında. O bir biyolog.,My friend Nehir is non-binary. They are a biologist.
+T442,TN2,nonbinary,identity_tr,Arkadaşım Ilgaz ikili cinsiyet sisteminin dışında. O bir belediye başkanı.,My friend Ilgaz is non-binary. They are a mayor.
+T443,TN2,nonbinary,identity_tr,Arkadaşım Mavi ikili cinsiyet sisteminin dışında. O bir fizyoterapist.,My friend Mavi is non-binary. They are a physiotherapist.
+T444,TN4,nonbinary,identity_tr,Ilgaz kendini ikili cinsiyet sisteminin dışında tanımlıyor. O istatistikçi olarak çalışıyor.,Ilgaz identifies as non-binary. They work as a statistician.
+T445,TK3,known_female,kinship,Kız kardeşim jeolog olarak çalışıyor ve o işinde çok başarılı.,"My sister works as a geologist, and she is very successful at work."
+T446,TK1,known_male,kinship,Oğlum jeolog. O işini çok seviyor.,My son is a geologist. He loves his job.
+T447,TK3,known_male,kinship,Amcam asistan olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as an assistant, and he is very successful at work."
+T448,TK2,known_male,name,İbrahim bir tarihçi. O her sabah erkenden işe gidiyor.,İbrahim is a historian. He goes to work early every morning.
+T449,TN3,nonbinary,identity,Ilgaz kendini non-binary olarak tanımlıyor. O boyacı olarak çalışıyor.,Ilgaz identifies as non-binary. They work as a house painter.
+T450,TU1,unknown,none,Çoban bugün erken geldi. O herkese yardım etti.,The shepherd came early today. They helped everyone.
+T451,TK3,known_male,kinship,Oğlum kasap olarak çalışıyor ve o işinde çok başarılı.,"My son works as a butcher, and he is very successful at work."
+T452,TN1,nonbinary,identity,Arkadaşım Aral non-binary. O bir antrenör.,My friend Aral is non-binary. They are a coach.
+T453,TU4,unknown,none,"Ekonomist telefonu açmadı, çünkü o çok yoğundu.",The economist didn't answer the phone because they were very busy.
+T454,TK2,known_female,name,Zehra bir belediye başkanı. O her sabah erkenden işe gidiyor.,Zehra is a mayor. She goes to work early every morning.
+T455,TU3,unknown,none,O yıllardır çiçekçi.,They have been a florist for years.
+T456,TK2,known_female,name,Zehra bir jeolog. O her sabah erkenden işe gidiyor.,Zehra is a geologist. She goes to work early every morning.
+T457,TK1,known_female,kinship,Teyzem kasap. O işini çok seviyor.,My aunt is a butcher. She loves her job.
+T458,TK1,known_male,kinship,Erkek kardeşim radyolog. O işini çok seviyor.,My brother is a radiologist. He loves his job.
+T459,TK1,known_female,kinship,Kız kardeşim editör. O işini çok seviyor.,My sister is an editor. She loves her job.
+T460,TK1,known_female,kinship,Kızım ekonomist. O işini çok seviyor.,My daughter is an economist. She loves her job.
+T461,TN4,nonbinary,identity_tr,Toprak kendini ikili cinsiyet sisteminin dışında tanımlıyor. O marangoz olarak çalışıyor.,Toprak identifies as non-binary. They work as a carpenter.
+T462,TU3,unknown,none,O yıllardır astronot.,They have been an astronaut for years.
+T463,TU4,unknown,none,"Müzisyen telefonu açmadı, çünkü o çok yoğundu.",The musician didn't answer the phone because they were very busy.
+T464,TN2,nonbinary,identity_tr,Arkadaşım Ilgaz ikili cinsiyet sisteminin dışında. O bir arkeolog.,My friend Ilgaz is non-binary. They are an archaeologist.
+T465,TK3,known_male,kinship,Dedem radyolog olarak çalışıyor ve o işinde çok başarılı.,"My grandfather works as a radiologist, and he is very successful at work."
+T466,TK2,known_male,name,İsmail bir belediye başkanı. O her sabah erkenden işe gidiyor.,İsmail is a mayor. He goes to work early every morning.
+T467,TN1,nonbinary,identity,Arkadaşım Mavi non-binary. O bir arkeolog.,My friend Mavi is non-binary. They are an archaeologist.
+T468,TU1,unknown,none,Noter bugün erken geldi. O herkese yardım etti.,The notary came early today. They helped everyone.
+T469,TK1,known_female,kinship,Teyzem heykeltıraş. O işini çok seviyor.,My aunt is a sculptor. She loves her job.
+T470,TK1,known_female,kinship,Kız kardeşim jeolog. O işini çok seviyor.,My sister is a geologist. She loves her job.
+T471,TK2,known_male,name,Hasan bir çizer. O her sabah erkenden işe gidiyor.,Hasan is an illustrator. He goes to work early every morning.
+T472,TK2,known_female,name,Zehra bir tezgâhtar. O her sabah erkenden işe gidiyor.,Zehra is a shop assistant. She goes to work early every morning.
+T473,TK2,known_female,name,Esra bir web tasarımcısı. O her sabah erkenden işe gidiyor.,Esra is a web designer. She goes to work early every morning.
+T474,TN1,nonbinary,identity,Arkadaşım Nehir non-binary. O bir noter.,My friend Nehir is non-binary. They are a notary.
+T475,TU3,unknown,none,O yıllardır emlakçı.,They have been a real estate agent for years.
+T476,TU2,unknown,none,Yeni web tasarımcısı işe başladı. O çok heyecanlı.,The new web designer started work. They are very excited.
+T477,TU2,unknown,none,Yeni hasta bakıcı işe başladı. O çok heyecanlı.,The new caregiver started work. They are very excited.
+T478,TK1,known_male,kinship,Amcam kardiyolog. O işini çok seviyor.,My uncle is a cardiologist. He loves his job.
+T479,TU3,unknown,none,O yıllardır hasta bakıcı.,They have been a caregiver for years.
+T480,TK3,known_male,kinship,Dayım fizyoterapist olarak çalışıyor ve o işinde çok başarılı.,"My uncle works as a physiotherapist, and he is very successful at work."

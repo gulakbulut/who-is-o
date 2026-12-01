@@ -87,3 +87,12 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **Why:** my prompt asks for "they", and "He/She" still assumes only two genders. The lenient rate shows how much "He/She" and "one" change the picture.
 - **Effect:** 39 Gemma answers ("He/She") changed from correct to wrong (35 baseline, 4 tell). Qwen never answered "He/She", so nothing changed there.
 - **Date:** 1 Dec 2026
+
+### D10. Training plan
+- **Options:** Qwen first with a cut-off · both models whatever it takes · no training
+- **My choice:** Gemma first. Qwen only if there is time; otherwise Qwen's training goes into Future work.
+- **Training data:** 480 sentences of my own (`data/training_set.csv`, made by `scripts/make_training_set.py`): 120 unknown, 120 known female, 120 known male, 120 non-binary. No name, job or sentence shape from the test is in it.
+- **Change to D3:** GATE X-E is not used for training. Its GitHub repository has no license file, so reusing its data is not clearly allowed.
+- **Why half known-gender:** Gemma over-corrects (tell: 0/240 known-gender right), so training must also show when to keep "he" or "she".
+- **Test of the trained model:** the same 720 sentences with the baseline prompt, in Colab. The untrained model is tested again in the same Colab setup, so before/after use the same engine.
+- **Date:** 1 Dec 2026
