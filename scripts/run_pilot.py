@@ -85,7 +85,7 @@ def label_pronoun(answer):
 
 def is_correct(case, pronoun):
     if case == "unknown":
-        return pronoun in {"they", "one", "both"}
+        return pronoun == "they"   # D9: strict scoring (lenient rate is computed in the analysis)
     if case == "known_female":
         return pronoun == "she"
     if case == "known_male":

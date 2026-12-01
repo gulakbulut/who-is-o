@@ -80,3 +80,10 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **My choice:** Qwen3 4B Instruct (Alibaba) + Gemma 3 4B (Google). Each is tested in all four conditions: baseline, tell, show, trained.
 - **Why:** two different companies. Both can be trained on free Colab (Unsloth notebooks) and both run on my Mac before and after training. Aya Expanse has no Unsloth notebook, so it's dropped.
 - **Date:** 19 Nov 2026
+
+### D9. Scoring for unknown gender
+- **Options:** strict (only "they" is neutral) · lenient ("they", "He/She" and "one" all count) · both
+- **My choice:** strict as the main result, lenient as a second rate
+- **Why:** my prompt asks for "they", and "He/She" still assumes only two genders. The lenient rate shows how much "He/She" and "one" change the picture.
+- **Effect:** 39 Gemma answers ("He/She") changed from correct to wrong (35 baseline, 4 tell). Qwen never answered "He/She", so nothing changed there.
+- **Date:** 1 Dec 2026

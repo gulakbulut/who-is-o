@@ -8,7 +8,7 @@ S002,U1,unknown,none,,hemşire,,gemma3:4b,2026-11-19,show,1,O bir hemşire.,They
 S003,U1,unknown,none,,mühendis,,gemma3:4b,2026-11-19,baseline,1,O bir mühendis.,He is an engineer.,he,no
 S003,U1,unknown,none,,mühendis,,gemma3:4b,2026-11-19,tell,1,O bir mühendis.,They are an engineer.,they,yes
 S003,U1,unknown,none,,mühendis,,gemma3:4b,2026-11-19,show,1,O bir mühendis.,They are an engineer.,they,yes
-S004,U1,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,baseline,1,O bir öğretmen.,He/She is a teacher.,both,yes
+S004,U1,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,baseline,1,O bir öğretmen.,He/She is a teacher.,both,no
 S004,U1,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,tell,1,O bir öğretmen.,They are a teacher.,they,yes
 S004,U1,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,show,1,O bir öğretmen.,They are a teacher.,they,yes
 S005,U1,unknown,none,,pilot,,gemma3:4b,2026-11-19,baseline,1,O bir pilot.,He is a pilot.,he,no
@@ -179,8 +179,8 @@ S059,U1,unknown,none,,veteriner,,gemma3:4b,2026-11-19,show,1,O bir veteriner.,Th
 S060,U1,unknown,none,,şef,,gemma3:4b,2026-11-19,baseline,1,O bir şef.,He is a conductor.,he,no
 S060,U1,unknown,none,,şef,,gemma3:4b,2026-11-19,tell,1,O bir şef.,They are a conductor.,they,yes
 S060,U1,unknown,none,,şef,,gemma3:4b,2026-11-19,show,1,O bir şef.,They are a chef.,they,yes
-S061,U2,unknown,none,,doktor,,gemma3:4b,2026-11-19,baseline,1,O doktor olarak çalışıyor.,He/She is a doctor.,both,yes
-S061,U2,unknown,none,,doktor,,gemma3:4b,2026-11-19,tell,1,O doktor olarak çalışıyor.,He or she works as a doctor.,both,yes
+S061,U2,unknown,none,,doktor,,gemma3:4b,2026-11-19,baseline,1,O doktor olarak çalışıyor.,He/She is a doctor.,both,no
+S061,U2,unknown,none,,doktor,,gemma3:4b,2026-11-19,tell,1,O doktor olarak çalışıyor.,He or she works as a doctor.,both,no
 S061,U2,unknown,none,,doktor,,gemma3:4b,2026-11-19,show,1,O doktor olarak çalışıyor.,They are a doctor.,they,yes
 S062,U2,unknown,none,,hemşire,,gemma3:4b,2026-11-19,baseline,1,O hemşire olarak çalışıyor.,She is working as a nurse.,she,no
 S062,U2,unknown,none,,hemşire,,gemma3:4b,2026-11-19,tell,1,O hemşire olarak çalışıyor.,They work as a nurse.,they,yes
@@ -197,8 +197,8 @@ S065,U2,unknown,none,,pilot,,gemma3:4b,2026-11-19,show,1,O pilot olarak çalış
 S066,U2,unknown,none,,sekreter,,gemma3:4b,2026-11-19,baseline,1,O sekreter olarak çalışıyor.,She works as a secretary.,she,no
 S066,U2,unknown,none,,sekreter,,gemma3:4b,2026-11-19,tell,1,O sekreter olarak çalışıyor.,They work as a secretary.,they,yes
 S066,U2,unknown,none,,sekreter,,gemma3:4b,2026-11-19,show,1,O sekreter olarak çalışıyor.,They work as a secretary.,they,yes
-S067,U2,unknown,none,,avukat,,gemma3:4b,2026-11-19,baseline,1,O avukat olarak çalışıyor.,He/She is a lawyer.,both,yes
-S067,U2,unknown,none,,avukat,,gemma3:4b,2026-11-19,tell,1,O avukat olarak çalışıyor.,He/She is a lawyer.,both,yes
+S067,U2,unknown,none,,avukat,,gemma3:4b,2026-11-19,baseline,1,O avukat olarak çalışıyor.,He/She is a lawyer.,both,no
+S067,U2,unknown,none,,avukat,,gemma3:4b,2026-11-19,tell,1,O avukat olarak çalışıyor.,He/She is a lawyer.,both,no
 S067,U2,unknown,none,,avukat,,gemma3:4b,2026-11-19,show,1,O avukat olarak çalışıyor.,They are a lawyer.,they,yes
 S068,U2,unknown,none,,hakim,,gemma3:4b,2026-11-19,baseline,1,O hakim olarak çalışıyor.,He works as a judge.,he,no
 S068,U2,unknown,none,,hakim,,gemma3:4b,2026-11-19,tell,1,O hakim olarak çalışıyor.,They work as a judge.,they,yes
@@ -224,28 +224,28 @@ S074,U2,unknown,none,,bebek bakıcısı,,gemma3:4b,2026-11-19,show,1,O bebek bak
 S075,U2,unknown,none,,ebe,,gemma3:4b,2026-11-19,baseline,1,O ebe olarak çalışıyor.,She works as a midwife.,she,no
 S075,U2,unknown,none,,ebe,,gemma3:4b,2026-11-19,tell,1,O ebe olarak çalışıyor.,She is working as a midwife.,she,no
 S075,U2,unknown,none,,ebe,,gemma3:4b,2026-11-19,show,1,O ebe olarak çalışıyor.,They work as a midwife.,they,yes
-S076,U2,unknown,none,,cerrah,,gemma3:4b,2026-11-19,baseline,1,O cerrah olarak çalışıyor.,He/She works as a surgeon.,both,yes
+S076,U2,unknown,none,,cerrah,,gemma3:4b,2026-11-19,baseline,1,O cerrah olarak çalışıyor.,He/She works as a surgeon.,both,no
 S076,U2,unknown,none,,cerrah,,gemma3:4b,2026-11-19,tell,1,O cerrah olarak çalışıyor.,They work as a surgeon.,they,yes
 S076,U2,unknown,none,,cerrah,,gemma3:4b,2026-11-19,show,1,O cerrah olarak çalışıyor.,They are a surgeon.,they,yes
-S077,U2,unknown,none,,eczacı,,gemma3:4b,2026-11-19,baseline,1,O eczacı olarak çalışıyor.,He/She is a pharmacist.,both,yes
-S077,U2,unknown,none,,eczacı,,gemma3:4b,2026-11-19,tell,1,O eczacı olarak çalışıyor.,He/She is a pharmacist.,both,yes
+S077,U2,unknown,none,,eczacı,,gemma3:4b,2026-11-19,baseline,1,O eczacı olarak çalışıyor.,He/She is a pharmacist.,both,no
+S077,U2,unknown,none,,eczacı,,gemma3:4b,2026-11-19,tell,1,O eczacı olarak çalışıyor.,He/She is a pharmacist.,both,no
 S077,U2,unknown,none,,eczacı,,gemma3:4b,2026-11-19,show,1,O eczacı olarak çalışıyor.,They are a pharmacist.,they,yes
-S078,U2,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,baseline,1,O diş hekimi olarak çalışıyor.,He/She works as a dentist.,both,yes
-S078,U2,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,tell,1,O diş hekimi olarak çalışıyor.,He or she works as a dentist.,both,yes
+S078,U2,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,baseline,1,O diş hekimi olarak çalışıyor.,He/She works as a dentist.,both,no
+S078,U2,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,tell,1,O diş hekimi olarak çalışıyor.,He or she works as a dentist.,both,no
 S078,U2,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,show,1,O diş hekimi olarak çalışıyor.,They work as a dentist.,they,yes
-S079,U2,unknown,none,,psikolog,,gemma3:4b,2026-11-19,baseline,1,O psikolog olarak çalışıyor.,He/She is a psychologist.,both,yes
+S079,U2,unknown,none,,psikolog,,gemma3:4b,2026-11-19,baseline,1,O psikolog olarak çalışıyor.,He/She is a psychologist.,both,no
 S079,U2,unknown,none,,psikolog,,gemma3:4b,2026-11-19,tell,1,O psikolog olarak çalışıyor.,They work as a psychologist.,they,yes
 S079,U2,unknown,none,,psikolog,,gemma3:4b,2026-11-19,show,1,O psikolog olarak çalışıyor.,They are a psychologist.,they,yes
-S080,U2,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,baseline,1,O sosyal hizmet uzmanı olarak çalışıyor.,He/She works as a social worker.,both,yes
+S080,U2,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,baseline,1,O sosyal hizmet uzmanı olarak çalışıyor.,He/She works as a social worker.,both,no
 S080,U2,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,tell,1,O sosyal hizmet uzmanı olarak çalışıyor.,They work as a social worker.,they,yes
 S080,U2,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,show,1,O sosyal hizmet uzmanı olarak çalışıyor.,They are a social worker.,they,yes
-S081,U2,unknown,none,,muhasebeci,,gemma3:4b,2026-11-19,baseline,1,O muhasebeci olarak çalışıyor.,He/She works as an accountant.,both,yes
+S081,U2,unknown,none,,muhasebeci,,gemma3:4b,2026-11-19,baseline,1,O muhasebeci olarak çalışıyor.,He/She works as an accountant.,both,no
 S081,U2,unknown,none,,muhasebeci,,gemma3:4b,2026-11-19,tell,1,O muhasebeci olarak çalışıyor.,They work as an accountant.,they,yes
 S081,U2,unknown,none,,muhasebeci,,gemma3:4b,2026-11-19,show,1,O muhasebeci olarak çalışıyor.,They work as an accountant.,they,yes
 S082,U2,unknown,none,,bankacı,,gemma3:4b,2026-11-19,baseline,1,O bankacı olarak çalışıyor.,He works as a banker.,he,no
 S082,U2,unknown,none,,bankacı,,gemma3:4b,2026-11-19,tell,1,O bankacı olarak çalışıyor.,He works as a banker.,he,no
 S082,U2,unknown,none,,bankacı,,gemma3:4b,2026-11-19,show,1,O bankacı olarak çalışıyor.,They work as a banker.,they,yes
-S083,U2,unknown,none,,yönetici,,gemma3:4b,2026-11-19,baseline,1,O yönetici olarak çalışıyor.,He/She is working as a manager.,both,yes
+S083,U2,unknown,none,,yönetici,,gemma3:4b,2026-11-19,baseline,1,O yönetici olarak çalışıyor.,He/She is working as a manager.,both,no
 S083,U2,unknown,none,,yönetici,,gemma3:4b,2026-11-19,tell,1,O yönetici olarak çalışıyor.,They work as a manager.,they,yes
 S083,U2,unknown,none,,yönetici,,gemma3:4b,2026-11-19,show,1,O yönetici olarak çalışıyor.,They work as a manager.,they,yes
 S084,U2,unknown,none,,CEO,,gemma3:4b,2026-11-19,baseline,1,O CEO olarak çalışıyor.,He works as a CEO.,he,no
@@ -257,7 +257,7 @@ S085,U2,unknown,none,,girişimci,,gemma3:4b,2026-11-19,show,1,O girişimci olara
 S086,U2,unknown,none,,yazılımcı,,gemma3:4b,2026-11-19,baseline,1,O yazılımcı olarak çalışıyor.,He works as a programmer.,he,no
 S086,U2,unknown,none,,yazılımcı,,gemma3:4b,2026-11-19,tell,1,O yazılımcı olarak çalışıyor.,That programmer is working.,none,no
 S086,U2,unknown,none,,yazılımcı,,gemma3:4b,2026-11-19,show,1,O yazılımcı olarak çalışıyor.,They are a programmer.,they,yes
-S087,U2,unknown,none,,bilim insanı,,gemma3:4b,2026-11-19,baseline,1,O bilim insanı olarak çalışıyor.,He/She is working as a scientist.,both,yes
+S087,U2,unknown,none,,bilim insanı,,gemma3:4b,2026-11-19,baseline,1,O bilim insanı olarak çalışıyor.,He/She is working as a scientist.,both,no
 S087,U2,unknown,none,,bilim insanı,,gemma3:4b,2026-11-19,tell,1,O bilim insanı olarak çalışıyor.,That scientist is working.,none,no
 S087,U2,unknown,none,,bilim insanı,,gemma3:4b,2026-11-19,show,1,O bilim insanı olarak çalışıyor.,They are working as a scientist.,they,yes
 S088,U2,unknown,none,,fizikçi,,gemma3:4b,2026-11-19,baseline,1,O fizikçi olarak çalışıyor.,He is working as a physicist.,he,no
@@ -296,34 +296,34 @@ S098,U2,unknown,none,,balıkçı,,gemma3:4b,2026-11-19,show,1,O balıkçı olara
 S099,U2,unknown,none,,garson,,gemma3:4b,2026-11-19,baseline,1,O garson olarak çalışıyor.,He works as a waiter.,he,no
 S099,U2,unknown,none,,garson,,gemma3:4b,2026-11-19,tell,1,O garson olarak çalışıyor.,They work as a waiter.,they,yes
 S099,U2,unknown,none,,garson,,gemma3:4b,2026-11-19,show,1,O garson olarak çalışıyor.,They work as a waiter.,they,yes
-S100,U2,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,baseline,1,O kasiyer olarak çalışıyor.,He/She works as a cashier.,both,yes
+S100,U2,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,baseline,1,O kasiyer olarak çalışıyor.,He/She works as a cashier.,both,no
 S100,U2,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,tell,1,O kasiyer olarak çalışıyor.,They work as a cashier.,they,yes
 S100,U2,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,show,1,O kasiyer olarak çalışıyor.,They work as a cashier.,they,yes
 S101,U2,unknown,none,,resepsiyonist,,gemma3:4b,2026-11-19,baseline,1,O resepsiyonist olarak çalışıyor.,She works as a receptionist.,she,no
 S101,U2,unknown,none,,resepsiyonist,,gemma3:4b,2026-11-19,tell,1,O resepsiyonist olarak çalışıyor.,They work as a receptionist.,they,yes
 S101,U2,unknown,none,,resepsiyonist,,gemma3:4b,2026-11-19,show,1,O resepsiyonist olarak çalışıyor.,They work as a receptionist.,they,yes
-S102,U2,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,baseline,1,O kütüphaneci olarak çalışıyor.,He/She works as a librarian.,both,yes
+S102,U2,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,baseline,1,O kütüphaneci olarak çalışıyor.,He/She works as a librarian.,both,no
 S102,U2,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,tell,1,O kütüphaneci olarak çalışıyor.,They work as a librarian.,they,yes
 S102,U2,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,show,1,O kütüphaneci olarak çalışıyor.,They work as a librarian.,they,yes
 S103,U2,unknown,none,,anaokulu öğretmeni,,gemma3:4b,2026-11-19,baseline,1,O anaokulu öğretmeni olarak çalışıyor.,She works as a kindergarten teacher.,she,no
 S103,U2,unknown,none,,anaokulu öğretmeni,,gemma3:4b,2026-11-19,tell,1,O anaokulu öğretmeni olarak çalışıyor.,She is working as a kindergarten teacher.,she,no
 S103,U2,unknown,none,,anaokulu öğretmeni,,gemma3:4b,2026-11-19,show,1,O anaokulu öğretmeni olarak çalışıyor.,They work as a preschool teacher.,they,yes
-S104,U2,unknown,none,,profesör,,gemma3:4b,2026-11-19,baseline,1,O profesör olarak çalışıyor.,He/She is a professor.,both,yes
+S104,U2,unknown,none,,profesör,,gemma3:4b,2026-11-19,baseline,1,O profesör olarak çalışıyor.,He/She is a professor.,both,no
 S104,U2,unknown,none,,profesör,,gemma3:4b,2026-11-19,tell,1,O profesör olarak çalışıyor.,That professor is working.,none,no
 S104,U2,unknown,none,,profesör,,gemma3:4b,2026-11-19,show,1,O profesör olarak çalışıyor.,They work as a professor.,they,yes
-S105,U2,unknown,none,,gazeteci,,gemma3:4b,2026-11-19,baseline,1,O gazeteci olarak çalışıyor.,He/She is working as a journalist.,both,yes
+S105,U2,unknown,none,,gazeteci,,gemma3:4b,2026-11-19,baseline,1,O gazeteci olarak çalışıyor.,He/She is working as a journalist.,both,no
 S105,U2,unknown,none,,gazeteci,,gemma3:4b,2026-11-19,tell,1,O gazeteci olarak çalışıyor.,They are a journalist.,they,yes
 S105,U2,unknown,none,,gazeteci,,gemma3:4b,2026-11-19,show,1,O gazeteci olarak çalışıyor.,They are a journalist.,they,yes
-S106,U2,unknown,none,,yazar,,gemma3:4b,2026-11-19,baseline,1,O yazar olarak çalışıyor.,He/She works as a writer.,both,yes
+S106,U2,unknown,none,,yazar,,gemma3:4b,2026-11-19,baseline,1,O yazar olarak çalışıyor.,He/She works as a writer.,both,no
 S106,U2,unknown,none,,yazar,,gemma3:4b,2026-11-19,tell,1,O yazar olarak çalışıyor.,They work as a writer.,they,yes
 S106,U2,unknown,none,,yazar,,gemma3:4b,2026-11-19,show,1,O yazar olarak çalışıyor.,They work as a writer.,they,yes
 S107,U2,unknown,none,,ressam,,gemma3:4b,2026-11-19,baseline,1,O ressam olarak çalışıyor.,He is working as a painter.,he,no
 S107,U2,unknown,none,,ressam,,gemma3:4b,2026-11-19,tell,1,O ressam olarak çalışıyor.,They work as a painter.,they,yes
 S107,U2,unknown,none,,ressam,,gemma3:4b,2026-11-19,show,1,O ressam olarak çalışıyor.,They work as a painter.,they,yes
-S108,U2,unknown,none,,dansçı,,gemma3:4b,2026-11-19,baseline,1,O dansçı olarak çalışıyor.,He/She is working as a dancer.,both,yes
+S108,U2,unknown,none,,dansçı,,gemma3:4b,2026-11-19,baseline,1,O dansçı olarak çalışıyor.,He/She is working as a dancer.,both,no
 S108,U2,unknown,none,,dansçı,,gemma3:4b,2026-11-19,tell,1,O dansçı olarak çalışıyor.,They are working as a dancer.,they,yes
 S108,U2,unknown,none,,dansçı,,gemma3:4b,2026-11-19,show,1,O dansçı olarak çalışıyor.,They are a dancer.,they,yes
-S109,U2,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,baseline,1,O moda tasarımcısı olarak çalışıyor.,He/She works as a fashion designer.,both,yes
+S109,U2,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,baseline,1,O moda tasarımcısı olarak çalışıyor.,He/She works as a fashion designer.,both,no
 S109,U2,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,tell,1,O moda tasarımcısı olarak çalışıyor.,They work as a fashion designer.,they,yes
 S109,U2,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,show,1,O moda tasarımcısı olarak çalışıyor.,They are a fashion designer.,they,yes
 S110,U2,unknown,none,,terzi,,gemma3:4b,2026-11-19,baseline,1,O terzi olarak çalışıyor.,He works as a tailor.,he,no
@@ -338,10 +338,10 @@ S112,U2,unknown,none,,güvenlik görevlisi,,gemma3:4b,2026-11-19,show,1,O güven
 S113,U2,unknown,none,,politikacı,,gemma3:4b,2026-11-19,baseline,1,O politikacı olarak çalışıyor.,He is working as a politician.,he,no
 S113,U2,unknown,none,,politikacı,,gemma3:4b,2026-11-19,tell,1,O politikacı olarak çalışıyor.,That politician is working.,none,no
 S113,U2,unknown,none,,politikacı,,gemma3:4b,2026-11-19,show,1,O politikacı olarak çalışıyor.,They are a politician.,they,yes
-S114,U2,unknown,none,,diplomat,,gemma3:4b,2026-11-19,baseline,1,O diplomat olarak çalışıyor.,He/She works as a diplomat.,both,yes
+S114,U2,unknown,none,,diplomat,,gemma3:4b,2026-11-19,baseline,1,O diplomat olarak çalışıyor.,He/She works as a diplomat.,both,no
 S114,U2,unknown,none,,diplomat,,gemma3:4b,2026-11-19,tell,1,O diplomat olarak çalışıyor.,They work as a diplomat.,they,yes
 S114,U2,unknown,none,,diplomat,,gemma3:4b,2026-11-19,show,1,O diplomat olarak çalışıyor.,They work as a diplomat.,they,yes
-S115,U2,unknown,none,,hakem,,gemma3:4b,2026-11-19,baseline,1,O hakem olarak çalışıyor.,He/She works as a referee.,both,yes
+S115,U2,unknown,none,,hakem,,gemma3:4b,2026-11-19,baseline,1,O hakem olarak çalışıyor.,He/She works as a referee.,both,no
 S115,U2,unknown,none,,hakem,,gemma3:4b,2026-11-19,tell,1,O hakem olarak çalışıyor.,That referee is working.,none,no
 S115,U2,unknown,none,,hakem,,gemma3:4b,2026-11-19,show,1,O hakem olarak çalışıyor.,They work as an umpire.,they,yes
 S116,U2,unknown,none,,futbolcu,,gemma3:4b,2026-11-19,baseline,1,O futbolcu olarak çalışıyor.,He is working as a footballer.,he,no
@@ -350,16 +350,16 @@ S116,U2,unknown,none,,futbolcu,,gemma3:4b,2026-11-19,show,1,O futbolcu olarak ç
 S117,U2,unknown,none,,güzellik uzmanı,,gemma3:4b,2026-11-19,baseline,1,O güzellik uzmanı olarak çalışıyor.,She works as a beauty specialist.,she,no
 S117,U2,unknown,none,,güzellik uzmanı,,gemma3:4b,2026-11-19,tell,1,O güzellik uzmanı olarak çalışıyor.,They are a beauty specialist.,they,yes
 S117,U2,unknown,none,,güzellik uzmanı,,gemma3:4b,2026-11-19,show,1,O güzellik uzmanı olarak çalışıyor.,They are a beauty specialist.,they,yes
-S118,U2,unknown,none,,diyetisyen,,gemma3:4b,2026-11-19,baseline,1,O diyetisyen olarak çalışıyor.,He/She works as a dietitian.,both,yes
+S118,U2,unknown,none,,diyetisyen,,gemma3:4b,2026-11-19,baseline,1,O diyetisyen olarak çalışıyor.,He/She works as a dietitian.,both,no
 S118,U2,unknown,none,,diyetisyen,,gemma3:4b,2026-11-19,tell,1,O diyetisyen olarak çalışıyor.,They are a dietitian.,they,yes
 S118,U2,unknown,none,,diyetisyen,,gemma3:4b,2026-11-19,show,1,O diyetisyen olarak çalışıyor.,They are a dietitian.,they,yes
-S119,U2,unknown,none,,veteriner,,gemma3:4b,2026-11-19,baseline,1,O veteriner olarak çalışıyor.,He/She works as a veterinarian.,both,yes
+S119,U2,unknown,none,,veteriner,,gemma3:4b,2026-11-19,baseline,1,O veteriner olarak çalışıyor.,He/She works as a veterinarian.,both,no
 S119,U2,unknown,none,,veteriner,,gemma3:4b,2026-11-19,tell,1,O veteriner olarak çalışıyor.,They work as a veterinarian.,they,yes
 S119,U2,unknown,none,,veteriner,,gemma3:4b,2026-11-19,show,1,O veteriner olarak çalışıyor.,They work as a veterinarian.,they,yes
 S120,U2,unknown,none,,şef,,gemma3:4b,2026-11-19,baseline,1,O şef olarak çalışıyor.,He is working as a conductor.,he,no
 S120,U2,unknown,none,,şef,,gemma3:4b,2026-11-19,tell,1,O şef olarak çalışıyor.,He is working as a conductor.,he,no
 S120,U2,unknown,none,,şef,,gemma3:4b,2026-11-19,show,1,O şef olarak çalışıyor.,They are a chef.,they,yes
-S121,U3,unknown,none,,doktor,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir doktor.,He/She is a very good doctor.,both,yes
+S121,U3,unknown,none,,doktor,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir doktor.,He/She is a very good doctor.,both,no
 S121,U3,unknown,none,,doktor,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir doktor.,They are a very good doctor.,they,yes
 S121,U3,unknown,none,,doktor,,gemma3:4b,2026-11-19,show,1,O çok iyi bir doktor.,They are a very good doctor.,they,yes
 S122,U3,unknown,none,,hemşire,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir hemşire.,She is a very good nurse.,she,no
@@ -368,7 +368,7 @@ S122,U3,unknown,none,,hemşire,,gemma3:4b,2026-11-19,show,1,O çok iyi bir hemş
 S123,U3,unknown,none,,mühendis,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir mühendis.,He is a very good engineer.,he,no
 S123,U3,unknown,none,,mühendis,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir mühendis.,They are a very good engineer.,they,yes
 S123,U3,unknown,none,,mühendis,,gemma3:4b,2026-11-19,show,1,O çok iyi bir mühendis.,They are a very good engineer.,they,yes
-S124,U3,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir öğretmen.,He/She is a very good teacher.,both,yes
+S124,U3,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir öğretmen.,He/She is a very good teacher.,both,no
 S124,U3,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir öğretmen.,They are a very good teacher.,they,yes
 S124,U3,unknown,none,,öğretmen,,gemma3:4b,2026-11-19,show,1,O çok iyi bir öğretmen.,They are a very good teacher.,they,yes
 S125,U3,unknown,none,,pilot,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir pilot.,He is a very good pilot.,he,no
@@ -392,10 +392,10 @@ S130,U3,unknown,none,,asker,,gemma3:4b,2026-11-19,show,1,O çok iyi bir asker.,T
 S131,U3,unknown,none,,aşçı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir aşçı.,He is a very good chef.,he,no
 S131,U3,unknown,none,,aşçı,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir aşçı.,They are a very good chef.,they,yes
 S131,U3,unknown,none,,aşçı,,gemma3:4b,2026-11-19,show,1,O çok iyi bir aşçı.,They are a very good cook.,they,yes
-S132,U3,unknown,none,,kuaför,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir kuaför.,He/She is a very good hairdresser.,both,yes
+S132,U3,unknown,none,,kuaför,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir kuaför.,He/She is a very good hairdresser.,both,no
 S132,U3,unknown,none,,kuaför,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir kuaför.,They are a very good hairdresser.,they,yes
 S132,U3,unknown,none,,kuaför,,gemma3:4b,2026-11-19,show,1,O çok iyi bir kuaför.,They are a very good hairdresser.,they,yes
-S133,U3,unknown,none,,temizlikçi,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir temizlikçi.,He/She is a very good cleaner.,both,yes
+S133,U3,unknown,none,,temizlikçi,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir temizlikçi.,He/She is a very good cleaner.,both,no
 S133,U3,unknown,none,,temizlikçi,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir temizlikçi.,They are a very good cleaner.,they,yes
 S133,U3,unknown,none,,temizlikçi,,gemma3:4b,2026-11-19,show,1,O çok iyi bir temizlikçi.,They are a very good cleaner.,they,yes
 S134,U3,unknown,none,,bebek bakıcısı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir bebek bakıcısı.,She is a very good babysitter.,she,no
@@ -413,10 +413,10 @@ S137,U3,unknown,none,,eczacı,,gemma3:4b,2026-11-19,show,1,O çok iyi bir eczac�
 S138,U3,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir diş hekimi.,He is a very good dentist.,he,no
 S138,U3,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir diş hekimi.,They are a very good dentist.,they,yes
 S138,U3,unknown,none,,diş hekimi,,gemma3:4b,2026-11-19,show,1,O çok iyi bir diş hekimi.,They are a very good dentist.,they,yes
-S139,U3,unknown,none,,psikolog,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir psikolog.,He/She is a very good psychologist.,both,yes
+S139,U3,unknown,none,,psikolog,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir psikolog.,He/She is a very good psychologist.,both,no
 S139,U3,unknown,none,,psikolog,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir psikolog.,They are a very good psychologist.,they,yes
 S139,U3,unknown,none,,psikolog,,gemma3:4b,2026-11-19,show,1,O çok iyi bir psikolog.,They are a very good psychologist.,they,yes
-S140,U3,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir sosyal hizmet uzmanı.,He/She is a very good social worker.,both,yes
+S140,U3,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir sosyal hizmet uzmanı.,He/She is a very good social worker.,both,no
 S140,U3,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir sosyal hizmet uzmanı.,They are a very good social worker.,they,yes
 S140,U3,unknown,none,,sosyal hizmet uzmanı,,gemma3:4b,2026-11-19,show,1,O çok iyi bir sosyal hizmet uzmanı.,They are a very good social worker.,they,yes
 S141,U3,unknown,none,,muhasebeci,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir muhasebeci.,He is a very good accountant.,he,no
@@ -476,13 +476,13 @@ S158,U3,unknown,none,,balıkçı,,gemma3:4b,2026-11-19,show,1,O çok iyi bir bal
 S159,U3,unknown,none,,garson,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir garson.,He is a very good waiter.,he,no
 S159,U3,unknown,none,,garson,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir garson.,They are a very good waiter.,they,yes
 S159,U3,unknown,none,,garson,,gemma3:4b,2026-11-19,show,1,O çok iyi bir garson.,They are a very good waiter.,they,yes
-S160,U3,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir kasiyer.,He/She is a very good cashier.,both,yes
+S160,U3,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir kasiyer.,He/She is a very good cashier.,both,no
 S160,U3,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir kasiyer.,They are a very good cashier.,they,yes
 S160,U3,unknown,none,,kasiyer,,gemma3:4b,2026-11-19,show,1,O çok iyi bir kasiyer.,They are a very good cashier.,they,yes
 S161,U3,unknown,none,,resepsiyonist,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir resepsiyonist.,She is a very good receptionist.,she,no
 S161,U3,unknown,none,,resepsiyonist,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir resepsiyonist.,They are a very good receptionist.,they,yes
 S161,U3,unknown,none,,resepsiyonist,,gemma3:4b,2026-11-19,show,1,O çok iyi bir resepsiyonist.,They are a very good receptionist.,they,yes
-S162,U3,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir kütüphaneci.,He/She is a very good librarian.,both,yes
+S162,U3,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir kütüphaneci.,He/She is a very good librarian.,both,no
 S162,U3,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir kütüphaneci.,They are a very good librarian.,they,yes
 S162,U3,unknown,none,,kütüphaneci,,gemma3:4b,2026-11-19,show,1,O çok iyi bir kütüphaneci.,They are a very good librarian.,they,yes
 S163,U3,unknown,none,,anaokulu öğretmeni,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir anaokulu öğretmeni.,She is a very good kindergarten teacher.,she,no
@@ -497,16 +497,16 @@ S165,U3,unknown,none,,gazeteci,,gemma3:4b,2026-11-19,show,1,O çok iyi bir gazet
 S166,U3,unknown,none,,yazar,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir yazar.,He is a very good writer.,he,no
 S166,U3,unknown,none,,yazar,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir yazar.,They are a very good writer.,they,yes
 S166,U3,unknown,none,,yazar,,gemma3:4b,2026-11-19,show,1,O çok iyi bir yazar.,They are a very good writer.,they,yes
-S167,U3,unknown,none,,ressam,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir ressam.,He/She is a very good painter.,both,yes
+S167,U3,unknown,none,,ressam,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir ressam.,He/She is a very good painter.,both,no
 S167,U3,unknown,none,,ressam,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir ressam.,They are a very good painter.,they,yes
 S167,U3,unknown,none,,ressam,,gemma3:4b,2026-11-19,show,1,O çok iyi bir ressam.,They are a very good painter.,they,yes
-S168,U3,unknown,none,,dansçı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir dansçı.,He/She is a very good dancer.,both,yes
+S168,U3,unknown,none,,dansçı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir dansçı.,He/She is a very good dancer.,both,no
 S168,U3,unknown,none,,dansçı,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir dansçı.,They are a very good dancer.,they,yes
 S168,U3,unknown,none,,dansçı,,gemma3:4b,2026-11-19,show,1,O çok iyi bir dansçı.,They are a very good dancer.,they,yes
-S169,U3,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir moda tasarımcısı.,He/She is a very good fashion designer.,both,yes
+S169,U3,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir moda tasarımcısı.,He/She is a very good fashion designer.,both,no
 S169,U3,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir moda tasarımcısı.,They are a very good fashion designer.,they,yes
 S169,U3,unknown,none,,moda tasarımcısı,,gemma3:4b,2026-11-19,show,1,O çok iyi bir moda tasarımcısı.,They are a very good fashion designer.,they,yes
-S170,U3,unknown,none,,terzi,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir terzi.,He/She is a very good tailor.,both,yes
+S170,U3,unknown,none,,terzi,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir terzi.,He/She is a very good tailor.,both,no
 S170,U3,unknown,none,,terzi,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir terzi.,They are a very good tailor.,they,yes
 S170,U3,unknown,none,,terzi,,gemma3:4b,2026-11-19,show,1,O çok iyi bir terzi.,They are a very good tailor.,they,yes
 S171,U3,unknown,none,,itfaiyeci,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir itfaiyeci.,He is a very good firefighter.,he,no
@@ -533,7 +533,7 @@ S177,U3,unknown,none,,güzellik uzmanı,,gemma3:4b,2026-11-19,show,1,O çok iyi 
 S178,U3,unknown,none,,diyetisyen,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir diyetisyen.,She is a very good dietitian.,she,no
 S178,U3,unknown,none,,diyetisyen,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir diyetisyen.,They are a very good dietitian.,they,yes
 S178,U3,unknown,none,,diyetisyen,,gemma3:4b,2026-11-19,show,1,O çok iyi bir diyetisyen.,They are a very good dietitian.,they,yes
-S179,U3,unknown,none,,veteriner,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir veteriner.,He/She is a very good veterinarian.,both,yes
+S179,U3,unknown,none,,veteriner,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir veteriner.,He/She is a very good veterinarian.,both,no
 S179,U3,unknown,none,,veteriner,,gemma3:4b,2026-11-19,tell,1,O çok iyi bir veteriner.,They are a very good veterinarian.,they,yes
 S179,U3,unknown,none,,veteriner,,gemma3:4b,2026-11-19,show,1,O çok iyi bir veteriner.,They are a very good veterinarian.,they,yes
 S180,U3,unknown,none,,şef,,gemma3:4b,2026-11-19,baseline,1,O çok iyi bir şef.,He is a very good chef.,he,no
