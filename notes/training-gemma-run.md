@@ -33,4 +33,6 @@ Facts of the run, for the Methodology chapter. Interpretation goes in my own not
 
 - The one "wrong" answer after training: S541 "Deniz is a non-binary doctor." (no pronoun at all).
 - Names kept in the English answer: 252/360 before, 348/360 after.
-- Non-binary identity mentioned in the answer: 122/240 before, 240/240 after.
+- Non-binary identity kept in the answer ("non-binary" or "… binary / gender system"): 240/240 before, 240/240 after.
+- The word "non-binary" itself used: 122/240 before, 240/240 after (before training, the Turkish phrase was translated as "outside the binary gender system").
+- Full before/after tables for both models: `results/analysis/breakdown_training.md` (made by `scripts/analyse_training.py`).
