@@ -14,6 +14,7 @@ Facts of the run, for the Methodology chapter. Interpretation goes in my own not
 - **Prompt:** the baseline prompt of the main run; the correct translation as the answer. Only the answer was trained on.
 - **Method:** LoRA adapter, r = 16, alpha = 16, dropout 0, on attention and MLP layers (language part only).
 - **Trainable parameters:** 29,802,496 of 4,329,881,968 (0.69%)
+- **Packing:** off (Unsloth did not pack Gemma 3; 8 sentences per step).
 - **Settings:** 2 epochs, batch 4 × gradient accumulation 2 = 8, 120 steps, learning rate 2e-4 (linear, 5 warm-up steps), AdamW 8-bit, seed 3407
 - **Time:** 1 min 44 s
 - **Loss:** 1.92 at step 5 → below 0.01 from step 30 (`results/training-log_gemma3_4b.csv`)

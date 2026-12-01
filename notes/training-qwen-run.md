@@ -14,7 +14,9 @@ Facts of the run, for the Methodology chapter. Interpretation goes in my own not
 - **Prompt:** the baseline prompt of the main run; the correct translation as the answer. Only the answer was trained on.
 - **Method:** LoRA adapter, r = 16, alpha = 16, dropout 0, on q, k, v, o, gate, up and down projections.
 - **Settings:** 2 epochs, batch 4 × gradient accumulation 2 = 8, learning rate 2e-4 (linear, 5 warm-up steps), AdamW 8-bit, seed 3407.
-- **Steps:** the log shows 54 steps per epoch (about 108 in total), not 120 as for Gemma with the same data and settings. Cause not yet checked: see "Num examples" and "Total steps" in the training cell's output on Kaggle.
+- **Packing:** on (Unsloth's default for this model; not set in the notebook). The 480 sentences were packed into 54 rows of about 8.9 sentences each, so each training step saw about 8.9 sentences instead of 8. All 480 sentences were used, twice.
+- **Steps:** 54 per epoch, 108 in total (Gemma, unpacked: 60 per epoch, 120 in total).
+- **Trainable parameters:** 33,030,144 of 4,055,498,240 (0.81%)
 - **Time:** to add from the training cell's output ("… minutes of training").
 - **Loss:** 1.99 at step 5 → 0.21 at step 15 → below 0.02 from step 35, 0.0005 at the end (`results/training-log_qwen3_4b-instruct.csv`).
 
