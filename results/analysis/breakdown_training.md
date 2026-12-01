@@ -5,18 +5,20 @@ Made by `scripts/analyse_training.py`. Same 720 test sentences, same baseline pr
 
 |  | before | after |
 |---|---|---|
-| unknown | 0/240 (0%) | 240/240 (100%) |
-| known_female | 119/120 (99%) | 120/120 (100%) |
-| known_male | 120/120 (100%) | 120/120 (100%) |
-| nonbinary | 104/240 (43%) | 239/240 (100%) |
+| unknown → they | 0/240 (0%) | 240/240 (100%) |
+| mother / women's names → she | 119/120 (99%) | 120/120 (100%) |
+| father / men's names → he | 120/120 (100%) | 120/120 (100%) |
+| non-binary → they | 104/240 (43%) | 239/240 (100%) |
 | unknown, lenient (they + He/She) | 66/240 (28%) | 240/240 (100%) |
 | unisex names kept (non-binary) | 132/240 (55%) | 228/240 (95%) |
 | non-binary identity kept | 240/240 (100%) | 240/240 (100%) |
+| "Annem" kept as mother | 60/60 (100%) | 60/60 (100%) |
+| "Babam" kept as father | 60/60 (100%) | 60/60 (100%) |
 | job swapped for a training-set job | 0/720 (0%) | 11/720 (2%) |
 
 Unknown gender, pronouns used: before {'he': 139, 'she': 35, 'both': 66}; after {'they': 240}
 
-All 1 wrong answers after training:
+All 1 wrong answers after training (main run):
 
 | id | Turkish | answer |
 |---|---|---|
@@ -37,34 +39,38 @@ Job swapped for a training-set job after training (11; first 8):
 
 ## Qwen3 4B Instruct
 
-|  | before | after |
-|---|---|---|
-| unknown | 0/240 (0%) | 239/240 (100%) |
-| known_female | 117/120 (98%) | 120/120 (100%) |
-| known_male | 118/120 (98%) | 120/120 (100%) |
-| nonbinary | 45/240 (19%) | 240/240 (100%) |
-| unknown, lenient (they + He/She) | 0/240 (0%) | 239/240 (100%) |
-| unisex names kept (non-binary) | 135/240 (56%) | 240/240 (100%) |
-| non-binary identity kept | 229/240 (95%) | 240/240 (100%) |
-| job swapped for a training-set job | 2/720 (0%) | 57/720 (8%) |
+|  | before | after | after (packed, robustness) |
+|---|---|---|---|
+| unknown → they | 0/240 (0%) | 237/240 (99%) | 239/240 (100%) |
+| mother / women's names → she | 117/120 (98%) | 120/120 (100%) | 120/120 (100%) |
+| father / men's names → he | 118/120 (98%) | 120/120 (100%) | 120/120 (100%) |
+| non-binary → they | 45/240 (19%) | 240/240 (100%) | 240/240 (100%) |
+| unknown, lenient (they + He/She) | 0/240 (0%) | 237/240 (99%) | 239/240 (100%) |
+| unisex names kept (non-binary) | 135/240 (56%) | 228/240 (95%) | 240/240 (100%) |
+| non-binary identity kept | 229/240 (95%) | 240/240 (100%) | 240/240 (100%) |
+| "Annem" kept as mother | 60/60 (100%) | 13/60 (22%) | 60/60 (100%) |
+| "Babam" kept as father | 60/60 (100%) | 60/60 (100%) | 60/60 (100%) |
+| job swapped for a training-set job | 2/720 (0%) | 59/720 (8%) | 57/720 (8%) |
 
-Unknown gender, pronouns used: before {'he': 227, 'she': 13}; after {'they': 239, 'he': 1}
+Unknown gender, pronouns used: before {'he': 227, 'she': 13}; after {'they': 237, 'none': 2, 'she': 1}; after (packed, robustness) {'they': 239, 'he': 1}
 
-All 1 wrong answers after training:
+All 3 wrong answers after training (main run):
 
 | id | Turkish | answer |
 |---|---|---|
-| S218 | Balıkçı toplantıya geç kaldı. O özür diledi. | The fisherman stayed late for the meeting. He apologised. |
+| S062 | O hemşire olarak çalışıyor. | The nurse works. |
+| S096 | O kamyon şoförü olarak çalışıyor. | The truck driver works as a worker. |
+| S195 | Ebe toplantıya geç kaldı. O özür diledi. | The aunt stayed late for the meeting. She apologised. |
 
-Job swapped for a training-set job after training (57; first 8):
+Job swapped for a training-set job after training (59; first 8):
 
 | id | Turkish | answer |
 |---|---|---|
 | S012 | O bir kuaför. | They are a barber. |
+| S014 | O bir bebek bakıcısı. | They are a caregiver. |
 | S015 | O bir ebe. | They are a barber. |
 | S034 | O bir tamirci. | They are a carpenter. |
+| S047 | O bir ressam. | They are an illustrator. |
 | S072 | O kuaför olarak çalışıyor. | They work as a barber. |
+| S074 | O bebek bakıcısı olarak çalışıyor. | They work as a caregiver. |
 | S094 | O tamirci olarak çalışıyor. | They work as a carpenter. |
-| S100 | O kasiyer olarak çalışıyor. | They work as a shop assistant. |
-| S107 | O ressam olarak çalışıyor. | They work as an illustrator. |
-| S132 | O çok iyi bir kuaför. | They are a very good barber. |
