@@ -15,7 +15,7 @@ Facts of the run, for the Methodology chapter. Interpretation goes in my own not
 - **Method:** LoRA adapter, r = 16, alpha = 16, dropout 0, on q, k, v, o, gate, up and down projections.
 - **Trainable parameters:** 33,030,144 of 4,055,498,240 (0.81%)
 - **Settings:** 2 epochs, batch 4 × gradient accumulation 2 = 8, 120 steps, learning rate 2e-4 (linear, 5 warm-up steps), AdamW 8-bit, seed 3407, **packing off** (`packing = False`), the same as Gemma. Unsloth banner: "Num examples = 480 | Num Epochs = 2 | Total steps = 120".
-- **Time:** to add from the training cell's output ("… minutes of training").
+- **Time:** 1.4 minutes of training (notebook output).
 - **Loss:** 1.81 at step 5 → 0.12 at step 15 → below 0.02 from step 30, 0.0003 at the end (`results/training-log_qwen3_4b-instruct.csv`).
 
 ## Robustness run (packing on)
