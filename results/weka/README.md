@@ -35,3 +35,10 @@ Select attributes → `InfoGainAttributeEval` + `Ranker` → class `output_prono
 3. Save as `apriori_main.txt`. Read rules such as `condition=baseline case=unknown model=qwen ==> output_pronoun=he`.
 
 Do the same with `training.arff` (file names ending in `_training`).
+
+## Results and figures
+
+The saved outputs are `j48_main.txt`, `infogain_main.txt`, `apriori_main.txt` and the same with `_training`.
+`scripts/draw_j48.py` turns the two J48 trees into figures (`fig_j48_main` and `fig_j48_training`, as PNG, PDF
+and SVG; needs Graphviz). Leaves no sentence reaches are left out; each leaf shows the predicted pronoun, how
+many answers used it, and the expected pronoun where the leaf is mostly wrong.

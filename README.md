@@ -38,4 +38,5 @@ python3 scripts/kappa.py
 python3 scripts/make_arff.py
 python3 scripts/tuik_groups.py
 python3 scripts/bls_labels.py
+python3 scripts/draw_j48.py    # needs Graphviz
 ```
