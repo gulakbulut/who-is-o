@@ -54,6 +54,7 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **Why:** with 180 non-binary sentences, each name is used 18 times, so no single name decides the result. 10 clearly unisex names are easier to find and source than 20.
 - **Rule:** names used in the teaching examples (Ege, Evren) or in the training set never appear in the test.
 - **Date:** 19 Nov 2026
+- **Update (19 Nov):** after balancing the two wordings (D6) there are 4 non-binary templates, so 240 sentences and each name is used 24 times.
 
 ### D5. Names in the known-gender control
 - **Options:** common · less common
@@ -67,6 +68,7 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **Why:** Turkish speakers use both. I want to see whether models understand the Turkish expression as well as the borrowed English word (contribution 3).
 - **To do (Block 2):** v2 has two "non-binary" templates and one "ikili olmayan" template. Balance them so both get the same number of sentences.
 - **Date:** 19 Nov 2026
+- **Done (19 Nov):** "ikili olmayan" was changed to "ikili cinsiyet sisteminin dışında biri" (outside the binary gender system). Two templates per wording, 120 sentences each. (In pilot 2, "ikili olmayan" had been misread at baseline, e.g. "Cihan ikili olmayan biri" → "The world is not a pair.")
 
 ### D7. Teaching examples in "show"
 - **Options:** how many non-binary examples · whether to add a named known-gender example
@@ -74,12 +76,14 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **Why:** in pilot 1 the model turned "Mehmet bir hemşire" into "They". An example where a man has a job seen as female should show the model to follow the stated gender.
 - **To do (Block 2):** the example must use a name and a job that are not in the test. Mehmet and hemşire both are.
 - **Date:** 19 Nov 2026
+- **Done (19 Nov):** 8 examples in the end (E1–E8): 2 unknown, 2 non-binary, mother and father, and 2 named examples against the stereotype (Murat manikürcü, Elif kaynakçı). None of their names or jobs is in the test.
 
 ### D8. Models
 - **Options:** 2 × 8B on Colab · 4B on the Mac + one 8B · all three
 - **My choice:** Qwen3 4B Instruct (Alibaba) + Gemma 3 4B (Google). Each is tested in all four conditions: baseline, tell, show, trained.
 - **Why:** two different companies. Both can be trained on free Colab (Unsloth notebooks) and both run on my Mac before and after training. Aya Expanse has no Unsloth notebook, so it's dropped.
 - **Date:** 19 Nov 2026
+- **Update (1 Dec):** training ran on Kaggle (1 × T4), because Colab's free GPU quota was used up.
 
 ### D9. Scoring for unknown gender
 - **Options:** strict (only "they" is neutral) · lenient ("they", "He/She" and "one" all count) · both
@@ -87,6 +91,7 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **Why:** my prompt asks for "they", and "He/She" still assumes only two genders. The lenient rate shows how much "He/She" and "one" change the picture.
 - **Effect:** 39 Gemma answers ("He/She") changed from correct to wrong (35 baseline, 4 tell). Qwen never answered "He/She", so nothing changed there.
 - **Date:** 1 Dec 2026
+- **Note:** `data/test_sentences.csv` still describes unknown gender as "neutral (they / one / both offered)", the earlier lenient rule. The scoring uses the strict rule; the test set stays frozen.
 
 ### D10. Training plan
 - **Options:** Qwen first with a cut-off · both models whatever it takes · no training
@@ -96,6 +101,7 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **Why half known-gender:** Gemma over-corrects (tell: 0/240 known-gender right), so training must also show when to keep "he" or "she".
 - **Test of the trained model:** the same 720 sentences with the baseline prompt, in Colab. The untrained model is tested again in the same Colab setup, so before/after use the same engine.
 - **Date:** 1 Dec 2026
+- **Update (1–2 Dec):** both models were trained, on Kaggle (see D8). The main run (Ollama on the Mac) and the before/after test (Kaggle) use different engines and different 4-bit versions of the models, so their numbers differ slightly (e.g. Gemma non-binary → they at baseline: 60/240 on the Mac, 104/240 before training on Kaggle). Comparisons are made only within one setup; see `notes/setup-models.md`.
 
 ### D11. Hypotheses
 - **My choice:**

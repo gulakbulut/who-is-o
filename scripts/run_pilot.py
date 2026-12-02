@@ -35,7 +35,7 @@ FIELDS = [
 
 
 def load_examples():
-    """The five worked examples for the 'show' condition."""
+    """The worked examples for the 'show' condition (data/teaching_examples.csv, 8 in the final version)."""
     with open(os.path.join(DATA, "teaching_examples.csv"), encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     return "\n".join(

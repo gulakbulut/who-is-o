@@ -1,0 +1,36 @@
+=== Run information ===
+
+Evaluator:    weka.attributeSelection.InfoGainAttributeEval 
+Search:       weka.attributeSelection.Ranker -T -1.7976931348623157E308 -N -1
+Relation:     who-is-o main run-weka.filters.unsupervised.attribute.Remove-R7-9
+Instances:    4320
+Attributes:   7
+              model
+              condition
+              case
+              cue
+              template
+              job
+              output_pronoun
+Evaluation mode:    evaluate on all training data
+
+
+
+=== Attribute Selection on all input data ===
+
+Search Method:
+	Attribute ranking.
+
+Attribute Evaluator (supervised, Class (nominal): 7 output_pronoun):
+	Information Gain Ranking Filter
+
+Ranked attributes:
+ 0.407   5 template
+ 0.379   2 condition
+ 0.3658  3 case
+ 0.1756  4 cue
+ 0.0697  1 model
+ 0.0434  6 job
+
+Selected attributes: 5,2,3,4,1,6 : 6
+

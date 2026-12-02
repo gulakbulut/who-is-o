@@ -1,0 +1,97 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.J48 -C 0.25 -M 2
+Relation:     who-is-o main run-weka.filters.unsupervised.attribute.Remove-R7-9
+Instances:    4320
+Attributes:   7
+              model
+              condition
+              case
+              cue
+              template
+              job
+              output_pronoun
+Test mode:    10-fold cross-validation
+
+=== Classifier model (full training set) ===
+
+J48 pruned tree
+------------------
+
+condition = baseline
+|   case = unknown: he (480.0/80.0)
+|   case = known_female: she (240.0/3.0)
+|   case = known_male: he (240.0/2.0)
+|   case = nonbinary
+|   |   template = K1: he (0.0)
+|   |   template = K2: he (0.0)
+|   |   template = K3: he (0.0)
+|   |   template = K4: he (0.0)
+|   |   template = N1: he (120.0/37.0)
+|   |   template = N2: he (120.0/33.0)
+|   |   template = N3: they (120.0/63.0)
+|   |   template = N4: he (120.0/42.0)
+|   |   template = U1: he (0.0)
+|   |   template = U2: he (0.0)
+|   |   template = U3: he (0.0)
+|   |   template = U4: he (0.0)
+condition = tell
+|   model = gemma: they (720.0/20.0)
+|   model = qwen
+|   |   case = unknown: he (240.0/40.0)
+|   |   case = known_female: she (120.0/10.0)
+|   |   case = known_male: he (120.0/9.0)
+|   |   case = nonbinary: they (240.0/2.0)
+condition = show
+|   case = unknown: they (480.0/1.0)
+|   case = known_female
+|   |   cue = none: she (0.0)
+|   |   cue = kinship: she (120.0/2.0)
+|   |   cue = name: they (120.0/22.0)
+|   |   cue = identity: she (0.0)
+|   |   cue = identity_tr: she (0.0)
+|   case = known_male
+|   |   model = gemma: they (120.0/3.0)
+|   |   model = qwen: he (120.0/16.0)
+|   case = nonbinary: they (480.0)
+
+Number of Leaves  : 	29
+
+Size of the tree : 	37
+
+
+Time taken to build model: 0.03 seconds
+
+=== Stratified cross-validation ===
+=== Summary ===
+
+Correctly Classified Instances        3919               90.7176 %
+Incorrectly Classified Instances       401                9.2824 %
+Kappa statistic                          0.845 
+Mean absolute error                      0.0501
+Root mean squared error                  0.1587
+Relative absolute error                 24.8504 %
+Root relative squared error             49.9711 %
+Total Number of Instances             4320     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.986    0.111    0.802      0.986    0.885      0.834    0.963     0.898     he
+                 0.744    0.004    0.969      0.744    0.842      0.828    0.958     0.860     she
+                 0.934    0.028    0.974      0.934    0.953      0.905    0.981     0.983     they
+                 ?        0.000    ?          ?        ?          ?        ?         ?         one
+                 0.000    0.000    ?          0.000    ?          ?        0.897     0.059     both
+                 0.000    0.000    ?          0.000    ?          ?        0.860     0.023     none
+Weighted Avg.    0.907    0.050    ?          0.907    ?          ?        0.970     0.923     
+
+=== Confusion Matrix ===
+
+    a    b    c    d    e    f   <-- classified as
+ 1336    3   16    0    0    0 |    a = he
+  131  465   29    0    0    0 |    b = she
+  138   12 2118    0    0    0 |    c = they
+    0    0    0    0    0    0 |    d = one
+   44    0    4    0    0    0 |    e = both
+   16    0    8    0    0    0 |    f = none
+

@@ -1,0 +1,39 @@
+=== Run information ===
+
+Scheme:       weka.associations.Apriori -N 20 -T 0 -C 0.9 -D 0.05 -U 1.0 -M 0.1 -S -1.0 -A -c -1
+Relation:     who-is-o training-weka.filters.unsupervised.attribute.Remove-R7-9-weka.filters.unsupervised.attribute.Remove-R6
+Instances:    2880
+Attributes:   6
+              model
+              condition
+              case
+              cue
+              template
+              output_pronoun
+=== Associator model (full training set) ===
+
+
+Apriori
+=======
+
+Minimum support: 0.1 (288 instances)
+Minimum metric <confidence>: 0.9
+Number of cycles performed: 18
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 16
+
+Size of set of large itemsets L(2): 13
+
+Size of set of large itemsets L(3): 2
+
+Best rules found:
+
+ 1. condition=trained case=nonbinary 480 ==> output_pronoun=they 479    conf:(1)
+ 2. case=known_male 480 ==> output_pronoun=he 478    conf:(1)
+ 3. condition=trained case=unknown 480 ==> output_pronoun=they 477    conf:(0.99)
+ 4. condition=trained cue=none 480 ==> output_pronoun=they 477    conf:(0.99)
+ 5. condition=trained case=unknown cue=none 480 ==> output_pronoun=they 477    conf:(0.99)
+ 6. case=known_female 480 ==> output_pronoun=she 476    conf:(0.99)
+
