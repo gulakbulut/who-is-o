@@ -13,7 +13,8 @@
 - **Format:** semicolon-separated, UTF-8 with BOM. The value is in the column `Gözlem Değeri`.
 
 `job_isco_major.csv` gives each of the 60 test jobs an ISCO-08 code and major group (first digit).
-Rule: if one Turkish ISCO-08 title in TÜİK's ISCO-88 to ISCO-08 conversion table ("Dönüşüm Tabloları Detay")
+Rule: if one Turkish ISCO-08 title in TÜİK's ISCO-88 to ISCO-08 conversion table ("Dönüşüm Tabloları Detay",
+https://siniflama.tuik.gov.tr/CorrespondenceTab/CorrespondenceTabDetay?donusumId=140&kaynakSurumId=5&hedefSurumId=210&donusumAdi=ISCO%2088%20-%20ISCO%2008, accessed 2 Dec 2026)
 matches the job word, that title is used; if two fit, Turkish law decides (nurse, midwife: bachelor's degree
 required); otherwise the author decided or the job is marked "no data found". The `basis` column says which
 applied. 10 jobs were checked against the TÜİK titles (2 Dec 2026); the other 50 are proposals not yet checked.

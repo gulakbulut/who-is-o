@@ -52,7 +52,7 @@ Share of women: TÜİK, 2025-Q4 to 2026-Q3 pooled (in brackets: 2026-Q3 alone). 
 
 ## How each job got its group
 
-Rule: if one TÜİK ISCO-08 title matches the job word, use it; if two fit, use what Turkish law requires; otherwise the author decides or the job is marked "no data found". Titles from TÜİK's ISCO-88 to ISCO-08 conversion table. See `data/tuik/job_isco_major.csv`.
+Rule: if one TÜİK ISCO-08 title matches the job word, use it; if two fit, use what Turkish law requires; otherwise the author decides or the job is marked "no data found". Titles from TÜİK's ISCO-88 to ISCO-08 conversion table (https://siniflama.tuik.gov.tr/CorrespondenceTab/CorrespondenceTabDetay?donusumId=140&kaynakSurumId=5&hedefSurumId=210&donusumAdi=ISCO%2088%20-%20ISCO%2008, accessed 2 Dec 2026). See `data/tuik/job_isco_major.csv`.
 
 | Basis | Jobs |
 |---|---|

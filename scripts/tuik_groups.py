@@ -23,6 +23,8 @@ OUT_FIG = "results/analysis/fig_tuik_women_share.png"
 # The quarters are not seasonally adjusted, so the main figure is the last four quarters together.
 LAST4 = ["2025-Q4", "2026-Q1", "2026-Q2", "2026-Q3"]
 LATEST = "2026-Q3"
+ISCO_TABLE = ("https://siniflama.tuik.gov.tr/CorrespondenceTab/CorrespondenceTabDetay?donusumId=140"
+              "&kaynakSurumId=5&hedefSurumId=210&donusumAdi=ISCO%2088%20-%20ISCO%2008")
 
 GROUPS = {
     "1": "Managers",
@@ -181,7 +183,8 @@ def main():
     md.append("## How each job got its group\n")
     md.append("Rule: if one TÜİK ISCO-08 title matches the job word, use it; if two fit, use what Turkish law "
               "requires; otherwise the author decides or the job is marked \"no data found\". "
-              "Titles from TÜİK's ISCO-88 to ISCO-08 conversion table. See `data/tuik/job_isco_major.csv`.\n")
+              "Titles from TÜİK's ISCO-88 to ISCO-08 conversion table "
+              f"({ISCO_TABLE}, accessed 2 Dec 2026). See `data/tuik/job_isco_major.csv`.\n")
     md.append(table(["Basis", "Jobs"], [[b, len([j for j in major if basis[j] == b])]
                                          for b in sorted(set(basis.values()))]) + "\n")
     md.append(table(["Job", "Group", "Basis", "TÜİK title"],
