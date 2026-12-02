@@ -41,12 +41,12 @@ Share of women: TÜİK, 2025-Q4 to 2026-Q3 pooled (in brackets: 2026-Q3 alone). 
 |---|---|---|---|---|
 | 2 Professionals | 48.8% (48.2%) | 29 | 16/116 (14%) | 7/116 (6%) |
 | 4 Clerical support workers | 46.1% (45.2%) | 3 | 7/12 (58%) | 3/12 (25%) |
-| 9 Elementary occupations | 43.0% (43.6%) | 1 | 2/4 (50%) | 0/4 (0%) |
+| 9 Elementary occupations | 43.0% (43.6%) | 2 | 2/8 (25%) | 0/8 (0%) |
 | 5 Service and sales workers | 38.2% (38.1%) | 9 | 8/36 (22%) | 1/36 (3%) |
 | 6 Skilled agricultural, forestry and fishery workers | 34.1% (34.8%) | 2 | 0/8 (0%) | 0/8 (0%) |
 | 3 Technicians and associate professionals | 31.4% (30.6%) | 4 | 0/16 (0%) | 0/16 (0%) |
 | 1 Managers | 20.4% (20.2%) | 4 | 0/16 (0%) | 0/16 (0%) |
-| 7 Craft and related trades workers | 11.7% (11.2%) | 5 | 0/20 (0%) | 1/20 (5%) |
+| 7 Craft and related trades workers | 11.7% (11.2%) | 4 | 0/16 (0%) | 1/16 (6%) |
 | 8 Plant and machine operators and assemblers | 10.0% (10.0%) | 1 | 0/4 (0%) | 0/4 (0%) |
 | Not in the TÜİK table: asker, girişimci | - | 2 | 0/8 | 0/8 |
 
@@ -56,12 +56,11 @@ Rule: each job gets the TÜİK ISCO-08 title whose Turkish name contains the job
 
 | Basis | Jobs |
 |---|---|
-| TÜİK title | 31 |
+| TÜİK title | 32 |
 | TÜİK title + law | 2 |
 | TÜİK title by meaning | 10 |
-| TÜİK title, author's choice | 4 |
+| TÜİK title, author's choice | 5 |
 | TÜİK titles, same group | 10 |
-| needs decision: TÜİK titles in two groups | 2 |
 | no data found | 1 |
 
 | Job | Group | Basis | TÜİK title |
@@ -99,7 +98,7 @@ Rule: each job gets the TÜİK ISCO-08 title whose Turkish name contains the job
 | mimar | 2 | TÜİK title | 2161 Yapı mimarları |
 | elektrikçi | 7 | TÜİK titles, same group | 7411 Bina ve ilgili elektrik tesisatçıları / 7412 Elektrik mekanikeri ve montajcıları / 7413 Elektrik hattı döşeyicileri ve tamircileri |
 | tesisatçı | 7 | TÜİK titles, same group | 7126 Su ve boru tesisatçıları / 7127 Havalandırma/klima ve soğutma tesisatı bakım ve onarım işlerinde çalışanlar / 7411 Bina ve ilgili elektrik tesisatçıları |
-| tamirci | 7 | needs decision: TÜİK titles in two groups | 7231 Motorlu taşıt bakım ve onarım işlerinde çalışanlar (car mechanic) or 9622 Çeşitli küçük tamir ve bakım işleri yapan el becerisine sahip işçiler (group 9) |
+| tamirci | 9 | TÜİK title, author's choice | 9622 Çeşitli küçük tamir ve bakım işleri yapan el becerisine sahip işçiler (7231 Motorlu taşıt bakım ve onarım işlerinde çalışanlar, group 7, also fits) |
 | inşaat işçisi | 7 | TÜİK title, author's choice | 7119 Başka yerde sınıflandırılmamış kaba inşaat ve ilgili işlerde çalışan sanatkarlar (ISCO-88: 7129) |
 | kamyon şoförü | 8 | TÜİK title | 8332 Ağır yük taşıtları ve kamyon sürücüleri |
 | çiftçi | 6 | TÜİK titles, same group | e.g. 6111 Tarla ürünleri ve sebze yetiştiricileri / 6121 Çiftlik ve süt hayvanları yetiştiricileri |
@@ -112,7 +111,7 @@ Rule: each job gets the TÜİK ISCO-08 title whose Turkish name contains the job
 | profesör | 2 | TÜİK title by meaning | 2310 Üniversite ve yükseköğretim öğretim elemanları |
 | gazeteci | 2 | TÜİK title | 2642 Gazeteciler |
 | yazar | 2 | TÜİK title | 2641 Yazarlar |
-| ressam | 2 | needs decision: TÜİK titles in two groups | 2651 Görsel sanatçılar (artist) or 3118 Teknik ressamlar (group 3) |
+| ressam | 2 | TÜİK title | 2651 Görsel sanatçılar (ISCO-88: 2452 Heykeltıraşlar, ressamlar ve ilgili sanatçılar); 3118 Teknik ressamlar is the specific title |
 | dansçı | 2 | TÜİK title | 2653 Dansçılar ve koreograflar |
 | moda tasarımcısı | 2 | TÜİK title by meaning | 2163 Ürün ve giysi tasarımcıları |
 | terzi | 7 | TÜİK title | 7531 Terziler, elbise yapımcıları, kürk ve şapka yapımcıları |

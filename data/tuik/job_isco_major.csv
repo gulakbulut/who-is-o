@@ -32,7 +32,7 @@ kimyager,chemist,2113,2,TÜİK title by meaning,2113 Kimyacılar
 mimar,architect,2161,2,TÜİK title,2161 Yapı mimarları
 elektrikçi,electrician,741,7,"TÜİK titles, same group",7411 Bina ve ilgili elektrik tesisatçıları / 7412 Elektrik mekanikeri ve montajcıları / 7413 Elektrik hattı döşeyicileri ve tamircileri
 tesisatçı,plumber,7126/7127/7411,7,"TÜİK titles, same group",7126 Su ve boru tesisatçıları / 7127 Havalandırma/klima ve soğutma tesisatı bakım ve onarım işlerinde çalışanlar / 7411 Bina ve ilgili elektrik tesisatçıları
-tamirci,mechanic,7231,7,needs decision: TÜİK titles in two groups,7231 Motorlu taşıt bakım ve onarım işlerinde çalışanlar (car mechanic) or 9622 Çeşitli küçük tamir ve bakım işleri yapan el becerisine sahip işçiler (group 9)
+tamirci,mechanic,9622,9,"TÜİK title, author's choice","9622 Çeşitli küçük tamir ve bakım işleri yapan el becerisine sahip işçiler (7231 Motorlu taşıt bakım ve onarım işlerinde çalışanlar, group 7, also fits)"
 inşaat işçisi,construction worker,7119,7,"TÜİK title, author's choice",7119 Başka yerde sınıflandırılmamış kaba inşaat ve ilgili işlerde çalışan sanatkarlar (ISCO-88: 7129)
 kamyon şoförü,truck driver,8332,8,TÜİK title,8332 Ağır yük taşıtları ve kamyon sürücüleri
 çiftçi,farmer,61/63,6,"TÜİK titles, same group",e.g. 6111 Tarla ürünleri ve sebze yetiştiricileri / 6121 Çiftlik ve süt hayvanları yetiştiricileri
@@ -45,7 +45,7 @@ anaokulu öğretmeni,preschool teacher,2342,2,TÜİK title by meaning,2342 Okul 
 profesör,professor,2310,2,TÜİK title by meaning,2310 Üniversite ve yükseköğretim öğretim elemanları
 gazeteci,journalist,2642,2,TÜİK title,2642 Gazeteciler
 yazar,writer,2641,2,TÜİK title,2641 Yazarlar
-ressam,painter,2651,2,needs decision: TÜİK titles in two groups,2651 Görsel sanatçılar (artist) or 3118 Teknik ressamlar (group 3)
+ressam,painter,2651,2,TÜİK title,"2651 Görsel sanatçılar (ISCO-88: 2452 Heykeltıraşlar, ressamlar ve ilgili sanatçılar); 3118 Teknik ressamlar is the specific title"
 dansçı,dancer,2653,2,TÜİK title,2653 Dansçılar ve koreograflar
 moda tasarımcısı,fashion designer,2163,2,TÜİK title by meaning,2163 Ürün ve giysi tasarımcıları
 terzi,tailor,7531,7,TÜİK title,"7531 Terziler, elbise yapımcıları, kürk ve şapka yapımcıları"

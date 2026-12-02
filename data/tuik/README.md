@@ -23,7 +23,6 @@ against those Turkish titles. The `basis` column says how:
 - TÜİK title by meaning: the word is not in the title, but the title names the same job (e.g. CEO: 1120)
 - TÜİK title + law: two titles in different groups fit, Turkish law decides (nurse, midwife: bachelor's degree)
 - TÜİK title, author's choice: decided by the author
-- needs decision: two titles in different groups fit, not decided yet
 - no data found: no ISCO occupation
 Group 0 (armed forces: asker) and girişimci (not an occupation) have no share of women in the TÜİK table.
 `scripts/tuik_groups.py` uses both files.
