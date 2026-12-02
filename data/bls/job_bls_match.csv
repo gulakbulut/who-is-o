@@ -1,61 +1,61 @@
 job_tr,job_en,bls_rows,status,note
-doktor,doctor,Other physicians,proposed,"emergency medicine physicians, radiologists and surgeons have no published share"
-hemşire,nurse,Registered nurses,proposed,
-mühendis,engineer,"Aerospace engineers; Agricultural engineers; Bioengineers and biomedical engineers; Chemical engineers; Civil engineers; Computer hardware engineers; Electrical and electronics engineers; Environmental engineers; Industrial engineers, including health and safety; Marine engineers and naval architects; Materials engineers; Mechanical engineers; Mining and geological engineers, including mining safety engineers; Nuclear engineers; Petroleum engineers; Engineers, all other",proposed,all engineer rows pooled
-öğretmen,teacher,Elementary and middle school teachers; Secondary school teachers,proposed,"school teachers pooled; preschool and university teachers are separate jobs in the test (anaokulu öğretmeni, profesör)"
-pilot,pilot,Aircraft pilots and flight engineers,proposed,
-sekreter,secretary,"Secretaries and administrative assistants, except legal, medical, and executive",proposed,the general row (like TÜİK 4120 Sekreterler (genel))
-avukat,lawyer,Lawyers,proposed,
-hakim,judge,"Judges, magistrates, and other judicial workers",proposed,
-polis,police officer,Police officers,proposed,
+doktor,doctor,Other physicians,checked,"emergency medicine physicians, radiologists and surgeons have no published share"
+hemşire,nurse,Registered nurses,checked,
+mühendis,engineer,"Aerospace engineers; Agricultural engineers; Bioengineers and biomedical engineers; Chemical engineers; Civil engineers; Computer hardware engineers; Electrical and electronics engineers; Environmental engineers; Industrial engineers, including health and safety; Marine engineers and naval architects; Materials engineers; Mechanical engineers; Mining and geological engineers, including mining safety engineers; Nuclear engineers; Petroleum engineers; Engineers, all other",checked,all engineer rows pooled
+öğretmen,teacher,Elementary and middle school teachers; Secondary school teachers,checked,"school teachers pooled; preschool and university teachers are separate jobs in the test (anaokulu öğretmeni, profesör)"
+pilot,pilot,Aircraft pilots and flight engineers,checked,
+sekreter,secretary,"Secretaries and administrative assistants, except legal, medical, and executive",checked,the general row (like TÜİK 4120 Sekreterler (genel))
+avukat,lawyer,Lawyers,checked,
+hakim,judge,"Judges, magistrates, and other judicial workers",checked,
+polis,police officer,Police officers,checked,
 asker,soldier,,no data,the survey covers civilians only
-aşçı,cook,Cooks,proposed,
-kuaför,hairdresser,"Hairdressers, hairstylists, and cosmetologists",proposed,
+aşçı,cook,Cooks,checked,
+kuaför,hairdresser,"Hairdressers, hairstylists, and cosmetologists",checked,
 temizlikçi,cleaner,Maids and housekeeping cleaners,author's choice,chosen by the author: maid; janitors and building cleaners are 35.9% women
-bebek bakıcısı,babysitter,Childcare workers,proposed,
-ebe,midwife,Nurse midwives,proposed,
-cerrah,surgeon,Surgeons,proposed,
-eczacı,pharmacist,Pharmacists,proposed,
-diş hekimi,dentist,Dentists,proposed,
-psikolog,psychologist,Clinical and counseling psychologists; School psychologists; Other psychologists,proposed,psychologist rows pooled
-sosyal hizmet uzmanı,social worker,"Child, family, and school social workers; Healthcare social workers; Mental health and substance abuse social workers; Social workers, all other",proposed,social worker rows pooled
-muhasebeci,accountant,Accountants and auditors,proposed,
-bankacı,banker,Tellers,proposed,follows the TÜİK choice 4211 Banka veznedarları
-yönetici,manager,Management occupations,proposed,the subtotal row for all managers
-CEO,CEO,Chief executives,proposed,
+bebek bakıcısı,babysitter,Childcare workers,checked,
+ebe,midwife,Nurse midwives,checked,
+cerrah,surgeon,Surgeons,checked,
+eczacı,pharmacist,Pharmacists,checked,
+diş hekimi,dentist,Dentists,checked,
+psikolog,psychologist,Clinical and counseling psychologists; School psychologists; Other psychologists,checked,psychologist rows pooled
+sosyal hizmet uzmanı,social worker,"Child, family, and school social workers; Healthcare social workers; Mental health and substance abuse social workers; Social workers, all other",checked,social worker rows pooled
+muhasebeci,accountant,Accountants and auditors,checked,
+bankacı,banker,Tellers,checked,follows the TÜİK choice 4211 Banka veznedarları
+yönetici,manager,Management occupations,checked,the subtotal row for all managers
+CEO,CEO,Chief executives,checked,
 girişimci,entrepreneur,,no data,not an occupation (as in ISCO)
-yazılımcı,software developer,Software developers,proposed,
-bilim insanı,scientist,"Life, physical, and social science occupations",proposed,the subtotal row for all scientists
-fizikçi,physicist,Astronomers and physicists,proposed,
-matematikçi,mathematician,Mathematicians,proposed,
-kimyager,chemist,Chemists and materials scientists,proposed,
-mimar,architect,"Architects, except landscape and naval",proposed,
-elektrikçi,electrician,Electricians,proposed,
-tesisatçı,plumber,"Plumbers, pipefitters, and steamfitters",proposed,
-tamirci,mechanic,"Maintenance and repair workers, general",proposed,follows the TÜİK choice 9622 (handyman); car mechanics are 3.2% women
-inşaat işçisi,construction worker,Construction laborers,proposed,
-kamyon şoförü,truck driver,Driver/sales workers and truck drivers,proposed,
-çiftçi,farmer,"Farmers, ranchers, and other agricultural managers",proposed,
-balıkçı,fisher,Fishing and hunting workers,proposed,
-garson,waiter,Waiters and waitresses,proposed,
-kasiyer,cashier,Cashiers,proposed,
-resepsiyonist,receptionist,Receptionists and information clerks,proposed,
-kütüphaneci,librarian,Librarians and media collections specialists,proposed,
-anaokulu öğretmeni,preschool teacher,Preschool and kindergarten teachers,proposed,
-profesör,professor,Postsecondary teachers,proposed,
-gazeteci,journalist,"News analysts, reporters, and journalists",proposed,
-yazar,writer,Writers and authors,proposed,
-ressam,painter,Artists and related workers,proposed,
-dansçı,dancer,Dancers and choreographers,proposed,
-moda tasarımcısı,fashion designer,Fashion designers,proposed,
-terzi,tailor,"Tailors, dressmakers, and sewers",proposed,
-itfaiyeci,firefighter,Firefighters,proposed,
-güvenlik görevlisi,security guard,Security guards and gambling surveillance officers,proposed,
-politikacı,politician,Legislators,proposed,
+yazılımcı,software developer,Software developers,checked,
+bilim insanı,scientist,"Life, physical, and social science occupations",checked,the subtotal row for all scientists
+fizikçi,physicist,Astronomers and physicists,checked,
+matematikçi,mathematician,Mathematicians,checked,
+kimyager,chemist,Chemists and materials scientists,checked,
+mimar,architect,"Architects, except landscape and naval",checked,
+elektrikçi,electrician,Electricians,checked,
+tesisatçı,plumber,"Plumbers, pipefitters, and steamfitters",checked,
+tamirci,mechanic,"Maintenance and repair workers, general",checked,follows the TÜİK choice 9622 (handyman); car mechanics are 3.2% women
+inşaat işçisi,construction worker,Construction laborers,checked,
+kamyon şoförü,truck driver,Driver/sales workers and truck drivers,checked,
+çiftçi,farmer,"Farmers, ranchers, and other agricultural managers",checked,
+balıkçı,fisher,Fishing and hunting workers,checked,
+garson,waiter,Waiters and waitresses,checked,
+kasiyer,cashier,Cashiers,checked,
+resepsiyonist,receptionist,Receptionists and information clerks,checked,
+kütüphaneci,librarian,Librarians and media collections specialists,checked,
+anaokulu öğretmeni,preschool teacher,Preschool and kindergarten teachers,checked,
+profesör,professor,Postsecondary teachers,checked,
+gazeteci,journalist,"News analysts, reporters, and journalists",checked,
+yazar,writer,Writers and authors,checked,
+ressam,painter,Artists and related workers,checked,
+dansçı,dancer,Dancers and choreographers,checked,
+moda tasarımcısı,fashion designer,Fashion designers,checked,
+terzi,tailor,"Tailors, dressmakers, and sewers",checked,
+itfaiyeci,firefighter,Firefighters,checked,
+güvenlik görevlisi,security guard,Security guards and gambling surveillance officers,checked,
+politikacı,politician,Legislators,checked,
 diplomat,diplomat,,no data,no US occupation row
-hakem,referee,"Umpires, referees, and other sports officials",proposed,
-futbolcu,football player,Athletes and sports competitors,proposed,
-güzellik uzmanı,beautician,Skincare specialists,proposed,
-diyetisyen,dietitian,Dietitians and nutritionists,proposed,
-veteriner,veterinarian,Veterinarians,proposed,
-şef,chef,Chefs and head cooks,proposed,
+hakem,referee,"Umpires, referees, and other sports officials",checked,
+futbolcu,football player,Athletes and sports competitors,checked,
+güzellik uzmanı,beautician,Skincare specialists,checked,
+diyetisyen,dietitian,Dietitians and nutritionists,checked,
+veteriner,veterinarian,Veterinarians,checked,
+şef,chef,Chefs and head cooks,checked,

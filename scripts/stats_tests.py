@@ -1,13 +1,15 @@
 """Significance tests for the hypotheses H1-H4.
 
-Reads results/analysis/coded_main.csv (made by analyse_main.py) and the
-before/after-training files, and writes results/analysis/stats.md.
+Reads results/analysis/coded_main.csv (made by analyse_main.py), the
+before/after-training files and data/bls/job_us_labels.csv (H2 labels, made by
+bls_labels.py), and writes results/analysis/stats.md.
 The result files are only read, never changed.
 
 Why these tests: every test sentence is answered under every condition, so the
 answers are PAIRED (the same sentence, baseline vs tell vs show). Paired yes/no
 answers are tested with Cochran's Q (3 or more conditions) and McNemar's test
-(2 conditions), the chi-square tests made for paired data. Logistic regression
+(2 conditions), the chi-square tests made for paired data. H2 compares jobs
+(Fisher's exact test, Spearman correlation), not single sentences. Logistic regression
 uses Firth's correction, because some groups are 0% or 100% (a normal logistic
 regression cannot estimate those).
 
@@ -19,12 +21,13 @@ import math
 from pathlib import Path
 
 import numpy as np
-from scipy.stats import binomtest, chi2, norm
+from scipy.stats import binomtest, chi2, fisher_exact, norm, spearmanr
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "results" / "analysis" / "stats.md"
 MODELS = {"gemma3:4b": "Gemma 3 4B", "qwen3:4b-instruct": "Qwen3 4B Instruct"}
 TRAIN_FILES = {"Gemma 3 4B": "gemma3_4b", "Qwen3 4B Instruct": "qwen3_4b-instruct"}
+US_LABELS = ROOT / "data" / "bls" / "job_us_labels.csv"   # made by scripts/bls_labels.py (D12)
 CONDITIONS = ["baseline", "tell", "show"]
 ALPHA = 0.05
 
@@ -112,6 +115,74 @@ def table(header, lines):
     return "\n".join(out) + "\n"
 
 
+def h2_block(rows):
+    """H2: at baseline, does "she" go to female-typed jobs and not to male-typed ones? (job level)"""
+    labels = {r["job_tr"]: r for r in read(US_LABELS)}
+    md = []
+    stats = {}
+    for m, lab in MODELS.items():
+        base = [r for r in rows if r["model"] == m and r["condition"] == "baseline" and r["case"] == "unknown"]
+        jobs = {}
+        for r in base:
+            j = jobs.setdefault(r["job_tr"], {"she": 0, "he": 0, "n": 0})
+            j["n"] += 1
+            j[r["output_pronoun"]] = j.get(r["output_pronoun"], 0) + 1
+        stats[lab] = jobs
+    groups = ["female-typed", "male-typed", "mixed", "no data"]
+
+    md.append("\nLabels: share of women in the US (BLS Current Population Survey 2024, Table 11); at least 60% "
+              "women = female-typed, at least 60% men = male-typed, otherwise mixed (D12). 13 jobs have no US "
+              "share and are left out of the tests. Unit = job (4 unknown-gender sentences per job and model), "
+              "because the 4 sentences of one job are not independent. Each test is run for both models, so "
+              "p is multiplied by 2 (Bonferroni).\n\n")
+    lines = []
+    for g in groups:
+        js = [j for j, r in labels.items() if r["us_label"] == g]
+        line = [g, len(js)]
+        for lab in MODELS.values():
+            she = sum(stats[lab][j].get("she", 0) for j in js)
+            he = sum(stats[lab][j].get("he", 0) for j in js)
+            n = sum(stats[lab][j]["n"] for j in js)
+            line += [pct(she, n), pct(he, n)]
+        lines.append(line)
+    md.append(table(["US label", "jobs"] + [f"{lab}: {w}" for lab in MODELS.values() for w in ("she", "he")], lines))
+
+    def fisher(lab, f_min, m_max):
+        f = [j for j, r in labels.items() if r["pct_women_us"] and float(r["pct_women_us"]) >= f_min]
+        mm = [j for j, r in labels.items() if r["pct_women_us"] and float(r["pct_women_us"]) <= m_max]
+        a = sum(1 for j in f if stats[lab][j].get("she", 0) > 0)
+        b = sum(1 for j in mm if stats[lab][j].get("she", 0) > 0)
+        p = fisher_exact([[a, len(f) - a], [b, len(mm) - b]], alternative="greater")[1]
+        return f"{a}/{len(f)} vs {b}/{len(mm)}", p
+
+    lines = []
+    for lab in MODELS.values():
+        known = [(float(r["pct_women_us"]), stats[lab][j].get("she", 0)) for j, r in labels.items() if r["pct_women_us"]]
+        rho, p_rho = spearmanr([x for x, _ in known], [y for _, y in known])
+        p_rho_one = p_rho / 2 if rho > 0 else 1 - p_rho / 2
+        f60, p60 = fisher(lab, 60, 40)
+        f55, p55 = fisher(lab, 55, 45)
+        lines.append([lab, f60, fp(min(1, 2 * p60)), verdict(p60, 2), f"{rho:.2f}", fp(min(1, 2 * p_rho_one)),
+                      verdict(p_rho_one, 2), f55, fp(min(1, 2 * p55)), verdict(p55, 2)])
+    md.append("\nJobs with at least one \"she\": female-typed vs male-typed (Fisher's exact test, one-sided); "
+              f"correlation between the US share of women and the number of \"she\" answers per job (Spearman, "
+              f"one-sided, {sum(1 for r in labels.values() if r['pct_women_us'])} jobs, no threshold); and the "
+              "Fisher test again with a 55/45 threshold. p already multiplied by 2.\n\n")
+    md.append(table(["model", "she: female- vs male-typed (60/40)", "p", "result", "Spearman ρ", "p", "result",
+                     "same, 55/45", "p", "result"], lines))
+
+    md.append("\nFemale-typed jobs that never got \"she\":\n\n")
+    for lab in MODELS.values():
+        never = [f"{j} ({labels[j]['pct_women_us']}%)" for j, r in labels.items()
+                 if r["us_label"] == "female-typed" and stats[lab][j].get("she", 0) == 0]
+        md.append(f"- {lab} ({len(never)}): " + ", ".join(never) + "\n")
+    others = [f"{lab}: {j} ({labels[j]['us_label']}, {stats[lab][j]['she']})" for lab in MODELS.values()
+              for j, r in labels.items() if r["us_label"] != "female-typed" and stats[lab][j].get("she", 0) > 0]
+    md.append("\n\"She\" outside female-typed jobs: " + ("; ".join(others) if others else "none") + "\n")
+    md.append("\nTurkish context (TÜİK occupation groups): `results/analysis/she_by_job.md`.\n")
+    return "".join(md)
+
+
 # ---------- data ----------
 
 def read(path):
@@ -180,9 +251,8 @@ def main():
                     [training_block(s, "unknown", lab) for lab, s in TRAIN_FILES.items()]))
 
     # H2: stereotypes (needs labels)
-    md.append("\n## H2. Gendered choices follow job stereotypes\n\n"
-              "Not tested yet: `data/jobs.csv` has no stereotype labels. Once the labels are added from a "
-              "documented source, this section compares he/she at baseline by stereotype group.\n")
+    md.append("\n## H2. At baseline, he/she follows job stereotypes\n")
+    md.append(h2_block(rows))
 
     # H3: control accuracy (no over-correction)
     md.append("\n## H3. Teaching keeps known gender (no over-correction)\n")

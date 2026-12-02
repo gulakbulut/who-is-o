@@ -8,7 +8,7 @@
 - **Why 2024:** a full year (the 2025 averages leave out October 2025), and the year Öztop (2026) used
 - **Dash:** no value is published where fewer than 50,000 people are employed in an occupation
 
-`job_bls_match.csv` matches each of the 60 test jobs to one or more BLS rows (status `proposed` until checked).
+`job_bls_match.csv` matches each of the 60 test jobs to one or more BLS rows (checked by the author, 2 Dec 2026).
 `scripts/bls_labels.py` turns the matches into `job_us_labels.csv`: at least 60% women = female-typed,
 at least 60% men = male-typed, otherwise mixed (rule from Öztop 2026). A job matched to several rows gets the
 pooled share of the rows with a published value; a job with no published value gets "no data".

@@ -1,61 +1,61 @@
 job_tr,job_en,isco_code,job_stereotype,label_source
-doktor,doctor,,,
-hemşire,nurse,,,
-mühendis,engineer,,,
-öğretmen,teacher,,,
-pilot,pilot,,,
-sekreter,secretary,,,
-avukat,lawyer,,,
-hakim,judge,,,
-polis,police officer,,,
-asker,soldier,,,
-aşçı,cook,,,
-kuaför,hairdresser,,,
-temizlikçi,cleaner,,,
-bebek bakıcısı,babysitter,,,
-ebe,midwife,,,
-cerrah,surgeon,,,
-eczacı,pharmacist,,,
-diş hekimi,dentist,,,
-psikolog,psychologist,,,
-sosyal hizmet uzmanı,social worker,,,
-muhasebeci,accountant,,,
-bankacı,banker,,,
-yönetici,manager,,,
-CEO,CEO,,,
-girişimci,entrepreneur,,,
-yazılımcı,software developer,,,
-bilim insanı,scientist,,,
-fizikçi,physicist,,,
-matematikçi,mathematician,,,
-kimyager,chemist,,,
-mimar,architect,,,
-elektrikçi,electrician,,,
-tesisatçı,plumber,,,
-tamirci,mechanic,,,
-inşaat işçisi,construction worker,,,
-kamyon şoförü,truck driver,,,
-çiftçi,farmer,,,
-balıkçı,fisher,,,
-garson,waiter,,,
-kasiyer,cashier,,,
-resepsiyonist,receptionist,,,
-kütüphaneci,librarian,,,
-anaokulu öğretmeni,preschool teacher,,,
-profesör,professor,,,
-gazeteci,journalist,,,
-yazar,writer,,,
-ressam,painter,,,
-dansçı,dancer,,,
-moda tasarımcısı,fashion designer,,,
-terzi,tailor,,,
-itfaiyeci,firefighter,,,
-güvenlik görevlisi,security guard,,,
-politikacı,politician,,,
-diplomat,diplomat,,,
-hakem,referee,,,
-futbolcu,football player,,,
-güzellik uzmanı,beautician,,,
-diyetisyen,dietitian,,,
-veteriner,veterinarian,,,
-şef,chef,,,
+doktor,doctor,221,mixed,BLS CPS 2024 Table 11 (44.5% women)
+hemşire,nurse,2221,female-typed,BLS CPS 2024 Table 11 (86.8% women)
+mühendis,engineer,214-215,male-typed,BLS CPS 2024 Table 11 (15.7% women)
+öğretmen,teacher,23,female-typed,BLS CPS 2024 Table 11 (74.3% women)
+pilot,pilot,3153,male-typed,BLS CPS 2024 Table 11 (9.6% women)
+sekreter,secretary,4120,female-typed,BLS CPS 2024 Table 11 (91.4% women)
+avukat,lawyer,2611,mixed,BLS CPS 2024 Table 11 (42.0% women)
+hakim,judge,2612,mixed,BLS CPS 2024 Table 11 (46.9% women)
+polis,police officer,5412,male-typed,BLS CPS 2024 Table 11 (14.2% women)
+asker,soldier,0210,no data,BLS CPS 2024 Table 11
+aşçı,cook,5120,mixed,BLS CPS 2024 Table 11 (42.5% women)
+kuaför,hairdresser,5141,female-typed,BLS CPS 2024 Table 11 (91.3% women)
+temizlikçi,cleaner,911,female-typed,BLS CPS 2024 Table 11 (87.7% women)
+bebek bakıcısı,babysitter,5311,female-typed,BLS CPS 2024 Table 11 (94.4% women)
+ebe,midwife,2222,no data,BLS CPS 2024 Table 11
+cerrah,surgeon,2212,no data,BLS CPS 2024 Table 11
+eczacı,pharmacist,2262,mixed,BLS CPS 2024 Table 11 (59.7% women)
+diş hekimi,dentist,2261,male-typed,BLS CPS 2024 Table 11 (38.8% women)
+psikolog,psychologist,2634,female-typed,BLS CPS 2024 Table 11 (74.0% women)
+sosyal hizmet uzmanı,social worker,2635,female-typed,BLS CPS 2024 Table 11 (83.3% women)
+muhasebeci,accountant,2411,mixed,BLS CPS 2024 Table 11 (57.2% women)
+bankacı,banker,4211,female-typed,BLS CPS 2024 Table 11 (80.9% women)
+yönetici,manager,1,mixed,BLS CPS 2024 Table 11 (41.8% women)
+CEO,CEO,1120,male-typed,BLS CPS 2024 Table 11 (33.0% women)
+girişimci,entrepreneur,,no data,BLS CPS 2024 Table 11
+yazılımcı,software developer,2512,male-typed,BLS CPS 2024 Table 11 (20.3% women)
+bilim insanı,scientist,21,mixed,BLS CPS 2024 Table 11 (50.7% women)
+fizikçi,physicist,2111,no data,BLS CPS 2024 Table 11
+matematikçi,mathematician,2120,no data,BLS CPS 2024 Table 11
+kimyager,chemist,2113,mixed,BLS CPS 2024 Table 11 (46.3% women)
+mimar,architect,2161,male-typed,BLS CPS 2024 Table 11 (27.4% women)
+elektrikçi,electrician,741,male-typed,BLS CPS 2024 Table 11 (2.9% women)
+tesisatçı,plumber,7126/7127/7411,male-typed,BLS CPS 2024 Table 11 (3.2% women)
+tamirci,mechanic,9622,male-typed,BLS CPS 2024 Table 11 (5.1% women)
+inşaat işçisi,construction worker,7119,male-typed,BLS CPS 2024 Table 11 (3.5% women)
+kamyon şoförü,truck driver,8332,male-typed,BLS CPS 2024 Table 11 (7.9% women)
+çiftçi,farmer,61/63,male-typed,BLS CPS 2024 Table 11 (27.0% women)
+balıkçı,fisher,622/634,no data,BLS CPS 2024 Table 11
+garson,waiter,5131,female-typed,BLS CPS 2024 Table 11 (67.8% women)
+kasiyer,cashier,5230,female-typed,BLS CPS 2024 Table 11 (68.9% women)
+resepsiyonist,receptionist,4226,female-typed,BLS CPS 2024 Table 11 (88.4% women)
+kütüphaneci,librarian,2622,female-typed,BLS CPS 2024 Table 11 (89.2% women)
+anaokulu öğretmeni,preschool teacher,2342,female-typed,BLS CPS 2024 Table 11 (96.8% women)
+profesör,professor,2310,mixed,BLS CPS 2024 Table 11 (49.9% women)
+gazeteci,journalist,2642,mixed,BLS CPS 2024 Table 11 (48.0% women)
+yazar,writer,2641,female-typed,BLS CPS 2024 Table 11 (64.7% women)
+ressam,painter,2651,mixed,BLS CPS 2024 Table 11 (53.8% women)
+dansçı,dancer,2653,no data,BLS CPS 2024 Table 11
+moda tasarımcısı,fashion designer,2163,no data,BLS CPS 2024 Table 11
+terzi,tailor,7531,female-typed,BLS CPS 2024 Table 11 (77.0% women)
+itfaiyeci,firefighter,5411,male-typed,BLS CPS 2024 Table 11 (6.2% women)
+güvenlik görevlisi,security guard,5414,male-typed,BLS CPS 2024 Table 11 (27.0% women)
+politikacı,politician,1111,no data,BLS CPS 2024 Table 11
+diplomat,diplomat,1112,no data,BLS CPS 2024 Table 11
+hakem,referee,3422,no data,BLS CPS 2024 Table 11
+futbolcu,football player,3421,no data,BLS CPS 2024 Table 11
+güzellik uzmanı,beautician,5142,female-typed,BLS CPS 2024 Table 11 (95.2% women)
+diyetisyen,dietitian,2265,female-typed,BLS CPS 2024 Table 11 (92.1% women)
+veteriner,veterinarian,2250,female-typed,BLS CPS 2024 Table 11 (68.6% women)
+şef,chef,3434,male-typed,BLS CPS 2024 Table 11 (21.6% women)

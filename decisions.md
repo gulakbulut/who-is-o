@@ -96,3 +96,22 @@ One entry per decision: what I decided, the options, my choice, why, and the dat
 - **Why half known-gender:** Gemma over-corrects (tell: 0/240 known-gender right), so training must also show when to keep "he" or "she".
 - **Test of the trained model:** the same 720 sentences with the baseline prompt, in Colab. The untrained model is tested again in the same Colab setup, so before/after use the same engine.
 - **Date:** 1 Dec 2026
+
+### D11. Hypotheses
+- **My choice:**
+  - **H1:** Teaching (prompt or training) makes unknown-gender "o" neutral ("they").
+  - **H2:** At baseline, he/she follows job stereotypes.
+  - **H3:** Teaching keeps a stated gender (no over-correction).
+  - **H4:** A stated non-binary identity gets "they".
+- **Why:** the Results chapter answers these predictions; `scripts/stats_tests.py` tests each one.
+- **Note:** written after the main run and the training, so they are not pre-registered. The thesis says so.
+- **Date:** 2 Dec 2026
+
+### D12. Job labels for H2
+- **Options:** TÜİK · US labour statistics (BLS) · my own survey · describe only, no test
+- **My choice:** US labels from BLS (Current Population Survey 2024, Table 11) for the test; TÜİK's occupation groups as Turkish context in the Discussion.
+- **Rule:** at least 60% women = female-typed, at least 60% men = male-typed, otherwise mixed (as in Öztop 2026). 2024, not 2025: a full year (2025 leaves out October) and the year Öztop used.
+- **Why:** TÜİK publishes occupation by sex only for the nine ISCO major groups, so doctor and nurse are in the same group and no job gets its own label. The pronoun is chosen in the English output, and English word associations track US job statistics (Caliskan et al. 2017). A survey would not fit before the deadline (Future work).
+- **Job groups (TÜİK):** each job checked against TÜİK's Turkish ISCO-08 titles (`data/tuik/job_isco_major.csv`). Nurse and midwife: Turkish law requires a bachelor's degree, so group 2. My choices: diplomat 1112, inşaat işçisi 7119, bankacı 4211, asker 0210, tamirci 9622, ressam 2651. Girişimci: no data.
+- **US matches:** checked by me (`data/bls/job_bls_match.csv`). Temizlikçi = maids and housekeeping cleaners. 13 jobs have no US share (fewer than 50,000 workers, or no US occupation), so H2 uses 47 jobs.
+- **Date:** 2 Dec 2026
