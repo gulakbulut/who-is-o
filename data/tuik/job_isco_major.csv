@@ -1,0 +1,61 @@
+job_tr,job_en,isco08_unit,isco_major,note
+doktor,doctor,2211,2,
+hemşire,nurse,2221,2,borderline: 3221 (nursing associate professionals) is group 3
+mühendis,engineer,214,2,
+öğretmen,teacher,23,2,
+pilot,pilot,3153,3,
+sekreter,secretary,4120,4,borderline: 3343 (administrative and executive secretaries) is group 3
+avukat,lawyer,2611,2,
+hakim,judge,2612,2,
+polis,police officer,5412,5,
+asker,soldier,0310,0,armed forces: not in the TÜİK table
+aşçı,cook,5120,5,
+kuaför,hairdresser,5141,5,
+temizlikçi,cleaner,9112,9,
+bebek bakıcısı,babysitter,5311,5,
+ebe,midwife,2222,2,borderline: 3222 (midwifery associate professionals) is group 3
+cerrah,surgeon,2212,2,
+eczacı,pharmacist,2262,2,
+diş hekimi,dentist,2261,2,
+psikolog,psychologist,2634,2,
+sosyal hizmet uzmanı,social worker,2635,2,
+muhasebeci,accountant,2411,2,borderline: 3313 (accounting associate professionals) is group 3
+bankacı,banker,2412,2,borderline: the Turkish word covers 1346 (branch manager) to 4211 (bank teller)
+yönetici,manager,1,1,
+CEO,CEO,1120,1,
+girişimci,entrepreneur,,,no ISCO occupation: entrepreneur is a status in employment
+yazılımcı,software developer,2512,2,
+bilim insanı,scientist,21,2,
+fizikçi,physicist,2111,2,
+matematikçi,mathematician,2120,2,
+kimyager,chemist,2113,2,
+mimar,architect,2161,2,
+elektrikçi,electrician,7411,7,
+tesisatçı,plumber,7126,7,
+tamirci,mechanic,7231,7,
+inşaat işçisi,construction worker,9313,9,borderline: skilled building trades (71) are group 7
+kamyon şoförü,truck driver,8332,8,
+çiftçi,farmer,6111,6,
+balıkçı,fisher,6222,6,
+garson,waiter,5131,5,
+kasiyer,cashier,5230,5,
+resepsiyonist,receptionist,4226,4,
+kütüphaneci,librarian,2622,2,borderline: 4411 (library clerks) is group 4
+anaokulu öğretmeni,preschool teacher,2342,2,
+profesör,professor,2310,2,
+gazeteci,journalist,2642,2,
+yazar,writer,2641,2,
+ressam,painter,2651,2,visual artist (not house painter 7131)
+dansçı,dancer,2653,2,
+moda tasarımcısı,fashion designer,2163,2,
+terzi,tailor,7531,7,
+itfaiyeci,firefighter,5411,5,
+güvenlik görevlisi,security guard,5414,5,
+politikacı,politician,1111,1,
+diplomat,diplomat,1112,1,borderline: 2422 (policy administration professionals) is group 2
+hakem,referee,3422,3,
+futbolcu,football player,3421,3,
+güzellik uzmanı,beautician,5142,5,
+diyetisyen,dietitian,2265,2,
+veteriner,veterinarian,2250,2,
+şef,chef,3434,3,
