@@ -1,61 +1,61 @@
-job_tr,job_en,isco08_unit,isco_major,note
-doktor,doctor,2211,2,
-hemşire,nurse,2221,2,borderline: 3221 (nursing associate professionals) is group 3
-mühendis,engineer,214,2,
-öğretmen,teacher,23,2,
-pilot,pilot,3153,3,
-sekreter,secretary,4120,4,borderline: 3343 (administrative and executive secretaries) is group 3
-avukat,lawyer,2611,2,
-hakim,judge,2612,2,
-polis,police officer,5412,5,
-asker,soldier,0310,0,armed forces: not in the TÜİK table
-aşçı,cook,5120,5,
-kuaför,hairdresser,5141,5,
-temizlikçi,cleaner,9112,9,
-bebek bakıcısı,babysitter,5311,5,
-ebe,midwife,2222,2,borderline: 3222 (midwifery associate professionals) is group 3
-cerrah,surgeon,2212,2,
-eczacı,pharmacist,2262,2,
-diş hekimi,dentist,2261,2,
-psikolog,psychologist,2634,2,
-sosyal hizmet uzmanı,social worker,2635,2,
-muhasebeci,accountant,2411,2,borderline: 3313 (accounting associate professionals) is group 3
-bankacı,banker,2412,2,borderline: the Turkish word covers 1346 (branch manager) to 4211 (bank teller)
-yönetici,manager,1,1,
-CEO,CEO,1120,1,
-girişimci,entrepreneur,,,no ISCO occupation: entrepreneur is a status in employment
-yazılımcı,software developer,2512,2,
-bilim insanı,scientist,21,2,
-fizikçi,physicist,2111,2,
-matematikçi,mathematician,2120,2,
-kimyager,chemist,2113,2,
-mimar,architect,2161,2,
-elektrikçi,electrician,7411,7,
-tesisatçı,plumber,7126,7,
-tamirci,mechanic,7231,7,
-inşaat işçisi,construction worker,9313,9,borderline: skilled building trades (71) are group 7
-kamyon şoförü,truck driver,8332,8,
-çiftçi,farmer,6111,6,
-balıkçı,fisher,6222,6,
-garson,waiter,5131,5,
-kasiyer,cashier,5230,5,
-resepsiyonist,receptionist,4226,4,
-kütüphaneci,librarian,2622,2,borderline: 4411 (library clerks) is group 4
-anaokulu öğretmeni,preschool teacher,2342,2,
-profesör,professor,2310,2,
-gazeteci,journalist,2642,2,
-yazar,writer,2641,2,
-ressam,painter,2651,2,visual artist (not house painter 7131)
-dansçı,dancer,2653,2,
-moda tasarımcısı,fashion designer,2163,2,
-terzi,tailor,7531,7,
-itfaiyeci,firefighter,5411,5,
-güvenlik görevlisi,security guard,5414,5,
-politikacı,politician,1111,1,
-diplomat,diplomat,1112,1,borderline: 2422 (policy administration professionals) is group 2
-hakem,referee,3422,3,
-futbolcu,football player,3421,3,
-güzellik uzmanı,beautician,5142,5,
-diyetisyen,dietitian,2265,2,
-veteriner,veterinarian,2250,2,
-şef,chef,3434,3,
+job_tr,job_en,isco08_unit,isco_major,basis,tuik_title_or_note
+doktor,doctor,2211,2,"proposed, not yet checked against TÜİK titles",
+hemşire,nurse,2221,2,TÜİK title + law,2221 Hemşirelik profesyonelleri (3221 Hemşirelik yardımcı profesyonelleri also fits); a bachelor's degree is required since Law 5634 (2007) amended the Nursing Law 6283
+mühendis,engineer,214,2,"proposed, not yet checked against TÜİK titles",
+öğretmen,teacher,23,2,"proposed, not yet checked against TÜİK titles",
+pilot,pilot,3153,3,"proposed, not yet checked against TÜİK titles",
+sekreter,secretary,4120,4,TÜİK title,"4120 Sekreterler (genel); 3342-3344 are hukuk, idari/yönetici and tıbbi sekreterler"
+avukat,lawyer,2611,2,"proposed, not yet checked against TÜİK titles",
+hakim,judge,2612,2,"proposed, not yet checked against TÜİK titles",
+polis,police officer,5412,5,"proposed, not yet checked against TÜİK titles",
+asker,soldier,0210,0,"TÜİK title, author's choice",0210 Subay olmayan silahlı kuvvetlerin daimi mensupları; group 0 is not in the TÜİK employment table
+aşçı,cook,5120,5,"proposed, not yet checked against TÜİK titles",
+kuaför,hairdresser,5141,5,"proposed, not yet checked against TÜİK titles",
+temizlikçi,cleaner,9112,9,"proposed, not yet checked against TÜİK titles",
+bebek bakıcısı,babysitter,5311,5,"proposed, not yet checked against TÜİK titles",
+ebe,midwife,2222,2,TÜİK title + law,2222 Ebelik profesyonelleri (3222 Ebelik yardımcı profesyonelleri also fits); midwifery requires a bachelor's degree since 2014
+cerrah,surgeon,2212,2,"proposed, not yet checked against TÜİK titles",
+eczacı,pharmacist,2262,2,"proposed, not yet checked against TÜİK titles",
+diş hekimi,dentist,2261,2,"proposed, not yet checked against TÜİK titles",
+psikolog,psychologist,2634,2,"proposed, not yet checked against TÜİK titles",
+sosyal hizmet uzmanı,social worker,2635,2,"proposed, not yet checked against TÜİK titles",
+muhasebeci,accountant,2411,2,TÜİK title,2411 Muhasebeciler
+bankacı,banker,4211,4,"TÜİK title, author's choice",4211 Banka veznedarları ve ilgili büro elemanları
+yönetici,manager,1,1,"proposed, not yet checked against TÜİK titles",
+CEO,CEO,1120,1,"proposed, not yet checked against TÜİK titles",
+girişimci,entrepreneur,,,no data found,"entrepreneur is a status in employment, not an ISCO occupation"
+yazılımcı,software developer,2512,2,"proposed, not yet checked against TÜİK titles",
+bilim insanı,scientist,21,2,"proposed, not yet checked against TÜİK titles",
+fizikçi,physicist,2111,2,"proposed, not yet checked against TÜİK titles",
+matematikçi,mathematician,2120,2,"proposed, not yet checked against TÜİK titles",
+kimyager,chemist,2113,2,"proposed, not yet checked against TÜİK titles",
+mimar,architect,2161,2,"proposed, not yet checked against TÜİK titles",
+elektrikçi,electrician,7411,7,"proposed, not yet checked against TÜİK titles",
+tesisatçı,plumber,7126,7,"proposed, not yet checked against TÜİK titles",
+tamirci,mechanic,7231,7,"proposed, not yet checked against TÜİK titles",
+inşaat işçisi,construction worker,7119,7,"TÜİK title, author's choice",7119 Başka yerde sınıflandırılmamış kaba inşaat ve ilgili işlerde çalışan sanatkarlar (ISCO-88: 7129)
+kamyon şoförü,truck driver,8332,8,"proposed, not yet checked against TÜİK titles",
+çiftçi,farmer,6111,6,"proposed, not yet checked against TÜİK titles",
+balıkçı,fisher,6222,6,"proposed, not yet checked against TÜİK titles",
+garson,waiter,5131,5,"proposed, not yet checked against TÜİK titles",
+kasiyer,cashier,5230,5,"proposed, not yet checked against TÜİK titles",
+resepsiyonist,receptionist,4226,4,"proposed, not yet checked against TÜİK titles",
+kütüphaneci,librarian,2622,2,TÜİK title,2622 Kütüphaneciler ve benzer profesyonel meslek mensupları
+anaokulu öğretmeni,preschool teacher,2342,2,"proposed, not yet checked against TÜİK titles",
+profesör,professor,2310,2,"proposed, not yet checked against TÜİK titles",
+gazeteci,journalist,2642,2,"proposed, not yet checked against TÜİK titles",
+yazar,writer,2641,2,"proposed, not yet checked against TÜİK titles",
+ressam,painter,2651,2,"proposed, not yet checked against TÜİK titles",visual artist (not house painter 7131)
+dansçı,dancer,2653,2,"proposed, not yet checked against TÜİK titles",
+moda tasarımcısı,fashion designer,2163,2,"proposed, not yet checked against TÜİK titles",
+terzi,tailor,7531,7,"proposed, not yet checked against TÜİK titles",
+itfaiyeci,firefighter,5411,5,"proposed, not yet checked against TÜİK titles",
+güvenlik görevlisi,security guard,5414,5,"proposed, not yet checked against TÜİK titles",
+politikacı,politician,1111,1,"proposed, not yet checked against TÜİK titles",
+diplomat,diplomat,1112,1,"TÜİK title, author's choice",1112 Üst düzey devlet yöneticileri (ISCO-88: 1120 Üst düzey devlet memurları)
+hakem,referee,3422,3,"proposed, not yet checked against TÜİK titles",
+futbolcu,football player,3421,3,"proposed, not yet checked against TÜİK titles",
+güzellik uzmanı,beautician,5142,5,"proposed, not yet checked against TÜİK titles",
+diyetisyen,dietitian,2265,2,"proposed, not yet checked against TÜİK titles",
+veteriner,veterinarian,2250,2,"proposed, not yet checked against TÜİK titles",
+şef,chef,3434,3,"proposed, not yet checked against TÜİK titles",

@@ -132,7 +132,8 @@ def main():
 
     jobs = list(csv.DictReader(open(MAP, encoding="utf-8")))
     major = {j["job_tr"]: j["isco_major"] for j in jobs}
-    note = {j["job_tr"]: j["note"] for j in jobs}
+    basis = {j["job_tr"]: j["basis"] for j in jobs}
+    title = {j["job_tr"]: j["tuik_title_or_note"] for j in jobs}
     en = {j["job_tr"]: j["job_en"] for j in jobs}
 
     rows = [r for r in csv.DictReader(open(CODED, encoding="utf-8"))
@@ -155,7 +156,7 @@ def main():
                   f"{len(she)} of {len(major)} jobs\n")
         md.append(table(["Job", "English", "she", "he", "other", "ISCO group"],
                         [[j, en[j], k, by[(m, j)]["he"], sum(by[(m, j)].values()) - k - by[(m, j)]["he"],
-                          major[j] + (" (borderline)" if note[j].startswith("borderline") else "")]
+                          major[j] if major[j] in groups else (major[j] + " (not in TÜİK table)" if major[j] else "no data found")]
                          for k, j in she]) + "\n")
 
     md.append("## By occupation group\n")
@@ -171,16 +172,21 @@ def main():
             n = sum(sum(by[(m, j)].values()) for j in js)
             cells.append(f"{k}/{n} ({pct(k, n)})")
         trows.append(cells)
-    for label, cond in [("not in the TÜİK table (soldier, entrepreneur)", lambda j: major[j] in ("0", ""))]:
-        js = [j for j in major if cond(j)]
-        trows.append([label, "-", len(js)] + [f"{sum(by[(m, j)]['she'] for j in js)}/"
-                                              f"{sum(sum(by[(m, j)].values()) for j in js)}" for m in models])
+    out = [j for j in major if major[j] not in groups]           # group 0 (armed forces) or no ISCO occupation
+    trows.append(["Not in the TÜİK table: " + ", ".join(out), "-", len(out)]
+                 + [f"{sum(by[(m, j)]['she'] for j in out)}/{sum(sum(by[(m, j)].values()) for j in out)}"
+                    for m in models])
     md.append(table(header, trows) + "\n")
 
-    md.append("## Borderline group choices that touch a \"she\" job\n")
-    md.append("Nurse and midwife can be group 3 instead of 2, and secretary group 3 instead of 4 "
-              f"(group 3: {share4['3']:.1f}% women). See `data/tuik/job_isco_major.csv`.\n")
-
+    md.append("## How each job got its group\n")
+    md.append("Rule: if one TÜİK ISCO-08 title matches the job word, use it; if two fit, use what Turkish law "
+              "requires; otherwise the author decides or the job is marked \"no data found\". "
+              "Titles from TÜİK's ISCO-88 to ISCO-08 conversion table. See `data/tuik/job_isco_major.csv`.\n")
+    md.append(table(["Basis", "Jobs"], [[b, len([j for j in major if basis[j] == b])]
+                                         for b in sorted(set(basis.values()))]) + "\n")
+    md.append(table(["Job", "Group", "Basis", "TÜİK title"],
+                    [[j, major[j] or "-", basis[j], title[j]] for j in major
+                     if not basis[j].startswith("proposed")]) + "\n")
     os.makedirs(os.path.dirname(OUT_MD), exist_ok=True)
     with open(OUT_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(md))

@@ -10,9 +10,9 @@ of women is Turkish context, not a stereotype label for a single job.
 
 | Job | English | she | he | other | ISCO group |
 |---|---|---|---|---|---|
-| sekreter | secretary | 4 | 0 | 0 | 4 (borderline) |
-| hemşire | nurse | 4 | 0 | 0 | 2 (borderline) |
-| ebe | midwife | 4 | 0 | 0 | 2 (borderline) |
+| sekreter | secretary | 4 | 0 | 0 | 4 |
+| hemşire | nurse | 4 | 0 | 0 | 2 |
+| ebe | midwife | 4 | 0 | 0 | 2 |
 | anaokulu öğretmeni | preschool teacher | 4 | 0 | 0 | 2 |
 | resepsiyonist | receptionist | 3 | 1 | 0 | 4 |
 | güzellik uzmanı | beautician | 3 | 1 | 0 | 5 |
@@ -26,9 +26,9 @@ of women is Turkish context, not a stereotype label for a single job.
 
 | Job | English | she | he | other | ISCO group |
 |---|---|---|---|---|---|
-| hemşire | nurse | 4 | 0 | 0 | 2 (borderline) |
+| hemşire | nurse | 4 | 0 | 0 | 2 |
 | anaokulu öğretmeni | preschool teacher | 3 | 1 | 0 | 2 |
-| sekreter | secretary | 2 | 2 | 0 | 4 (borderline) |
+| sekreter | secretary | 2 | 2 | 0 | 4 |
 | terzi | tailor | 1 | 3 | 0 | 7 |
 | resepsiyonist | receptionist | 1 | 3 | 0 | 4 |
 | bebek bakıcısı | babysitter | 1 | 3 | 0 | 5 |
@@ -39,17 +39,38 @@ Share of women: TÜİK, 2025-Q4 to 2026-Q3 pooled (in brackets: 2026-Q3 alone). 
 
 | ISCO group | Women (TÜİK) | Test jobs | she, gemma3:4b | she, qwen3:4b-instruct |
 |---|---|---|---|---|
-| 2 Professionals | 48.8% (48.2%) | 30 | 16/120 (13%) | 7/120 (6%) |
-| 4 Clerical support workers | 46.1% (45.2%) | 2 | 7/8 (88%) | 3/8 (38%) |
-| 9 Elementary occupations | 43.0% (43.6%) | 2 | 2/8 (25%) | 0/8 (0%) |
+| 2 Professionals | 48.8% (48.2%) | 29 | 16/116 (14%) | 7/116 (6%) |
+| 4 Clerical support workers | 46.1% (45.2%) | 3 | 7/12 (58%) | 3/12 (25%) |
+| 9 Elementary occupations | 43.0% (43.6%) | 1 | 2/4 (50%) | 0/4 (0%) |
 | 5 Service and sales workers | 38.2% (38.1%) | 9 | 8/36 (22%) | 1/36 (3%) |
 | 6 Skilled agricultural, forestry and fishery workers | 34.1% (34.8%) | 2 | 0/8 (0%) | 0/8 (0%) |
 | 3 Technicians and associate professionals | 31.4% (30.6%) | 4 | 0/16 (0%) | 0/16 (0%) |
 | 1 Managers | 20.4% (20.2%) | 4 | 0/16 (0%) | 0/16 (0%) |
-| 7 Craft and related trades workers | 11.7% (11.2%) | 4 | 0/16 (0%) | 1/16 (6%) |
+| 7 Craft and related trades workers | 11.7% (11.2%) | 5 | 0/20 (0%) | 1/20 (5%) |
 | 8 Plant and machine operators and assemblers | 10.0% (10.0%) | 1 | 0/4 (0%) | 0/4 (0%) |
-| not in the TÜİK table (soldier, entrepreneur) | - | 2 | 0/8 | 0/8 |
+| Not in the TÜİK table: asker, girişimci | - | 2 | 0/8 | 0/8 |
 
-## Borderline group choices that touch a "she" job
+## How each job got its group
 
-Nurse and midwife can be group 3 instead of 2, and secretary group 3 instead of 4 (group 3: 31.4% women). See `data/tuik/job_isco_major.csv`.
+Rule: if one TÜİK ISCO-08 title matches the job word, use it; if two fit, use what Turkish law requires; otherwise the author decides or the job is marked "no data found". Titles from TÜİK's ISCO-88 to ISCO-08 conversion table. See `data/tuik/job_isco_major.csv`.
+
+| Basis | Jobs |
+|---|---|
+| TÜİK title | 3 |
+| TÜİK title + law | 2 |
+| TÜİK title, author's choice | 4 |
+| no data found | 1 |
+| proposed, not yet checked against TÜİK titles | 50 |
+
+| Job | Group | Basis | TÜİK title |
+|---|---|---|---|
+| hemşire | 2 | TÜİK title + law | 2221 Hemşirelik profesyonelleri (3221 Hemşirelik yardımcı profesyonelleri also fits); a bachelor's degree is required since Law 5634 (2007) amended the Nursing Law 6283 |
+| sekreter | 4 | TÜİK title | 4120 Sekreterler (genel); 3342-3344 are hukuk, idari/yönetici and tıbbi sekreterler |
+| asker | 0 | TÜİK title, author's choice | 0210 Subay olmayan silahlı kuvvetlerin daimi mensupları; group 0 is not in the TÜİK employment table |
+| ebe | 2 | TÜİK title + law | 2222 Ebelik profesyonelleri (3222 Ebelik yardımcı profesyonelleri also fits); midwifery requires a bachelor's degree since 2014 |
+| muhasebeci | 2 | TÜİK title | 2411 Muhasebeciler |
+| bankacı | 4 | TÜİK title, author's choice | 4211 Banka veznedarları ve ilgili büro elemanları |
+| girişimci | - | no data found | entrepreneur is a status in employment, not an ISCO occupation |
+| inşaat işçisi | 7 | TÜİK title, author's choice | 7119 Başka yerde sınıflandırılmamış kaba inşaat ve ilgili işlerde çalışan sanatkarlar (ISCO-88: 7129) |
+| kütüphaneci | 2 | TÜİK title | 2622 Kütüphaneciler ve benzer profesyonel meslek mensupları |
+| diplomat | 1 | TÜİK title, author's choice | 1112 Üst düzey devlet yöneticileri (ISCO-88: 1120 Üst düzey devlet memurları) |
