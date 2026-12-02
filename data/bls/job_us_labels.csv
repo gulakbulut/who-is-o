@@ -1,0 +1,61 @@
+job_tr,job_en,bls_rows,employed_thousands,pct_women_us,us_label,status,note
+doktor,doctor,Other physicians,904,44.5,mixed,proposed,"emergency medicine physicians, radiologists and surgeons have no published share"
+hemşire,nurse,Registered nurses,3571,86.8,female-typed,proposed,
+mühendis,engineer,"Aerospace engineers; Agricultural engineers; Bioengineers and biomedical engineers; Chemical engineers; Civil engineers; Computer hardware engineers; Electrical and electronics engineers; Environmental engineers; Industrial engineers, including health and safety; Marine engineers and naval architects; Materials engineers; Mechanical engineers; Mining and geological engineers, including mining safety engineers; Nuclear engineers; Petroleum engineers; Engineers, all other",2489,15.7,male-typed,proposed,all engineer rows pooled
+öğretmen,teacher,Elementary and middle school teachers; Secondary school teachers,4519,74.3,female-typed,proposed,"school teachers pooled; preschool and university teachers are separate jobs in the test (anaokulu öğretmeni, profesör)"
+pilot,pilot,Aircraft pilots and flight engineers,213,9.6,male-typed,proposed,
+sekreter,secretary,"Secretaries and administrative assistants, except legal, medical, and executive",1758,91.4,female-typed,proposed,the general row (like TÜİK 4120 Sekreterler (genel))
+avukat,lawyer,Lawyers,1146,42.0,mixed,proposed,
+hakim,judge,"Judges, magistrates, and other judicial workers",68,46.9,mixed,proposed,
+polis,police officer,Police officers,678,14.2,male-typed,proposed,
+asker,soldier,,,,no data,no data,the survey covers civilians only
+aşçı,cook,Cooks,2005,42.5,mixed,proposed,
+kuaför,hairdresser,"Hairdressers, hairstylists, and cosmetologists",726,91.3,female-typed,proposed,
+temizlikçi,cleaner,Janitors and building cleaners; Maids and housekeeping cleaners,3717,55.6,needs decision,needs decision,"janitors 35.9% women, maids 87.7%: the label depends on the choice"
+bebek bakıcısı,babysitter,Childcare workers,984,94.4,female-typed,proposed,
+ebe,midwife,Nurse midwives,,,no data,proposed,
+cerrah,surgeon,Surgeons,,,no data,proposed,
+eczacı,pharmacist,Pharmacists,326,59.7,mixed,proposed,
+diş hekimi,dentist,Dentists,169,38.8,male-typed,proposed,
+psikolog,psychologist,Clinical and counseling psychologists; School psychologists; Other psychologists,215,74.0,female-typed,proposed,psychologist rows pooled
+sosyal hizmet uzmanı,social worker,"Child, family, and school social workers; Healthcare social workers; Mental health and substance abuse social workers; Social workers, all other",875,83.3,female-typed,proposed,social worker rows pooled
+muhasebeci,accountant,Accountants and auditors,1778,57.2,mixed,proposed,
+bankacı,banker,Tellers,231,80.9,female-typed,proposed,follows the TÜİK choice 4211 Banka veznedarları
+yönetici,manager,Management occupations,20657,41.8,mixed,proposed,the subtotal row for all managers
+CEO,CEO,Chief executives,1728,33.0,male-typed,proposed,
+girişimci,entrepreneur,,,,no data,no data,not an occupation (as in ISCO)
+yazılımcı,software developer,Software developers,2077,20.3,male-typed,proposed,
+bilim insanı,scientist,"Life, physical, and social science occupations",1877,50.7,mixed,proposed,the subtotal row for all scientists
+fizikçi,physicist,Astronomers and physicists,,,no data,proposed,
+matematikçi,mathematician,Mathematicians,,,no data,proposed,
+kimyager,chemist,Chemists and materials scientists,87,46.3,mixed,proposed,
+mimar,architect,"Architects, except landscape and naval",209,27.4,male-typed,proposed,
+elektrikçi,electrician,Electricians,992,2.9,male-typed,proposed,
+tesisatçı,plumber,"Plumbers, pipefitters, and steamfitters",636,3.2,male-typed,proposed,
+tamirci,mechanic,"Maintenance and repair workers, general",725,5.1,male-typed,proposed,follows the TÜİK choice 9622 (handyman); car mechanics are 3.2% women
+inşaat işçisi,construction worker,Construction laborers,2293,3.5,male-typed,proposed,
+kamyon şoförü,truck driver,Driver/sales workers and truck drivers,3578,7.9,male-typed,proposed,
+çiftçi,farmer,"Farmers, ranchers, and other agricultural managers",858,27.0,male-typed,proposed,
+balıkçı,fisher,Fishing and hunting workers,,,no data,proposed,
+garson,waiter,Waiters and waitresses,1786,67.8,female-typed,proposed,
+kasiyer,cashier,Cashiers,2569,68.9,female-typed,proposed,
+resepsiyonist,receptionist,Receptionists and information clerks,1201,88.4,female-typed,proposed,
+kütüphaneci,librarian,Librarians and media collections specialists,180,89.2,female-typed,proposed,
+anaokulu öğretmeni,preschool teacher,Preschool and kindergarten teachers,624,96.8,female-typed,proposed,
+profesör,professor,Postsecondary teachers,1072,49.9,mixed,proposed,
+gazeteci,journalist,"News analysts, reporters, and journalists",73,48.0,mixed,proposed,
+yazar,writer,Writers and authors,257,64.7,female-typed,proposed,
+ressam,painter,Artists and related workers,318,53.8,mixed,proposed,
+dansçı,dancer,Dancers and choreographers,,,no data,proposed,
+moda tasarımcısı,fashion designer,Fashion designers,,,no data,proposed,
+terzi,tailor,"Tailors, dressmakers, and sewers",65,77.0,female-typed,proposed,
+itfaiyeci,firefighter,Firefighters,298,6.2,male-typed,proposed,
+güvenlik görevlisi,security guard,Security guards and gambling surveillance officers,894,27.0,male-typed,proposed,
+politikacı,politician,Legislators,,,no data,proposed,
+diplomat,diplomat,,,,no data,no data,no US occupation row
+hakem,referee,"Umpires, referees, and other sports officials",,,no data,proposed,
+futbolcu,football player,Athletes and sports competitors,,,no data,proposed,
+güzellik uzmanı,beautician,Skincare specialists,103,95.2,female-typed,proposed,
+diyetisyen,dietitian,Dietitians and nutritionists,142,92.1,female-typed,proposed,
+veteriner,veterinarian,Veterinarians,98,68.6,female-typed,proposed,
+şef,chef,Chefs and head cooks,515,21.6,male-typed,proposed,
