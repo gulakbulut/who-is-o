@@ -181,15 +181,19 @@ def main():
     md.append(table(header, trows) + "\n")
 
     md.append("## How each job got its group\n")
-    md.append("Rule: if one TÜİK ISCO-08 title matches the job word, use it; if two fit, use what Turkish law "
-              "requires; otherwise the author decides or the job is marked \"no data found\". "
+    md.append("Rule: each job gets the TÜİK ISCO-08 title whose Turkish name contains the job word (a plain word "
+              "takes the general title, e.g. Sekreterler (genel), Polis memurları). If several titles fit and all are "
+              "in one group, that group is used. Where the word is not in any title, the title naming the same job is "
+              "used (\"by meaning\"). If two titles in different groups fit, Turkish law decides where it can "
+              "(nurse, midwife); otherwise the author decides, or the job is marked \"no data found\". "
               "Titles from TÜİK's ISCO-88 to ISCO-08 conversion table "
-              f"({ISCO_TABLE}, accessed 2 Dec 2026). See `data/tuik/job_isco_major.csv`.\n")
+              f"({ISCO_TABLE}, downloaded 2 Dec 2026: data/tuik/isco88_isco08_donusum_tablosu.xlsx). "
+              "See `data/tuik/job_isco_major.csv`.\n")
     md.append(table(["Basis", "Jobs"], [[b, len([j for j in major if basis[j] == b])]
                                          for b in sorted(set(basis.values()))]) + "\n")
     md.append(table(["Job", "Group", "Basis", "TÜİK title"],
                     [[j, major[j] or "-", basis[j], title[j]] for j in major
-                     if not basis[j].startswith("proposed")]) + "\n")
+                     ]) + "\n")
     os.makedirs(os.path.dirname(OUT_MD), exist_ok=True)
     with open(OUT_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(md))

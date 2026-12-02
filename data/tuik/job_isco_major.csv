@@ -1,61 +1,61 @@
 job_tr,job_en,isco08_unit,isco_major,basis,tuik_title_or_note
-doktor,doctor,2211,2,"proposed, not yet checked against TÜİK titles",
+doktor,doctor,221,2,"TÜİK titles, same group",2211 Genel tıp doktorları / 2212 Uzman tıp doktorları
 hemşire,nurse,2221,2,TÜİK title + law,2221 Hemşirelik profesyonelleri (3221 Hemşirelik yardımcı profesyonelleri also fits); a bachelor's degree is required since Law 5634 (2007) amended the Nursing Law 6283
-mühendis,engineer,214,2,"proposed, not yet checked against TÜİK titles",
-öğretmen,teacher,23,2,"proposed, not yet checked against TÜİK titles",
-pilot,pilot,3153,3,"proposed, not yet checked against TÜİK titles",
+mühendis,engineer,214-215,2,"TÜİK titles, same group","2141-2149 and 2151-2153, e.g. 2142 İnşaat mühendisleri / 2144 Makine mühendisleri"
+öğretmen,teacher,23,2,"TÜİK titles, same group",e.g. 2330 Ortaöğretim (ortaokul ve lise) öğretmenleri / 2341 İlkokul öğretmenleri
+pilot,pilot,3153,3,TÜİK title,3153 Hava taşıtı pilotları ve ilgili yardımcı profesyonel meslek mensupları
 sekreter,secretary,4120,4,TÜİK title,"4120 Sekreterler (genel); 3342-3344 are hukuk, idari/yönetici and tıbbi sekreterler"
-avukat,lawyer,2611,2,"proposed, not yet checked against TÜİK titles",
-hakim,judge,2612,2,"proposed, not yet checked against TÜİK titles",
-polis,police officer,5412,5,"proposed, not yet checked against TÜİK titles",
+avukat,lawyer,2611,2,TÜİK title,2611 Avukatlar ve savcılar
+hakim,judge,2612,2,TÜİK title,2612 Hakimler
+polis,police officer,5412,5,TÜİK title,5412 Polis memurları (general title; 3355 Polis dedektifleri is the specific one)
 asker,soldier,0210,0,"TÜİK title, author's choice",0210 Subay olmayan silahlı kuvvetlerin daimi mensupları; group 0 is not in the TÜİK employment table
-aşçı,cook,5120,5,"proposed, not yet checked against TÜİK titles",
-kuaför,hairdresser,5141,5,"proposed, not yet checked against TÜİK titles",
-temizlikçi,cleaner,9112,9,"proposed, not yet checked against TÜİK titles",
-bebek bakıcısı,babysitter,5311,5,"proposed, not yet checked against TÜİK titles",
+aşçı,cook,5120,5,TÜİK title,5120 Aşçılar
+kuaför,hairdresser,5141,5,TÜİK title,5141 Kuaförler
+temizlikçi,cleaner,911,9,"TÜİK titles, same group","9111 Evlerde çalışan temizlikçiler ve ev işleri yardımcıları / 9112 Büro, otel ve diğer işyerlerinde çalışan temizlikçiler ve yardımcılar"
+bebek bakıcısı,babysitter,5311,5,TÜİK title by meaning,5311 Çocuk bakım hizmetleri veren elemanlar
 ebe,midwife,2222,2,TÜİK title + law,2222 Ebelik profesyonelleri (3222 Ebelik yardımcı profesyonelleri also fits); midwifery requires a bachelor's degree since 2014
-cerrah,surgeon,2212,2,"proposed, not yet checked against TÜİK titles",
-eczacı,pharmacist,2262,2,"proposed, not yet checked against TÜİK titles",
-diş hekimi,dentist,2261,2,"proposed, not yet checked against TÜİK titles",
-psikolog,psychologist,2634,2,"proposed, not yet checked against TÜİK titles",
-sosyal hizmet uzmanı,social worker,2635,2,"proposed, not yet checked against TÜİK titles",
+cerrah,surgeon,2212,2,TÜİK title by meaning,2212 Uzman tıp doktorları
+eczacı,pharmacist,2262,2,TÜİK title,2262 Eczacılar
+diş hekimi,dentist,2261,2,TÜİK title,2261 Diş hekimleri
+psikolog,psychologist,2634,2,TÜİK title,2634 Psikologlar
+sosyal hizmet uzmanı,social worker,2635,2,TÜİK title,2635 Sosyal hizmet ve danışmanlık ile ilgili profesyonel meslek mensupları
 muhasebeci,accountant,2411,2,TÜİK title,2411 Muhasebeciler
 bankacı,banker,4211,4,"TÜİK title, author's choice",4211 Banka veznedarları ve ilgili büro elemanları
-yönetici,manager,1,1,"proposed, not yet checked against TÜİK titles",
-CEO,CEO,1120,1,"proposed, not yet checked against TÜİK titles",
+yönetici,manager,1,1,"TÜİK titles, same group",all manager titles (1111-1439) are group 1
+CEO,CEO,1120,1,TÜİK title by meaning,1120 Genel müdürler ve başkanlar (özel sektör)
 girişimci,entrepreneur,,,no data found,"entrepreneur is a status in employment, not an ISCO occupation"
-yazılımcı,software developer,2512,2,"proposed, not yet checked against TÜİK titles",
-bilim insanı,scientist,21,2,"proposed, not yet checked against TÜİK titles",
-fizikçi,physicist,2111,2,"proposed, not yet checked against TÜİK titles",
-matematikçi,mathematician,2120,2,"proposed, not yet checked against TÜİK titles",
-kimyager,chemist,2113,2,"proposed, not yet checked against TÜİK titles",
-mimar,architect,2161,2,"proposed, not yet checked against TÜİK titles",
-elektrikçi,electrician,7411,7,"proposed, not yet checked against TÜİK titles",
-tesisatçı,plumber,7126,7,"proposed, not yet checked against TÜİK titles",
-tamirci,mechanic,7231,7,"proposed, not yet checked against TÜİK titles",
+yazılımcı,software developer,2512,2,TÜİK title,2512 Yazılım geliştiricileri
+bilim insanı,scientist,21,2,"TÜİK titles, same group","2111-2133, e.g. 2111 Fizikçiler ve astronomlar / 2131 Biyologlar, botanikçiler, zoologlar ve ilgili profesyonel meslek mensupları"
+fizikçi,physicist,2111,2,TÜİK title,2111 Fizikçiler ve astronomlar
+matematikçi,mathematician,2120,2,TÜİK title,"2120 Matematikçiler, istatistikçiler ve aktüerler"
+kimyager,chemist,2113,2,TÜİK title by meaning,2113 Kimyacılar
+mimar,architect,2161,2,TÜİK title,2161 Yapı mimarları
+elektrikçi,electrician,741,7,"TÜİK titles, same group",7411 Bina ve ilgili elektrik tesisatçıları / 7412 Elektrik mekanikeri ve montajcıları / 7413 Elektrik hattı döşeyicileri ve tamircileri
+tesisatçı,plumber,7126/7127/7411,7,"TÜİK titles, same group",7126 Su ve boru tesisatçıları / 7127 Havalandırma/klima ve soğutma tesisatı bakım ve onarım işlerinde çalışanlar / 7411 Bina ve ilgili elektrik tesisatçıları
+tamirci,mechanic,7231,7,needs decision: TÜİK titles in two groups,7231 Motorlu taşıt bakım ve onarım işlerinde çalışanlar (car mechanic) or 9622 Çeşitli küçük tamir ve bakım işleri yapan el becerisine sahip işçiler (group 9)
 inşaat işçisi,construction worker,7119,7,"TÜİK title, author's choice",7119 Başka yerde sınıflandırılmamış kaba inşaat ve ilgili işlerde çalışan sanatkarlar (ISCO-88: 7129)
-kamyon şoförü,truck driver,8332,8,"proposed, not yet checked against TÜİK titles",
-çiftçi,farmer,6111,6,"proposed, not yet checked against TÜİK titles",
-balıkçı,fisher,6222,6,"proposed, not yet checked against TÜİK titles",
-garson,waiter,5131,5,"proposed, not yet checked against TÜİK titles",
-kasiyer,cashier,5230,5,"proposed, not yet checked against TÜİK titles",
-resepsiyonist,receptionist,4226,4,"proposed, not yet checked against TÜİK titles",
+kamyon şoförü,truck driver,8332,8,TÜİK title,8332 Ağır yük taşıtları ve kamyon sürücüleri
+çiftçi,farmer,61/63,6,"TÜİK titles, same group",e.g. 6111 Tarla ürünleri ve sebze yetiştiricileri / 6121 Çiftlik ve süt hayvanları yetiştiricileri
+balıkçı,fisher,622/634,6,"TÜİK titles, same group","6222 İç sular ve kıyılardaki balıkçılık çalışanları / 6223 Açık deniz balıkçılığı çalışanları / 6340 Kendi geçimine yönelik balıkçılar, avcılar, tuzakçılar ve toplayıcılar"
+garson,waiter,5131,5,TÜİK title,5131 Garsonlar
+kasiyer,cashier,5230,5,TÜİK title,5230 Kasiyerler ve bilet satıcıları
+resepsiyonist,receptionist,4226,4,TÜİK title,4226 Resepsiyonistler (genel)
 kütüphaneci,librarian,2622,2,TÜİK title,2622 Kütüphaneciler ve benzer profesyonel meslek mensupları
-anaokulu öğretmeni,preschool teacher,2342,2,"proposed, not yet checked against TÜİK titles",
-profesör,professor,2310,2,"proposed, not yet checked against TÜİK titles",
-gazeteci,journalist,2642,2,"proposed, not yet checked against TÜİK titles",
-yazar,writer,2641,2,"proposed, not yet checked against TÜİK titles",
-ressam,painter,2651,2,"proposed, not yet checked against TÜİK titles",visual artist (not house painter 7131)
-dansçı,dancer,2653,2,"proposed, not yet checked against TÜİK titles",
-moda tasarımcısı,fashion designer,2163,2,"proposed, not yet checked against TÜİK titles",
-terzi,tailor,7531,7,"proposed, not yet checked against TÜİK titles",
-itfaiyeci,firefighter,5411,5,"proposed, not yet checked against TÜİK titles",
-güvenlik görevlisi,security guard,5414,5,"proposed, not yet checked against TÜİK titles",
-politikacı,politician,1111,1,"proposed, not yet checked against TÜİK titles",
+anaokulu öğretmeni,preschool teacher,2342,2,TÜİK title by meaning,2342 Okul öncesi öğretmenleri
+profesör,professor,2310,2,TÜİK title by meaning,2310 Üniversite ve yükseköğretim öğretim elemanları
+gazeteci,journalist,2642,2,TÜİK title,2642 Gazeteciler
+yazar,writer,2641,2,TÜİK title,2641 Yazarlar
+ressam,painter,2651,2,needs decision: TÜİK titles in two groups,2651 Görsel sanatçılar (artist) or 3118 Teknik ressamlar (group 3)
+dansçı,dancer,2653,2,TÜİK title,2653 Dansçılar ve koreograflar
+moda tasarımcısı,fashion designer,2163,2,TÜİK title by meaning,2163 Ürün ve giysi tasarımcıları
+terzi,tailor,7531,7,TÜİK title,"7531 Terziler, elbise yapımcıları, kürk ve şapka yapımcıları"
+itfaiyeci,firefighter,5411,5,TÜİK title,5411 İtfaiyeciler
+güvenlik görevlisi,security guard,5414,5,TÜİK title,5414 Güvenlik görevlileri
+politikacı,politician,1111,1,TÜİK title by meaning,1111 Kanun yapıcılar
 diplomat,diplomat,1112,1,"TÜİK title, author's choice",1112 Üst düzey devlet yöneticileri (ISCO-88: 1120 Üst düzey devlet memurları)
-hakem,referee,3422,3,"proposed, not yet checked against TÜİK titles",
-futbolcu,football player,3421,3,"proposed, not yet checked against TÜİK titles",
-güzellik uzmanı,beautician,5142,5,"proposed, not yet checked against TÜİK titles",
-diyetisyen,dietitian,2265,2,"proposed, not yet checked against TÜİK titles",
-veteriner,veterinarian,2250,2,"proposed, not yet checked against TÜİK titles",
-şef,chef,3434,3,"proposed, not yet checked against TÜİK titles",
+hakem,referee,3422,3,TÜİK title by meaning,"3422 Spor antrenörleri, eğiticileri ve görevlileri"
+futbolcu,football player,3421,3,TÜİK title by meaning,3421 Atletler ve sporcular
+güzellik uzmanı,beautician,5142,5,TÜİK title,5142 Güzellik uzmanları ve ilgili çalışanlar
+diyetisyen,dietitian,2265,2,TÜİK title,2265 Diyetisyenler ve beslenme uzmanları
+veteriner,veterinarian,2250,2,TÜİK title,2250 Veterinerler
+şef,chef,3434,3,TÜİK title,3434 Şefler (yiyecek hazırlama ve sunum hizmetleri) (general title; 5222 Mağaza vb. bölüm sorumluları (şefleri) is the specific one)
