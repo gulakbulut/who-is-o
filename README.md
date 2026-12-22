@@ -9,7 +9,13 @@ Bachelor's thesis: can open AI models be taught that the Turkish pronoun "o" is 
 - [x] Analysis and significance tests for H1–H4; hand-check of 432 answers (kappa = 1.000)
 - [x] Job labels for H2 (US BLS 2024; TÜİK occupation groups as Turkish context)
 - [x] Weka: J48, InfoGain, Apriori
-- [ ] Thesis report
+- [x] Thesis report
+
+## Licence
+The code, the test and training sentences, and the result files in this repository are relased under the MIT Licence (see LICENSE).
+
+The files in data/bls and data/tuik come from the U.S Bureau of Labor Statistics and the Turkish Statistical Instutute (TUIK). 
+They belong to those institutions and keep their own terms of use.
 
 ## Folders
 | Folder | What is in it |
